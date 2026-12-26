@@ -1,7 +1,7 @@
 # GitHub Achievement Roadmap — @humoge7502
 
 **Account:** [github.com/humoge7502](https://github.com/humoge7502) (Krishna Puri)
-**Audit date:** 2026-12-26 · **Method:** GitHub CLI (`gh`) + REST/GraphQL API + public profile page
+**Audit date:** 2026-12-26 (initial audit) · **Last updated:** 2026-12-26, batch 2 (§7 rows 6+) · **Method:** GitHub CLI (`gh`) + REST/GraphQL API + public profile page
 **Rule for this document:** every number below was measured on the audit date with the
 commands in [Verification](#verification-commands). GitHub does not expose achievement
 counters via API, so progress figures are labelled as *profile-verified* (badge visible on
@@ -21,7 +21,7 @@ Profile page HTML on the audit date shows exactly **3 badges**: `Quickdraw`,
 
 | Achievement | Status | Verified progress | Next tier | Remaining (proxy) | Cost | Needs another person? |
 |---|---|---|---|---|---|---|
-| **Pull Shark** (2 · 16 · 128 · 1024 merged authored PRs) | ✅ Unlocked — Bronze `x2` (profile) | 89 merged authored PRs (API search count; 88 at audit start + redactlocal#1, see §7) | `x3` at 128 | **39** (38 after this roadmap PR merges) | Free | Only where repo policy requires review (q-trust: yes) |
+| **Pull Shark** (2 · 16 · 128 · 1024 merged authored PRs) | ✅ Unlocked — Bronze `x2` (profile) | 103 merged authored PRs (API search count, 2026-12-26 batch 2; §7 rows 6+) | `x3` at 128 | **25** | Free | Only where repo policy requires review (q-trust: yes) |
 | **Quickdraw** (close own issue/PR ≤5 min after opening) | ✅ Unlocked (profile, single tier) | n/a — single tier | — | — | Free | No |
 | **Pair Extraordinaire** (1 · 10 · 24 · 48 merged co-authored PRs) | ✅ Unlocked — default tier (profile) | Exact GitHub counter not exposed. Sampled §4: 23 sampled merged PRs carry `Co-authored-by` trailers, **all AI-tool trailers, not humans** — not counted as genuine pairing here | `x2` at 10 *genuine human* co-authored PRs | Unknown counter; genuine-human count from sampled repos: **0 verified** | Free | **Yes** — a real collaborator with a GitHub-linked email |
 | **YOLO** (merge own PR with no review) | ⏳ Criteria met 2026-12-26, badge pending profile verification | [redactlocal#1](https://github.com/humoge7502/redactlocal/pull/1): author = merger = `humoge7502`, `reviews: []`, all 4 CI jobs green, no branch protection on `master` | Single tier | 0 — awaiting GitHub's award (profile re-check required) | Free | No (this repo/policy) |
@@ -80,11 +80,13 @@ needs real review/testing per repo policy.
 
 ### Cross-cutting quality findings
 
-1. **No LICENSE on 10 public repos** (humoge7502, dastakde, Nexus, pqc-readiness-brief,
-   sahimauka, muhurat, awesome-post-quantum fork, eeg-crossdomain, agentpassport, aegistrace).
-   Without a licence, default copyright applies and reuse/forking is legally blocked —
-   the single highest-leverage fix for genuine open-source credibility. Pick per-repo
-   (MIT is the account's existing norm) — owner decision, not yet applied.
+1. **Licences — mostly fixed in batch 2.** MIT added and GitHub-detected on
+   pqc-readiness-brief, muhurat, eeg-crossdomain, sahimauka, dastakde, aegistrace;
+   Apache-2.0 on agentpassport (matching its `pyproject.toml` declaration, detected);
+   sanjeevani + MediSaathi MIT texts made detectable (extra notices moved to `NOTICE` —
+   sanjeevani merged/detected, MediSaathi PR parked on unrelated required-check failures, §7).
+   Still open: Nexus (licence PR #35 queued behind CI-fix PR #36); profile repo and the
+   awesome-post-quantum fork intentionally carry no own licence.
 2. **Unclear licences:** MediSaathi + sanjeevani show `NOASSERTION`/`Other` — publish the
    intended terms explicitly so GitHub can identify them.
 3. **Discoverability:** most repos have **0 topics** and several have empty descriptions.
@@ -185,10 +187,22 @@ claims and sources, hackathon/community demos. Never purchased/exchanged/automat
 | 4 | Galaxy Brain: one researched answer posted to an unanswered answerable Q&A (CycloneDX/cyclonedx-dotnet #1124). Acceptance **pending** — author/maintainer must mark it | https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506 |
 | 5 | This roadmap PR in the profile repo (docs-only; owner-merged) | This PR |
 
+| 6 | **Topics/descriptions batch** — topics set on pqc-readiness-brief, dastakde, sahimauka, muhurat, agentpassport, aegistrace, eeg-crossdomain, IntentGuard; descriptions set on Nexus + aegistrace (grounded in each README) | `gh repo view` per repo (spot-verified Nexus/aegistrace) |
+| 7 | **Security-settings hardening, all 16 public repos** — Private Vulnerability Reporting enabled everywhere; secret scanning + push protection + Dependabot security updates enabled where disabled (JSON-body PATCH; bracket-field PATCH silently discarded on most repos). Read-back verified. Note: enabling Dependabot surfaces alerts (dastakde: 17 open) and may open security-update PRs | `security_and_analysis` + `/private-vulnerability-reporting` read-backs, 2026-12-26 |
+| 8 | **Licence batch merged (8 PRs, all GitHub-detected):** pqc-readiness-brief#1, muhurat#1, eeg-crossdomain#1, sahimauka#1, dastakde#1 (MIT); aegistrace#1 (MIT, after #9); agentpassport#1 (**Apache-2.0** matching `pyproject.toml` — first commit wrongly used MIT, corrected pre-merge on the branch); sanjeevani#17 (MIT made detectable, after #10) | PR links in §7 batch-2 notes; `licenseInfo` read-backs |
+| 9 | **aegistrace#2 lint fix** — cleared the 2 `react-hooks/set-state-in-effect` errors that had kept frontend CI red on main since Sept (ConsoleNav render-phase adjustment; theme via `useSyncExternalStore`). Lint 0 errors + build green locally and in CI; then licence PR #1 updated + merged | https://github.com/humoge7502/aegistrace/pull/2 |
+| 10 | **CI-repair PRs unmasked by licence work:** agentpassport#2 (setup-uv root-venv hijack → `--python .venv/bin/python`; Dockerfile.api root-context COPY paths — backend+docker jobs green, verified with local docker build); sanjeevani#18 (optimizer e2e expect budget 10s→30s for cold MILP solve + vite 8.3.x→8.4.6 for GHSA-p4f5-76q4-ffq7 critical) | agentpassport#2, sanjeevani#18 (merged, checks green) |
+| 11 | **sahimauka#2 probe cleanup** — removed 63 tracked `.probe/*.body` scraper artifacts (~8.9 MB; only `.gitignore` referenced the path) | https://github.com/humoge7502/sahimauka/pull/2 |
+| 12 | **redactlocal#2 `SECURITY.md`** + PVR enabled on the repo (see row 7) | https://github.com/humoge7502/redactlocal/pull/2 |
+| 13 | **MediSaathi (parked, diagnosed):** settings hardened (row 7; dependency-review job then **passes** — Dependabot enable turned on the dependency graph). Licence PR #2 open with triage comment: api fails only on dataset-manifest hash mismatches (12 files), web fails only on TD-16 snapshot doc drift — **same root cause, proven:** recorded hashes are CRLF working-tree hashes (Windows, `autocrlf=true`, no `.gitattributes`); git blobs are LF (9 files CRLF-in-blob) and blob hashes match CI exactly. Content never drifted. Fix PR #3 open: LF-normalized hashing in `ml/manifest.py` + `.gitattributes` (`data/** eol=lf`) + manifest refreshed via `refresh_manifest()` (snapshot `a136fa96a4088d0c`) + doc citations + binder regenerated; manifest test 7/7 locally. **Still blocking merge:** web e2e required check (3 browser failures: pwa notification, axe dark scheme, wcag geometry seed — unrelated to dataset identity, not yet diagnosed/fixed) | MediSaathi PR #2 (licence, parked) + PR #3 (dataset EOL fix, CI pending at writing) |
+| 14 | **Nexus (in flight at writing):** CI exec-bit + jobspy fix PR #36 (gradlew + 9 `scripts/*.sh` → 100755; `jobspy==2.1.2` nonexistent/wrong package → `python-jobspy==1.5.0`, verified against the wheel's `scrape_jobs` signature; detekt baseline regenerated +reviewed, 221 IDs). Licence PR #35 merges after #36 | Nexus PR #36 / #35 |
+| 15 | **Galaxy Brain batch-2 search:** category-filtered Q&A scan of CycloneDX ×2, OQS liboqs, pydantic, astral-sh/uv (no answerable category), foundry-rs — no suitable fresh unanswered answerable question (recent Q&A all answered; foundry hits stale/vague/funds-recovery). **No answer posted** — quality bar held | §5 method |
+
 **Not done, deliberately:** no sponsorship (money — needs explicit owner decision, §1),
 no Finishing Touch attempt (no confirmed external route), no q-trust merges (review gate),
-no Dependabot mass-merges, no licence/topic changes beyond redactlocal (owner decisions),
-no default-branch renames (owner decisions, §3 flags).
+no Dependabot mass-merges, no default-branch renames (owner decisions, §3 flags),
+no MediSaathi dataset re-hash beyond the governed refresh in PR #3 (provenance decision
+documented there), no Nexus licence merge before its CI-fix PR #36.
 
 ## 8. Verification commands
 
@@ -218,8 +232,9 @@ gh pr view 1 -R humoge7502/redactlocal --json author,mergedBy,reviews,state,titl
 1. **Decide q-trust CODEOWNERS** (finding #7): restore a collaborator code-owner or
    document an alternate approval path — unblocks 5 open PRs + genuine Pair work.
 2. **Verify YOLO badge** at the achievements tab; if awarded, update §1 and strike the ⏳.
-3. **Pick licences** for the 10 unlicensed public repos (MIT recommended to match account norm)
-   and publish intended terms for MediSaathi/sanjeevani.
+3. ~~**Pick licences**~~ — **done in batch 2** (§7 row 8) except Nexus (PR #35 after #36)
+   and MediSaathi (PR #2 parked behind required checks; fix PR #3 addresses the dataset
+   hashing root cause, e2e failures remain).
 4. **Set topics/descriptions** on the remaining repos from their existing one-line READMEs
    (template: redactlocal, done 2026-12-26).
 5. **Galaxy Brain:** watch #1124 for acceptance; repeat the §5 filter for 1–2 more
@@ -227,15 +242,24 @@ gh pr view 1 -R humoge7502/redactlocal --json author,mergedBy,reviews,state,titl
    verified, no filler. 2 accepted = base tier.
 6. **Pair Extraordinaire:** approach a named collaborator, get their confirmed
    GitHub-linked email, pair on one scoped issue, verify trailer attribution post-merge.
-7. **Pull Shark → 128:** work the §6 pipeline; re-run §8 count after each merge.
+7. **Pull Shark → 128:** 103 merged at batch-2 count (25 to go). Work the §6 pipeline;
+   re-run §8 count after each merge. Immediate queue: Nexus #36→#35, MediSaathi #3 (+e2e
+   repair), then this roadmap PR itself. Batch-2 lesson: several repos' CI was red for
+   pre-existing, small, diagnosable causes (exec bits, venv hijack, stale baselines,
+   CRLF hashing) — fixing the gate first is what makes the PRs mergeable at all.
 8. **Starstruck:** q-trust launch polish (quickstart/demo/release notes are already the
    account's strongest) + one upstream awesome-list PR; measure stars weekly, never buy them.
 9. **Public Sponsor ($ decision):** choose payee + monthly amount + public visibility,
    only on explicit owner authorization. Nothing was spent during this audit.
 10. **Default-branch hygiene** (owner call): sanjeevani-enterprise, the-living-frontier,
     qtrust-validity-audit defaults point at agent/feature branches.
+11. **MediSaathi web e2e repair** (blocks PR #3 and licence PR #2 merges): 3 failing
+    browser tests — `pwa-delivery` notification permission, `theme` axe dark-scheme
+    violations, `wcag22` geometry seed request — diagnose from the run traces
+    (`gh run view` on the e2e job) before touching product code.
 
 ---
 
-*Last verified: 2026-12-26. Next scheduled re-verification: after the q-trust CODEOWNERS
-decision (§9.1) or weekly, whichever comes first.*
+*Last verified: 2026-12-26 (initial audit + batch 2). Next scheduled re-verification:
+Nexus #36 outcome, YOLO badge appearance, and the q-trust CODEOWNERS decision (§9.1),
+or weekly, whichever comes first.*
