@@ -1,0 +1,241 @@
+# GitHub Achievement Roadmap — @humoge7502
+
+**Account:** [github.com/humoge7502](https://github.com/humoge7502) (Krishna Puri)
+**Audit date:** 2026-12-26 · **Method:** GitHub CLI (`gh`) + REST/GraphQL API + public profile page
+**Rule for this document:** every number below was measured on the audit date with the
+commands in [Verification](#verification-commands). GitHub does not expose achievement
+counters via API, so progress figures are labelled as *profile-verified* (badge visible on
+the profile), *API-counted* (search/GraphQL proxy), or *sampled*. No badge is claimed
+unlocked until it is visible at <https://github.com/humoge7502?tab=achievements>.
+
+> This file is the central tracker requested in the HUMOGE7502 mission. Update it after
+> every verified milestone. No artificial activity: no bought/stars-exchanged, no fake
+> co-authorship, no spam PRs/issues, no self-accepted answers.
+
+---
+
+## 1. Achievement status (verified 2026-12-26)
+
+Profile page HTML on the audit date shows exactly **3 badges**: `Quickdraw`,
+`Pair Extraordinaire` (default tier), `Pull Shark` (Bronze, label `x2`).
+
+| Achievement | Status | Verified progress | Next tier | Remaining (proxy) | Cost | Needs another person? |
+|---|---|---|---|---|---|---|
+| **Pull Shark** (2 · 16 · 128 · 1024 merged authored PRs) | ✅ Unlocked — Bronze `x2` (profile) | 89 merged authored PRs (API search count; 88 at audit start + redactlocal#1, see §7) | `x3` at 128 | **39** (38 after this roadmap PR merges) | Free | Only where repo policy requires review (q-trust: yes) |
+| **Quickdraw** (close own issue/PR ≤5 min after opening) | ✅ Unlocked (profile, single tier) | n/a — single tier | — | — | Free | No |
+| **Pair Extraordinaire** (1 · 10 · 24 · 48 merged co-authored PRs) | ✅ Unlocked — default tier (profile) | Exact GitHub counter not exposed. Sampled §4: 23 sampled merged PRs carry `Co-authored-by` trailers, **all AI-tool trailers, not humans** — not counted as genuine pairing here | `x2` at 10 *genuine human* co-authored PRs | Unknown counter; genuine-human count from sampled repos: **0 verified** | Free | **Yes** — a real collaborator with a GitHub-linked email |
+| **YOLO** (merge own PR with no review) | ⏳ Criteria met 2026-12-26, badge pending profile verification | [redactlocal#1](https://github.com/humoge7502/redactlocal/pull/1): author = merger = `humoge7502`, `reviews: []`, all 4 CI jobs green, no branch protection on `master` | Single tier | 0 — awaiting GitHub's award (profile re-check required) | Free | No (this repo/policy) |
+| **Galaxy Brain** (2 · 8 · 16 · 32 accepted discussion answers) | ❌ Locked (not on profile) | 0 accepted answers verified. 1 genuine answer posted 2026-12-26, acceptance pending (§5) | Base at 2 | **2** (pending the posted answer being accepted by author/maintainer) | Free | **Yes** — asker/maintainer must mark the answer accepted |
+| **Starstruck** (16 · 128 · 512 · 4096 stars on one owned repo) | ❌ Locked | Best repo: q-trust with **1 star** (4 forks). Account total stars: 1 | Base at 16 | **15 stars on q-trust** (or another repo reaching 16) | Free (never buy/exchange stars) | Yes — genuine stargazers |
+| **Public Sponsor** (sponsor someone publicly via GitHub Sponsors) | ❌ Locked | `sponsorshipsAsSponsor.totalCount = 0` (GraphQL, audit date) | Single tier | One public sponsorship | **Money** — recurring payment to a sponsored dev/org, amount set by the recipient's tiers | Yes — a sponsored maintainer |
+| **Finishing Touch** (1 · 4 · 16 · 32 merged PRs improving GitHub's own UI) | ⚠️ Not realistically obtainable externally today | No qualifying PRs. Catalogues list it as earnable, but qualifying work is PRs improving *GitHub's* UI; known earners appear to be GitHub staff with inaccessible PRs, and whether an external PR to a public GitHub UI repo (e.g. Primer) counts is **unconfirmed** (Community discussion #212486 unanswered by GitHub). Do not pursue via UI work in unrelated repos — that does not count | — | — | Free | GitHub maintainers/staff |
+
+Thresholds cross-checked against the community-maintained catalogue verified 2026-10-17
+(gh-achievements `llms.txt`, fetched during audit). **Excluded as not obtainable:**
+Arctic Code Vault Contributor + Mars 2020 Contributor (retired), Heart On Your Sleeve +
+Open Sourcerer (disabled/tested), Proxima Pioneer/Staffshipper/Staffuser (GitHub staff only).
+
+---
+
+## 2. Account snapshot (2026-12-26)
+
+- Authenticated `gh` account: `humoge7502`, scopes `repo, workflow, gist, read:org`.
+- Account created 2026-08-19; **0 followers / 0 following**; public repos: 17.
+- Accessible repositories: **21** (17 public, 4 private, 1 fork, 0 archived).
+- Totals (API): authored PRs 100 (89 merged, 6 open, 6 closed-unmerged — incl. today's merge),
+  authored issues 2 (both open), commit contributions 291 (GraphQL, last year window),
+  PR review contributions 5.
+- Pinned profile repos: q-trust, humoge7502 (profile), VoltHub-CSMS, MediSaathi, IntentGuard, aegistrace.
+
+## 3. Repository inventory
+
+Stars/forks/open counts measured 2026-12-26. "Disc." = Discussions enabled.
+Open-PR-heavy repos (Nexus 26, VoltHub-CSMS 9) are mostly **Dependabot-authored** —
+merging bot PRs does not advance the owner's Pull Shark (author ≠ owner) and still
+needs real review/testing per repo policy.
+
+| Repo | Vis | Lang | ★ | Forks | Default branch | Releases | Disc. | License | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| [q-trust](https://github.com/humoge7502/q-trust) | pub | Python | 1 | 4 | `main` | 7 | ✅ | MIT | 20 topics; 5 open PRs (all owner-authored), 66 open issues; heavy branch protection (37 required checks) |
+| [redactlocal](https://github.com/humoge7502/redactlocal) | pub | JavaScript | 0 | 0 | `master` | 0 | ✅* | MIT | *Enabled 2026-12-26 (§7); description+6 topics set same day; CI matrix + container job |
+| [VoltHub-CSMS](https://github.com/humoge7502/VoltHub-CSMS) | pub | JavaScript | 0 | 0 | `main` | 10 | ✅ | MIT | 20 topics; 9 open PRs (Dependabot) |
+| [MediSaathi](https://github.com/humoge7502/MediSaathi) | pub | TypeScript | 0 | 0 | `master` | 0 | ❌ | NOASSERTION | 10 topics; 1 open PR; license needs clarifying |
+| [IntentGuard](https://github.com/humoge7502/IntentGuard) | pub | Python | 0 | 0 | `main` | 0 | ❌ | MIT | No topics |
+| [sanjeevani](https://github.com/humoge7502/sanjeevani) | pub | Python | 0 | 0 | `master` | 0 | ❌ | NOASSERTION | 9 topics; 2 open PRs (Dependabot); license needs clarifying |
+| [dastakde](https://github.com/humoge7502/dastakde) | pub | TypeScript | 0 | 0 | `main` | 0 | ❌ | — none — | No topics; bot-heavy history |
+| [Nexus](https://github.com/humoge7502/Nexus) | pub | Kotlin | 0 | 0 | `master` | 1 | ❌ | — none — | 26 open PRs (mostly Dependabot; #25/#26 owner drafts); no description |
+| [pqc-readiness-brief](https://github.com/humoge7502/pqc-readiness-brief) | pub | JavaScript | 0 | 0 | `main` | 0 | ❌ | — none — | Single-commit so far; no branch protection |
+| [sahimauka](https://github.com/humoge7502/sahimauka) | pub | HTML | 0 | 0 | `main` | 0 | ❌ | — none — | No topics |
+| [muhurat](https://github.com/humoge7502/muhurat) | pub | Python | 0 | 0 | `main` | 0 | ❌ | — none — | No topics |
+| [agentpassport](https://github.com/humoge7502/agentpassport) | pub | Python | 0 | 0 | `main` | 0 | ❌ | — none — | No topics |
+| [aegistrace](https://github.com/humoge7502/aegistrace) | pub | Python | 0 | 0 | `main` | 0 | ❌ | — none — | No description/topics; pinned on profile |
+| [eeg-crossdomain](https://github.com/humoge7502/eeg-crossdomain) | pub | Python | 0 | 0 | `master` | 0 | ❌ | — none — | Research repo |
+| [qtrust-validity-audit](https://github.com/humoge7502/qtrust-validity-audit) | pub | Python | 0 | 0 | `anonymous` ⚠️ | 0 | ❌ | MIT | 7 topics; odd default branch name — owner decision |
+| [awesome-post-quantum](https://github.com/humoge7502/awesome-post-quantum) | pub | — | 0 | 0 | `master` | 0 | ❌ | — none — | **Fork** of veorq/awesome-post-quantum; upstream-PR opportunity (§6) |
+| [humoge7502](https://github.com/humoge7502/humoge7502) | pub | — | 0 | 0 | `main` | 0 | ✅ | — none — | Profile repo (this file); snake workflow on push to main |
+| the-living-frontier | **priv** | C++ | 0 | 0 | `feat/phase0-foundation` ⚠️ | 0 | ❌ | — none — | Default branch is a feature branch — owner decision |
+| sanjeevani-enterprise | **priv** | Python | 0 | 0 | `claude/sanjeevani-global-enterprise` ⚠️ | 0 | ❌ | MIT | Default branch is an agent branch — owner decision |
+| ai-agent-skills-backup | **priv** | Python | 0 | 0 | `main` | 0 | ❌ | — none — | Backup repo |
+| tusoc-eeg-biometrics | **priv** | — | 0 | 0 | `main` | 0 | ❌ | — none — | Dormant since 2026-08 |
+
+### Cross-cutting quality findings
+
+1. **No LICENSE on 10 public repos** (humoge7502, dastakde, Nexus, pqc-readiness-brief,
+   sahimauka, muhurat, awesome-post-quantum fork, eeg-crossdomain, agentpassport, aegistrace).
+   Without a licence, default copyright applies and reuse/forking is legally blocked —
+   the single highest-leverage fix for genuine open-source credibility. Pick per-repo
+   (MIT is the account's existing norm) — owner decision, not yet applied.
+2. **Unclear licences:** MediSaathi + sanjeevani show `NOASSERTION`/`Other` — publish the
+   intended terms explicitly so GitHub can identify them.
+3. **Discoverability:** most repos have **0 topics** and several have empty descriptions.
+   q-trust (20) and VoltHub-CSMS (20) are the exceptions — and they hold all account stars/forks/releases.
+4. **Discussions** enabled on only 3 public repos at audit start (q-trust, VoltHub-CSMS,
+   profile) + redactlocal (2026-12-26). Galaxy Brain needs an *answerable* (Q&A) category
+   with real questions — own-repo Q&A currently has ~zero traffic (0 followers), so
+   external communities matter more (§5).
+5. **Releases:** only q-trust (7), VoltHub-CSMS (10), Nexus (1) have any. Everything else: 0.
+6. **Identity sprawl in contributor lists:** several repos' top "contributors" are
+   agent/bot display identities (e.g. "Q-Trust Factory Agent", "sagitta-feed-bot",
+   "AegisTrace CI"), and in agentpassport/IntentGuard/dastakde/muhurat/sahimauka the
+   `humoge7502` account does not appear as a contributor at all despite owning the repos.
+   Consolidating commits onto the `humoge7502` GitHub-linked identity makes the work
+   accrue to the profile (and to Pull Shark/Pair counters) instead of unattributed labels.
+7. **q-trust governance vs. collaboration:** PR #294 (2026-12-25) made `humoge7502` the
+   *sole* code owner — collaborators keep access but can no longer satisfy the code-owner
+   review gate on `main`, and the author cannot approve their own PR. Genuine reviewed
+   merges in q-trust therefore need an owner policy decision (restore a collaborator
+   code-owner or accept PRs via a second approver path). This blocks both Pull Shark
+   merges and Pair Extraordinaire in q-trust until decided.
+
+---
+
+## 4. Pair Extraordinaire — integrity note (read before claiming progress)
+
+Sampling every merged PR in q-trust/VoltHub-CSMS/sanjeevani (recent 100 closed per repo):
+**23 merged PRs carry `Co-authored-by:` trailers — every one names an AI tool**
+(Claude/Codebuff `noreply@anthropic.com` / `noreply@codebuff.com`), none a human.
+The profile's default-tier Pair badge exists, so GitHub counted *something* (≥1), but
+its exact counter is not exposed by any API, and these trailers are **not** treated in
+this roadmap as progress toward the human-collaboration tiers (10/24/48). They must
+not be cited as pair programming with a person.
+
+Genuine path (unchanged from mission Phase 4):
+
+- A real collaborator actually contributes/d reviews work (human contributors already
+  present in q-trust history include `@abhijeetmiskin1`, `@deveshtiwari1025-debug`,
+  `@KanimozhiL16`, `@CoolCoderKrishna`, `@Gracy769`, `@renoschubert` — logins only;
+  **no emails are recorded in this document**).
+- The collaborator confirms the exact email linked to their GitHub account
+  (never invent one; the `username@users.noreply.github.com` form is only valid if
+  that is the address they actually use).
+- Commit trailer on a commit in a merged PR:
+  `Co-authored-by: their display name <confirmed-email>`, then verify attribution on the merged PR.
+- Precondition in q-trust: resolve finding #7 above (sole-code-owner gate).
+
+## 5. Galaxy Brain — status and honest pipeline
+
+- Own discussions: q-trust has 4 discussions total (3 opened by the owner,
+  0 comments on those three at audit time; categories include Q&A `isAnswerable=true`),
+  VoltHub-CSMS 0, profile repo 0. **0 accepted answers anywhere verified.**
+- External answer posted 2026-12-26 (genuine, researched against the tool's own docs):
+  [CycloneDX/cyclonedx-dotnet#1124 — CISA 2026 Minimum Elements](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506).
+  Facts checked before posting: `docs/bom-metadata.md` (template preserves
+  authors/supplier/manufacture; serial number ignored by template import), issue
+  searches (`CISA 2026` → 0 issues; nearest tracking #1109 CRA, #846 properties,
+  #976 signing), CISA's official 2026 document page. The answer explicitly does not
+  speak for maintainers or invent a timeline. **Acceptance is pending** — Galaxy Brain
+  credit exists only if the author/maintainer marks it as the answer.
+- Search lesson recorded for future sessions: most zero-comment discussions in
+  CycloneDX/OQS repos sit in non-answerable categories (Ideas/Show-and-tell);
+  answers there cannot be marked accepted and posting there earns nothing. Filter for
+  `isAnswerable=true` (Q&A) first, comments = 0, and a question answerable from
+  primary sources. Never create fake questions or self-accept.
+
+## 6. Starstruck + contribution pipeline (what actually moves the account)
+
+**Strongest Starstruck candidate: q-trust** — the only starred repo (1★), most forked
+(4 forks — people fork to use/modify), 7 releases, 20 topics, Discussions on, pinned #1
+on the profile. Needs 15 more genuine stars for the base tier. RedactLocal is the
+second candidate (now has description/topics/Discussions; needs releases/docs polish).
+Distribution that is legitimate: project READMEs/quickstarts, awesome-lists **via
+upstream PRs following their CONTRIBUTING** (e.g. this account's fork of
+veorq/awesome-post-quantum exists for exactly that), technical write-ups with measured
+claims and sources, hackathon/community demos. Never purchased/exchanged/automated stars.
+
+**Pull Shark (89 → 128 needs 39 more *genuine merged authored* PRs).** Honest sources, in order:
+
+1. **Finish open owner-authored q-trust PRs** (#222 governance gates, #297 CycloneDX
+   schema-valid CBOMs, #299/#300 refactor phases, #302 ml-inference deps) — blocked on
+   the code-owner review question (finding #7), not on code. Each needs a human reviewer.
+2. **RedactLocal follow-ups from its own `docs/KNOWN_LIMITATIONS.md`** (e.g. #7: surface
+   "signatures removed" in the verification report; product/API items) — small, tested,
+   CI-gated; no protection on `master`.
+3. **Upstream contributions** where a fix is real (e.g. CycloneDX-ecosystem issues,
+   awesome-post-quantum list PR). External merged PRs count the same for Pull Shark.
+4. **Dependabot backlogs do NOT count** (bot-authored PRs in Nexus/VoltHub/sanjeevani:
+   merging them is still good hygiene when tested, but gives no Pull Shark progress).
+
+## 7. Completed actions log (this audit session, 2026-12-26)
+
+| # | Action | Evidence |
+|---|---|---|
+| 1 | Full account audit: auth, 21 repos, per-repo PRs/issues/releases/contributors/licenses/topics/discussions, profile badge verification | This document; commands in §8 |
+| 2 | **RedactLocal CSP PR merged** — `fix(security): enforce a Content-Security-Policy on the browser page`. Fixes the repo's own documented limitation #14 / threat-model T7: meta CSP `default-src 'none'`, `script-src 'self'` (no unsafe-inline/eval), `connect-src 'none'`; `style-src` keeps a documented inline concession; `frame-ancestors` deliberately excluded (ignored in meta delivery). TDD: new `test/csp.test.mjs` RED→GREEN, full `npm test` green locally + all 4 CI jobs green (Node 22/26, Windows, container incl. in-image suite). Merged with 0 reviews (no branch protection) → YOLO criteria met, Pull Shark 88→89 | https://github.com/humoge7502/redactlocal/pull/1 |
+| 3 | RedactLocal discoverability: description set ("Client-side PDF redaction that deletes text instead of covering it."), topics `pdf, redaction, privacy-tools, local-first, pii, document-security`, Discussions enabled (all reversible repo settings) | `gh repo view humoge7502/redactlocal` |
+| 4 | Galaxy Brain: one researched answer posted to an unanswered answerable Q&A (CycloneDX/cyclonedx-dotnet #1124). Acceptance **pending** — author/maintainer must mark it | https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506 |
+| 5 | This roadmap PR in the profile repo (docs-only; owner-merged) | This PR |
+
+**Not done, deliberately:** no sponsorship (money — needs explicit owner decision, §1),
+no Finishing Touch attempt (no confirmed external route), no q-trust merges (review gate),
+no Dependabot mass-merges, no licence/topic changes beyond redactlocal (owner decisions),
+no default-branch renames (owner decisions, §3 flags).
+
+## 8. Verification commands
+
+```bash
+# Identity + badges (badges are only on the profile page, not in any API)
+gh auth status
+# open https://github.com/humoge7502?tab=achievements
+
+# Pull Shark proxy count (GitHub's internal counter may differ slightly)
+gh api 'search/issues?q=author:humoge7502+type:pr+is:merged&per_page=1' --jq '.total_count'
+
+# Starstruck proxy (max stars on any owned repo)
+gh repo list humoge7502 --limit 200 --json name,stargazerCount --jq 'max_by(.stargazerCount)'
+
+# Public Sponsor (0 = locked)
+gh api graphql -f query='query($l:String!){user(login:$l){sponsorshipsAsSponsor(first:5){totalCount}}}' -F l=humoge7502
+
+# Galaxy Brain: check whether the posted answer was accepted
+gh api graphql -f query='query($o:String!,$n:String!,$d:Int!){repository(owner:$o,name:$n){discussion(number:$d){answerChosenAt,comments(first:5){nodes{author{login},isAnswer}}}}}}' -F o=CycloneDX -F n=cyclonedx-dotnet -F d=1124
+
+# YOLO evidence for redactlocal#1
+gh pr view 1 -R humoge7502/redactlocal --json author,mergedBy,reviews,state,title
+```
+
+## 9. Next actions (owner decisions first)
+
+1. **Decide q-trust CODEOWNERS** (finding #7): restore a collaborator code-owner or
+   document an alternate approval path — unblocks 5 open PRs + genuine Pair work.
+2. **Verify YOLO badge** at the achievements tab; if awarded, update §1 and strike the ⏳.
+3. **Pick licences** for the 10 unlicensed public repos (MIT recommended to match account norm)
+   and publish intended terms for MediSaathi/sanjeevani.
+4. **Set topics/descriptions** on the remaining repos from their existing one-line READMEs
+   (template: redactlocal, done 2026-12-26).
+5. **Galaxy Brain:** watch #1124 for acceptance; repeat the §5 filter for 1–2 more
+   answerable Q&A threads (CycloneDX/OQS/Python communities) — quality bar: primary-source
+   verified, no filler. 2 accepted = base tier.
+6. **Pair Extraordinaire:** approach a named collaborator, get their confirmed
+   GitHub-linked email, pair on one scoped issue, verify trailer attribution post-merge.
+7. **Pull Shark → 128:** work the §6 pipeline; re-run §8 count after each merge.
+8. **Starstruck:** q-trust launch polish (quickstart/demo/release notes are already the
+   account's strongest) + one upstream awesome-list PR; measure stars weekly, never buy them.
+9. **Public Sponsor ($ decision):** choose payee + monthly amount + public visibility,
+   only on explicit owner authorization. Nothing was spent during this audit.
+10. **Default-branch hygiene** (owner call): sanjeevani-enterprise, the-living-frontier,
+    qtrust-validity-audit defaults point at agent/feature branches.
+
+---
+
+*Last verified: 2026-12-26. Next scheduled re-verification: after the q-trust CODEOWNERS
+decision (§9.1) or weekly, whichever comes first.*
