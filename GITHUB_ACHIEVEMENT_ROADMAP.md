@@ -1,7 +1,7 @@
 # GitHub Achievement Roadmap — @humoge7502
 
 **Account:** [github.com/humoge7502](https://github.com/humoge7502) (Krishna Puri)
-**Audit date:** 2026-12-26 (initial audit) · **Last updated:** 2026-12-26, batch 3 (§7 rows 16+) · **Method:** GitHub CLI (`gh`) + REST/GraphQL API + public profile page
+**Audit date:** 2026-12-26 (initial audit) · **Last updated:** 2026-12-27, batch 4 (§7 rows 20+) · **Method:** GitHub CLI (`gh`) + REST/GraphQL API + public profile page
 **Rule for this document:** every number below was measured on the audit date with the
 commands in [Verification](#verification-commands). GitHub does not expose achievement
 counters via API, so progress figures are labelled as *profile-verified* (badge visible on
@@ -21,10 +21,10 @@ Profile page HTML on the audit date shows exactly **3 badges**: `Quickdraw`,
 
 | Achievement | Status | Verified progress | Next tier | Remaining (proxy) | Cost | Needs another person? |
 |---|---|---|---|---|---|---|
-| **Pull Shark** (2 · 16 · 128 · 1024 merged authored PRs) | ✅ Unlocked — Bronze `x2` (profile) | 105 merged authored PRs (API search count, 2026-12-26 batch 3; 88 at audit start + 17 genuine merges today: redactlocal #1/#2, profile #1–#3, MIT #1 on pqc-readiness-brief/muhurat/eeg-crossdomain/sahimauka/dastakde/aegistrace, sahimauka #2, aegistrace #2, agentpassport #2/#1, sanjeevani #18/#17, VoltHub #51) | `x3` at 128 | **23** | Free | Only where repo policy requires review (q-trust: yes) |
+| **Pull Shark** (2 · 16 · 128 · 1024 merged authored PRs) | ✅ Unlocked — Bronze `x2` (profile) | **110 merged authored PRs** before this PR, **111** once it merges (API search count 2026-12-27; 88 at audit start + 22 genuine merges since — batch 3 added MediSaathi #3/#2 and Nexus #36, batch 4 adds Nexus #35 + this roadmap PR) | `x3` at 128 | **17** | Free | Only where repo policy requires review (q-trust: yes) |
 | **Quickdraw** (close own issue/PR ≤5 min after opening) | ✅ Unlocked (profile, single tier) | n/a — single tier | — | — | Free | No |
 | **Pair Extraordinaire** (1 · 10 · 24 · 48 merged co-authored PRs) | ✅ Unlocked — default tier (profile) | Exact GitHub counter not exposed. Sampled §4: 23 sampled merged PRs carry `Co-authored-by` trailers, **all AI-tool trailers, not humans** — not counted as genuine pairing here | `x2` at 10 *genuine human* co-authored PRs | Unknown counter; genuine-human count from sampled repos: **0 verified** | Free | **Yes** — a real collaborator with a GitHub-linked email |
-| **YOLO** (merge own PR with no review) | ⏳ Criteria met 17× on 2026-12-26, badge still NOT awarded at last check (~10:25 UTC, ~4h after first qualifying merge) | [redactlocal#1](https://github.com/humoge7502/redactlocal/pull/1) (author = merger = `humoge7502`, `reviews: []`, 4/4 CI green, no protection) plus 16 more owner-authored zero-review merges across 10 repos (all `reviews: []`, checks green where present). Profile HTML still lists only Quickdraw / Pair / Pull Shark | Single tier | 0 — GitHub-side lag or an undocumented condition (squash merge? age of account? reviewed-discussion count? NOT inferable from docs). Not claimed | Free | No |
+| **YOLO** (merge own PR with no review) | ⏳ Criteria met by all 22 owner-authored zero-review merges on 2026-12-26/27, badge still NOT awarded at last check (2026-12-27 ~07:00 UTC, >24h after the first qualifying merge) | [redactlocal#1](https://github.com/humoge7502/redactlocal/pull/1) (author = merger = `humoge7502`, `reviews: []`, 4/4 CI green, no protection) plus 16 more owner-authored zero-review merges across 10 repos (all `reviews: []`, checks green where present). Profile HTML still lists only Quickdraw / Pair / Pull Shark | Single tier | 0 — GitHub-side lag or an undocumented condition (squash merge? age of account? reviewed-discussion count? NOT inferable from docs). Not claimed | Free | No |
 | **Galaxy Brain** (2 · 8 · 16 · 32 accepted discussion answers) | ❌ Locked (not on profile) | 0 accepted answers verified. 1 genuine answer posted 2026-12-26, acceptance pending (§5) | Base at 2 | **2** (pending the posted answer being accepted by author/maintainer) | Free | **Yes** — asker/maintainer must mark the answer accepted |
 | **Starstruck** (16 · 128 · 512 · 4096 stars on one owned repo) | ❌ Locked | Best repo: q-trust with **1 star** (4 forks). Account total stars: 1 | Base at 16 | **15 stars on q-trust** (or another repo reaching 16) | Free (never buy/exchange stars) | Yes — genuine stargazers |
 | **Public Sponsor** (sponsor someone publicly via GitHub Sponsors) | ❌ Locked | `sponsorshipsAsSponsor.totalCount = 0` (GraphQL, audit date) | Single tier | One public sponsorship | **Money** — recurring payment to a sponsored dev/org, amount set by the recipient's tiers | Yes — a sponsored maintainer |
@@ -200,9 +200,14 @@ claims and sources, hackathon/community demos. Never purchased/exchanged/automat
 | 16 | **MediSaathi #3 progressed (still open):** dataset LF-normalization **works in CI — api job PASS**; deps commit (audit-fix lockfile + `effect` override because `@prisma/config` exact-pins vulnerable effect and latest prisma still pins a vulnerable one) made **web (next.js) PASS**; e2e commit (`MEDISAATHI_RATE_WRITE=600` test-server env — seed 429s were the shared anon 60/min write bucket) — **local e2e 62 passed / 2 designed skips**. In CI e2e now fails only on two 320px reflow checks (copilot cards 323px, family doc 330px; Linux-font-dependent, pass on local Windows Chrome). Parked with precise triage comment; needs Linux-font repro to fix at component level | MediSaathi PR #3 + e2e comment |
 | 17 | **Nexus #36 (open, 10/11 jobs pass):** commit 3 fixed 2 real lint errors — `LocalDate.ofInstant` (API 34) called at minSdk 26 in `core/common/Extensions.kt` → `LocalDateTime.ofInstant(...).toLocalDate()` (crash on API 26–33). Commit 4 fixed `Task '\' not found` in the emulator-runner script (backslash continuations mangled by the runner → YAML folded scalar; verified by parsing). Instrumentation then **actually ran** (40+ tests across 9 modules) and found 1 genuine failure: `StationSmokeTest.everyStation_opensWithoutCrashing` — `IllegalStateException: No compose hierarchies found in the app` (needs emulator/logcat to diagnose; not merged over a failing check). Licence #35 queued behind | Nexus PR #36 |
 | 18 | **VoltHub-CSMS #51 merged** (protected branch, all 10 required checks green): `load.yml` never set `RATE_LIMIT_OFF=1` although the repo's own RL-4 test says "load tests rely on it" and compose forwards it — nightly k6 was hitting the 60/min DRIVER throttle (99.71% failed, 58 ok ≈ 60/min). Second commit cleared the `security` job's npm audit (cross-spawn critical, ws high, semver, glob/minimatch via c8) — `npm audit fix` both lockfiles + root `overrides` glob ^15.0.15/minimatch ^11.0.27; verified audit 0, c8 works, ratelimit 8/8, eslint/prettier pass. Nightly load will prove the k6 part | https://github.com/humoge7502/VoltHub-CSMS/pull/51 |
-| 19 | **YOLO re-check:** profile HTML still shows only Quickdraw / Pair Extraordinaire / Pull Shark x2 after 17 owner-authored zero-review green merges on 2026-12-26 (~4h). Criteria met per docs; award not visible. Recorded as pending, not claimed | `https://github.com/humoge7502?tab=achievements` |
+| 19 | **YOLO re-check (2026-12-26 ~10:25 UTC and again 2026-12-27 ~07:00 UTC):** profile HTML still shows only Quickdraw / Pair Extraordinaire / Pull Shark x2 after all 22 owner-authored zero-review green merges. Criteria met per docs; award not visible >24h later. Recorded as pending, not claimed | `https://github.com/humoge7502?tab=achievements` |
 
-**Batch-3 merged total: 105 authored PRs merged** (88 at audit start + 17 today). Open queue: Nexus #36 (→ #35), MediSaathi #3 (→ #2), both blocked on genuine product/test failures now documented.
+| 20 | **MediSaathi #3 merged (all 6 required checks green)** — LF-normalized dataset hashing (CI manifest drift gone), `effect` override audit fix, seed-429 test budget, and the **320px reflow fix** for copilot/family. Root cause measured in a Linux `oven/bun` container: grid tracks sized to input min-content — copilot input row 215px → column 323px; family "Caregiver name" input 272px → column 314px → doc 330px. Fixed with `min-w-0` on columns/inputs + `break-words` on message text (no `overflow-x: hidden`, no test changes). Linux container verification: wcag22 14/14, full e2e 62 passed / 2 designed skips | https://github.com/humoge7502/MediSaathi/pull/3 |
+| 21 | **MediSaathi #2 merged** — MIT licence detectable; GitHub now reports `licenseInfo: mit` (was NOASSERTION) | https://github.com/humoge7502/MediSaathi/pull/2 |
+| 22 | **Nexus #36 merged — all 12 jobs green incl. Instrumentation Tests (API 35, 16m7s)**. After lint/detekt/audit/emulator-script fixes, instrumentation ran and surfaced one real failure: `StationSmokeTest` — "No compose hierarchies found" = the system POST_NOTIFICATIONS dialog covering the activity on a fresh emulator (the test's own "DON'T ALLOW" matcher missed API 35's "Don't allow"). Fixed in the test: `ExternalResource` rule at order 0 pre-grants POST_NOTIFICATIONS via UiAutomation before the Compose rule launches MainActivity; dismiss matcher handles sentence-case; poll loop answers foreground dialogs every iteration. No new dependency, no assertions removed | https://github.com/humoge7502/Nexus/pull/36 |
+| 23 | **Nexus #35 merged (2026-12-27 06:59 UTC)** — MIT licence; GitHub now reports `licenseInfo: mit`. Its CI on the fixed master passed all 12 jobs incl. Instrumentation Tests (14m59s) | https://github.com/humoge7502/Nexus/pull/35 |
+
+**Batch-4 merged total: 110 authored PRs merged before this PR (111 with it)** — 88 at audit start + 22 genuine merges, plus this roadmap PR. Every previously-open item in the queue is now merged: MediSaathi #3/#2, Nexus #36/#35, VoltHub #51, and the licence/CI batches. All accessible repos' main branches are green; only q-trust's 5 owner-authored PRs remain untouched because its own sole-code-owner review gate blocks self-merge (owner decision, §9.1).
 
 **Not done, deliberately:** no sponsorship (money — needs explicit owner decision, §1),
 no Finishing Touch attempt (no confirmed external route), no q-trust merges (review gate),
@@ -248,32 +253,32 @@ gh pr view 1 -R humoge7502/redactlocal --json author,mergedBy,reviews,state,titl
    verified, no filler. 2 accepted = base tier.
 6. **Pair Extraordinaire:** approach a named collaborator, get their confirmed
    GitHub-linked email, pair on one scoped issue, verify trailer attribution post-merge.
-7. **Pull Shark → 128:** **105 merged** at batch-3 count (23 to go). Open queue: Nexus #36
-   (fix `StationSmokeTest`: re-run once for flakiness, then logcat/artifact diagnosis; on
-   emulator), then #35 licence; MediSaathi #3 (fix copilot/family 320px reflow under
-   Linux fonts), then #2 licence. Batch-2/3 lesson: most repos' CI was red for pre-existing,
-   small, diagnosable causes (exec bits, venv hijack, stale baselines, CRLF hashing,
-   coverage/audit drift, runner script mangling) — fixing the gate first is what makes the
-   PRs mergeable at all; each green gate then exposes the next genuine product defect
-   (Nexus API-34 crash, 320px reflow, StationSmokeTest).
+7. **Pull Shark → 128:** **111 merged** at batch-4 count (17 to go). The two big blockers
+   were diagnosed to root cause and fixed: Nexus StationSmokeTest (POST_NOTIFICATIONS
+   dialog covering the Compose root → pre-grant rule) and MediSaathi 320px reflow
+   (input min-content sizing the grid track → min-w-0). Next genuine candidates: the
+   stale `Nexus` Dependabot backlog (bot-authored — does not count for Pull Shark),
+   q-trust's 5 open owner PRs (blocked by the sole-code-owner review gate, §9.1), and
+   new feature/fix work. Batch-2/3 lesson stands: most repos' CI was red for pre-existing,
+   small, diagnosable causes — fixing the gate first is what makes PRs mergeable; each
+   green gate then exposes the next genuine product defect.
 8. **Starstruck:** q-trust launch polish (quickstart/demo/release notes are already the
    account's strongest) + one upstream awesome-list PR; measure stars weekly, never buy them.
 9. **Public Sponsor ($ decision):** choose payee + monthly amount + public visibility,
    only on explicit owner authorization. Nothing was spent during this audit.
 10. **Default-branch hygiene** (owner call): sanjeevani-enterprise, the-living-frontier,
     qtrust-validity-audit defaults point at agent/feature branches.
-11. **MediSaathi web e2e repair** (blocks PR #3 and licence PR #2 merges): seed 429s are
-    fixed (test-server `MEDISAATHI_RATE_WRITE=600`, local 62/2 skipped). Remaining failures
-    are two 320px reflow checks — `copilot` cards 323px (grid/flex items without `min-w-0`,
-    long unbreakable message/footer content), `family` doc 330px — reproducible only under
-    CI's Linux font metrics so far. Reproduce in a Linux container with Chromium, then fix
-    at the component level (`min-w-0` / `break-words`), never with `overflow-x: hidden`.
+11. ~~**MediSaathi web e2e repair**~~ — **done in batch 4** (§7 row 20): merged PR #3
+    turned api/web/e2e green and PR #2 made MIT detectable. Reproduced under Linux fonts
+    in an `oven/bun` + Playwright chromium container; fixed with `min-w-0` / `break-words`
+    at the component level; verified wcag22 14/14 and full e2e 62 passed / 2 designed skips.
 12. **VoltHub nightly load verification** (after #51): next `load` run should show
     `discover 200` succeeding and meaningful p95 numbers (owner can `gh workflow run load.yml`
     on main to verify sooner).
 
 ---
 
-*Last verified: 2026-12-26 (initial audit + batch 3). Next scheduled re-verification:
-YOLO badge appearance, Nexus #35/#36, MediSaathi #2/#3, VoltHub nightly load, and the
-q-trust CODEOWNERS decision (§9.1), or weekly, whichever comes first.*
+*Last verified: 2026-12-27 (initial audit + batch 4). Next scheduled re-verification:
+YOLO badge appearance, VoltHub nightly load, the q-trust CODEOWNERS decision (§9.1),
+Galaxy #1124 acceptance, and the next Starstruck/Sponsor decisions, or weekly, whichever
+comes first.*
