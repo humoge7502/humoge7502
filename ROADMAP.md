@@ -5,19 +5,22 @@
 
 ## Current position
 
-- **22 owned repositories**: 18 public, 4 private, 2 forks, 0 archived.
+- **23 owned repositories**: 19 public, 4 private, 3 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **1 verified external repository with merged contributions**:
-  `dev25bansal-ops/OrbitDeck` (7 merged PRs).
-- **139 merged authored pull requests** across owned and external repositories.
+- **0 tracked external repositories with merged contributions.** At the owner's
+  instruction, contributions in excluded-account repositories are omitted from
+  every count and those projects are not targeted for new work.
+- **133 tracked merged authored pull requests**, all in owned repositories.
   The latest verified merge is
   [q-trust#322](https://github.com/humoge7502/q-trust/pull/322), approved by
   `Gracy769` on 2026-12-28.
-- **1 external pull request open for review**:
+- **2 external pull requests open for review**:
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
-  adds regression tests for security headers and model caching. It is not
-  counted as merged until the maintainer merges it.
+  adds regression tests for security headers and model caching, and
+  [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
+  reports a missing scene file in one clear line with regression tests. Neither
+  is counted as merged until the maintainer merges it.
 - **1 observed star** across all public repositories; 4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
 - **1 researched discussion reply is pending acceptance**:
@@ -33,6 +36,8 @@
 - [x] Add daily, weekly, and monthly GitHub Actions.
 - [x] Restore the owner's original animated README exactly (`5daab92`) and lock the
       automation to milestone-only reporting. The README is owner-controlled.
+- [x] Omit owner-excluded accounts from contribution counts, the contribution
+      calendar adjustment, open-work queries, and discovery, with unit coverage.
 - [x] Trigger each workflow manually on `main` and confirm a successful run:
       [daily](https://github.com/humoge7502/humoge7502/actions/runs/52336364812),
       [weekly achievements](https://github.com/humoge7502/humoge7502/actions/runs/52337783238),
@@ -73,7 +78,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 138 merged authored PRs observed; Gold at 1,024 is 886 away | Sustain real external contribution. Do not manufacture 886 PRs. |
+| Pull Shark | Silver `x3`; 133 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 891 away | Sustain real external contribution. Do not manufacture 891 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |
@@ -109,4 +114,6 @@
 No fake activity, no star purchases or exchanges, no fabricated co-authors, no
 security-check bypasses, no unreviewed dangerous merges, no account-security or
 visibility changes, and no spending. Reputation and engineering quality take
-precedence over badge count.
+precedence over badge count. Accounts listed in `EXCLUDED_ACCOUNTS` in
+`automation/github_growth.py` are excluded from all counting and discovery; their
+projects receive no contributions.
