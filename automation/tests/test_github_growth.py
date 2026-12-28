@@ -14,10 +14,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from achievement_rules import RULE_BY_SLUG  # noqa: E402
 from github_growth import (  # noqa: E402
     evaluate_rule,
+    has_open_linked_pull_request,
     md_cell,
     parse_achievements,
     parse_pinned_repos,
     replace_marker_block,
+    screen_open_issue,
 )
 
 
@@ -151,6 +153,65 @@ class ParsingAndRenderingTests(unittest.TestCase):
     def test_marker_replacement_fails_closed(self) -> None:
         with self.assertRaises(RuntimeError):
             replace_marker_block("no markers", "DISCOVERY", "new")
+
+
+class DiscoveryScreeningTests(unittest.TestCase):
+    OPEN_UNCLAIMED_ISSUE = {
+        "state": "open",
+        "assignee": None,
+        "assignees": [],
+        "comments": 0,
+    }
+
+    def test_accepts_untouched_open_issue_without_linked_pull_request(self) -> None:
+        self.assertTrue(screen_open_issue(self.OPEN_UNCLAIMED_ISSUE, []))
+
+    def test_rejects_issue_with_claim_or_maintainer_comment(self) -> None:
+        issue = {**self.OPEN_UNCLAIMED_ISSUE, "comments": 1}
+        self.assertFalse(screen_open_issue(issue, []))
+
+    def test_rejects_assigned_or_closed_issue(self) -> None:
+        assigned = {
+            **self.OPEN_UNCLAIMED_ISSUE,
+            "assignees": [{"login": "contributor"}],
+        }
+        closed = {**self.OPEN_UNCLAIMED_ISSUE, "state": "closed"}
+        self.assertFalse(screen_open_issue(assigned, []))
+        self.assertFalse(screen_open_issue(closed, []))
+
+    def test_rejects_issue_with_open_linked_pull_request(self) -> None:
+        timeline = [
+            {
+                "event": "cross-referenced",
+                "source": {
+                    "issue": {
+                        "state": "open",
+                        "pull_request": {"url": "https://api.github.com/repos/x/y/pulls/1"},
+                    }
+                },
+            }
+        ]
+        self.assertTrue(has_open_linked_pull_request(timeline))
+        self.assertFalse(screen_open_issue(self.OPEN_UNCLAIMED_ISSUE, timeline))
+
+    def test_ignores_closed_pull_request_and_unrelated_reference(self) -> None:
+        timeline = [
+            {
+                "event": "cross-referenced",
+                "source": {
+                    "issue": {
+                        "state": "closed",
+                        "pull_request": {"url": "https://api.github.com/repos/x/y/pulls/1"},
+                    }
+                },
+            },
+            {
+                "event": "cross-referenced",
+                "source": {"issue": {"state": "open"}},
+            },
+        ]
+        self.assertFalse(has_open_linked_pull_request(timeline))
+        self.assertTrue(screen_open_issue(self.OPEN_UNCLAIMED_ISSUE, timeline))
 
 
 class WorkflowIntegrityTests(unittest.TestCase):

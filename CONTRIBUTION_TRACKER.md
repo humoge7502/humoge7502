@@ -63,13 +63,16 @@ merge.
 
 ## Automated discovery
 
-The weekly workflow screens recent, unassigned issues in public repositories
-outside this account. The ranking is a triage aid only: it does not prove that
-an issue is unclaimed, reproducible, or appropriate. Check for linked PRs and
-read the repository's contribution guide before writing code.
+The weekly workflow screens recent, open, unassigned, zero-comment issues in
+public repositories outside this account. It refreshes each issue and its
+timeline, dropping any issue already assigned or linked to an open pull request.
+The ranking is a triage aid only: it does not prove an issue is unclaimed,
+reproducible, or appropriate. Check the issue body for a self-claim, recheck for
+new comments or PRs, and read the repository's contribution guide before writing
+code.
 
 <!-- AUTOMATED:DISCOVERY_START -->
-_Last automated scan: `2026-12-28T16:22:34Z`. 12 screened leads; none are claimed or assigned._
+_Last automated scan: `2026-12-28T18:00:06Z`. 12 screened leads; none had comments, an assignee, or an open linked PR at scan time._
 
 These are machine-ranked discovery leads, not verified work. Before acting: read
 `CONTRIBUTING`, confirm the issue is still open and unassigned, check for linked or
@@ -77,18 +80,18 @@ competing PRs, and reproduce the problem locally.
 
 | Issue | Repository | Labels | Comments | Stars | Updated |
 | --- | --- | --- | ---: | ---: | --- |
-| [Console: clearer loading, empty and error states on the Tasks and Observations pages](https://github.com/Lumen-Labs/brainapi2/issues/222) | Lumen-Labs/brainapi2 | good first issue, help wanted | 1 | 566 | 2026-12-28 |
-| [Unit test `_parse_addresses`.](https://github.com/crickets-and-comb/bfb_delivery/issues/98) | crickets-and-comb/bfb_delivery | enhancement, good first issue, help wanted, test coverage | 1 | 6 | 2026-12-28 |
-| [Accept CSVs in `split_chunked_route`](https://github.com/crickets-and-comb/bfb_delivery/issues/81) | crickets-and-comb/bfb_delivery | enhancement, good first issue, help wanted, user request | 1 | 6 | 2026-12-28 |
-| [\[Refactor/Docs\]: Migrate Repository References and Architectural Namespaces from AgentMesh to FaultPlane](https://github.com/FaultPlane/FaultPlane/issues/44) | FaultPlane/FaultPlane | documentation, enhancement, help wanted, good first issue | 1 | 6 | 2026-12-28 |
-| [The install line the console hands over for an app's chat leaves out lucide-react, so a yarn project is missing it](https://github.com/stigmer/stigmer/issues/4222) | stigmer/stigmer | bug, good first issue, component: sdk-typescript | 1 | 161 | 2026-12-28 |
-| [Docs: show how to turn category counts into sampling probabilities](https://github.com/rodrigo-arenas/Sklearn-genetic-opt/issues/447) | rodrigo-arenas/Sklearn-genetic-opt | documentation, good first issue | 2 | 398 | 2026-12-28 |
-| [telemetry: a Confluence refusal that has its code in `errors` is recorded with no error code](https://github.com/brekkylab/backlot/issues/2149) | brekkylab/backlot | help wanted, telemetry | 0 | 237 | 2026-12-28 |
-| [\[BUG\] collapse() can give a generated cluster and an untouched node the same bound ID](https://github.com/graphistry/pygraphistry/issues/3276) | graphistry/pygraphistry | bug, help wanted, ai-friendly | 1 | 2594 | 2026-12-28 |
-| [MNT Decouple the static landing page updates from a release](https://github.com/fairlearn/fairlearn/issues/1494) | fairlearn/fairlearn | help wanted, maintenance | 1 | 2323 | 2026-12-28 |
-| [bug(elements): changing the value attribute on <m-tabs> recreates the tab bar](https://github.com/floor/material/issues/2395) | floor/material | bug, component/tabs, good first issue | 2 | 61 | 2026-12-28 |
-| [\[Feat\] Add .ics Calendar Export Timezone (Asia/Kolkata) & Midnight Rollover Tests](https://github.com/CoderSoham345/Mumbai_commute-disruption/issues/121) | CoderSoham345/Mumbai_commute-disruption | accessibility, enhancement, good first issue, wocs, level 2, Swoc2027 | 1 | 7 | 2026-12-28 |
-| [feat(report): add --format sarif so failures show up in GitHub code scanning](https://github.com/ramnnn2006/constare/issues/71) | ramnnn2006/constare | enhancement, help wanted, ci, cli, SWoC27, woc-2027 | 2 | 6 | 2026-12-28 |
+| [Build a flashcard deck on course roles and permissions \[DECK-course-permissions\]](https://github.com/Berserk-hub150/moodle-ai-skill-navigator/issues/250) | Berserk-hub150/moodle-ai-skill-navigator | help wanted, good first issue, micro-contribution, up-for-grabs | 0 | 281 | 2026-12-28 |
+| [Build a flashcard deck on checking generated answers \[DECK-source-checking\]](https://github.com/Berserk-hub150/moodle-ai-skill-navigator/issues/249) | Berserk-hub150/moodle-ai-skill-navigator | help wanted, good first issue, micro-contribution, up-for-grabs | 0 | 281 | 2026-12-28 |
+| [Add failure modes guidance for Finding titles \[MC-110\]](https://github.com/Berserk-hub150/skillhawk/issues/354) | Berserk-hub150/skillhawk | help wanted, good first issue, up-for-grabs, micro-contribution | 0 | 124 | 2026-12-28 |
+| [Add beginner explanation guidance for Finding titles \[MC-109\]](https://github.com/Berserk-hub150/skillhawk/issues/353) | Berserk-hub150/skillhawk | help wanted, good first issue, up-for-grabs, micro-contribution | 0 | 124 | 2026-12-28 |
+| [Share fixed-origin viewport fixtures and test horizontal panning across font changes](https://github.com/8f4e/8f4e/issues/1786) | 8f4e/8f4e | help wanted, good first issue, easy | 0 | 46 | 2026-12-28 |
+| [\[Content\] Write the v2.18.0 release announcement: a short social thread and a LinkedIn post](https://github.com/IkarusAILabs/SafeAI/issues/398) | IkarusAILabs/SafeAI | help wanted, good first issue, marketing, community | 0 | 35 | 2026-12-28 |
+| [\[Advocacy\] Draft outreach posts to find independent reviewers for SafeAI's research studies](https://github.com/IkarusAILabs/SafeAI/issues/400) | IkarusAILabs/SafeAI | help wanted, good first issue, marketing, community | 0 | 35 | 2026-12-28 |
+| [\[Good first issue\] Prepare release screenshot alt-text pack EN/BN](https://github.com/hasan2733/panic-support-website/issues/569) | hasan2733/panic-support-website | help wanted, good first issue | 0 | 7 | 2026-12-28 |
+| [\[Good first issue\] Add companion help/FAQ link and anchor tests](https://github.com/hasan2733/panic-support-website/issues/568) | hasan2733/panic-support-website | help wanted, good first issue | 0 | 7 | 2026-12-28 |
+| [\[Feature\] Add seperate files switch](https://github.com/p2r3/convert/issues/848) | p2r3/convert | enhancement, good first issue | 0 | 4297 | 2026-12-28 |
+| [添加一个非常重要的数据源](https://github.com/ktwu01/benchmark-radar/issues/1849) | ktwu01/benchmark-radar | good first issue, model-card, urgent | 0 | 494 | 2026-12-28 |
+| [Clearing the advertisement search does not restore the list](https://github.com/PalisadoesFoundation/talawa-admin/issues/7631) | PalisadoesFoundation/talawa-admin | bug, good first issue, unapproved, test | 0 | 264 | 2026-12-28 |
 <!-- AUTOMATED:DISCOVERY_END -->
 
 ## Quality gates for every submitted change

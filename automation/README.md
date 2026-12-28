@@ -112,6 +112,7 @@ badge as freely obtainable.
   runtime dependency on BeautifulSoup or lxml.
 - The workflow uses official pinned actions (`actions/checkout` and
   `actions/upload-artifact`) at immutable commit SHAs.
-- The discovery job does not claim that any candidate is unassigned or
-  unclaimed beyond the search filters; its generated table explicitly requires
-  manual verification before work starts.
+- The discovery search requires zero comments, then refreshes each candidate
+  issue and timeline to drop assignments, closures, and open linked pull
+  requests. A maintainer or author can still state intent inside the issue body,
+  so read the full issue before claiming it.

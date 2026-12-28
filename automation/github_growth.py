@@ -945,13 +945,42 @@ DISCOVERY_QUERIES = (
 )
 
 
+def has_open_linked_pull_request(timeline: Iterable[dict[str, Any]]) -> bool:
+    """Return whether the issue timeline contains an open pull request."""
+    for event in timeline:
+        if not isinstance(event, dict) or event.get("event") != "cross-referenced":
+            continue
+        source_issue = (event.get("source") or {}).get("issue") or {}
+        if source_issue.get("pull_request") and source_issue.get("state") == "open":
+            return True
+    return False
+
+
+def screen_open_issue(
+    issue: dict[str, Any] | None,
+    timeline: Iterable[dict[str, Any]],
+) -> bool:
+    """Keep only open, unassigned, untouched issues with no open linked PR."""
+    if not isinstance(issue, dict) or issue.get("state") != "open":
+        return False
+    if issue.get("assignee") or issue.get("assignees"):
+        return False
+    try:
+        comments = int(issue.get("comments") or 0)
+    except (TypeError, ValueError):
+        return False
+    if comments != 0:
+        return False
+    return not has_open_linked_pull_request(timeline)
+
+
 def discover_opportunities(api: GitHubAPI) -> list[dict[str, Any]]:
     today = utc_now()
     cutoff = (today - timedelta(days=45)).date().isoformat()
     candidates: dict[str, dict[str, Any]] = {}
     for label, qualifiers in DISCOVERY_QUERIES:
         query = (
-            f"is:issue is:open no:assignee comments:0..3 updated:>={cutoff} {qualifiers}"
+            f"is:issue is:open no:assignee comments:0 updated:>={cutoff} {qualifiers}"
         )
         try:
             result = api.search_issues(query, per_page=20, sort="updated", order="desc")
@@ -987,9 +1016,23 @@ def discover_opportunities(api: GitHubAPI) -> list[dict[str, Any]]:
         candidates.values(),
         key=lambda item: item.get("updated_at") or "",
         reverse=True,
-    )[:30]
+    )[:60]
     enriched: list[dict[str, Any]] = []
     for candidate in ranked_input:
+        try:
+            issue = api.request_json(
+                "GET",
+                f"/repos/{candidate['repository']}/issues/{candidate['number']}",
+                allow_not_found=True,
+            )
+            timeline = api.paginate(
+                f"/repos/{candidate['repository']}/issues/{candidate['number']}/timeline",
+                max_pages=1,
+            )
+        except (GitHubError, RuntimeError):
+            continue
+        if not issue or not screen_open_issue(issue, timeline):
+            continue
         try:
             repo = api.request_json(
                 "GET", f"/repos/{candidate['repository']}", allow_not_found=True
@@ -1091,7 +1134,7 @@ def run_weekly_discovery(api: GitHubAPI) -> None:
     }
     write_json("discovery.json", state)
     lines = [
-        f"_Last automated scan: `{generated}`. {len(candidates)} screened leads; none are claimed or assigned._",
+        f"_Last automated scan: `{generated}`. {len(candidates)} screened leads; none had comments, an assignee, or an open linked PR at scan time._",
         "",
         "These are machine-ranked discovery leads, not verified work. Before acting: read",
         "`CONTRIBUTING`, confirm the issue is still open and unassigned, check for linked or",
