@@ -1,6 +1,6 @@
 # Profile Audit
 
-> Generated `2026-12-28T16:06:45Z` from public profile data. Pins and metadata
+> Generated `2026-12-28T16:24:03Z` from public profile data. Pins and metadata
 > may require the GitHub web UI; this audit reports evidence, not unverified claims.
 
 ## Identity and metadata
@@ -19,8 +19,8 @@
 | Public repositories | 17 | Set |
 | Open to work | True | Set |
 
-- README size: **9,330 characters**.
-- README sections detected: `Featured Projects`=no, `Open Source`=no, `Verified Achievements`=no, `GitHub Activity`=no, `Connect`=yes.
+- README size: **7,851 characters**.
+- README sections detected: `Featured Projects`=yes, `Open Source`=yes, `Verified Achievements`=yes, `GitHub Activity`=yes, `Connect`=yes.
 - Social links configured on the GitHub profile: none
 
 ## Pin review
@@ -52,10 +52,10 @@ use a showcase slot to demonstrate engineering work.
 | [IntentGuard](https://github.com/humoge7502/IntentGuard) | 8/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-09-12 |
 | [dastakde](https://github.com/humoge7502/dastakde) | 7/12 | 0 | 0 | 1 workflow(s) | no | yes | MIT | 2026-12-28 |
 | [eeg-crossdomain](https://github.com/humoge7502/eeg-crossdomain) | 5/12 | 0 | 0 | none | yes | no | MIT | 2026-12-26 |
+| [sahimauka](https://github.com/humoge7502/sahimauka) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-26 |
 | [muhurat](https://github.com/humoge7502/muhurat) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-26 |
 | [pqc-readiness-brief](https://github.com/humoge7502/pqc-readiness-brief) | 3/12 | 0 | 0 | none | no | no | MIT | 2026-12-26 |
 | [qtrust-validity-audit](https://github.com/humoge7502/qtrust-validity-audit) | 3/12 | 0 | 0 | none | no | no | MIT | 2026-10-14 |
-| [sahimauka](https://github.com/humoge7502/sahimauka) | 2/12 | 0 | 0 | failing: npm_and_yarn in /sahimauka-app for glob - Update #1825097181 | no | yes | MIT | 2026-12-26 |
 
 ## Profile actions
 
@@ -69,7 +69,7 @@ use a showcase slot to demonstrate engineering work.
 
 ## Scope and limits
 
-- Audit scope: **owner** GitHub API data.
+- Audit scope: **public** GitHub API data.
 - Pins, profile metadata, and README rendering are not fully exposed by the API;
   this audit re-reads the public profile HTML and repository trees.
 - GitHub achievements are intentionally not fully documented; see
