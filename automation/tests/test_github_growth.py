@@ -112,6 +112,16 @@ class RuleEvaluationTests(unittest.TestCase):
         self.assertIn("Blocked", evaluation["status"])
         self.assertIn("1 to base checkpoint", evaluation["progress"])
 
+    def test_galaxy_brain_reports_accepted_answer_gap(self) -> None:
+        evaluation = evaluate_rule(
+            RULE_BY_SLUG["galaxy-brain"],
+            None,
+            {"accepted_discussion_answers": 0},
+        )
+        self.assertEqual(evaluation["status"], "Not earned — route limited")
+        self.assertEqual(evaluation["target"], "Default at 2")
+        self.assertEqual(evaluation["progress"], "0 observed; 2 to base checkpoint")
+
 
 class ParsingAndRenderingTests(unittest.TestCase):
     def test_pinned_repositories_preserve_order(self) -> None:

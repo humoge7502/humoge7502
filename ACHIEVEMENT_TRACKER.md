@@ -1,6 +1,6 @@
 # Achievement Tracker
 
-> Last verified: `2026-12-28T16:20:28Z` · Account: [@humoge7502](https://github.com/humoge7502) · Scope: Public-data audit through the GitHub token available to GitHub Actions; private repositories and restricted contributions may be excluded.
+> Last verified: `2026-12-28T16:31:43Z` · Account: [@humoge7502](https://github.com/humoge7502) · Scope: Owner-authenticated audit; restricted contribution totals may be included, but only public repository metadata is persisted in this public repository.
 >
 > GitHub awards achievements automatically and intentionally does not publish complete
 > eligibility criteria. The live page is authoritative: [achievements](https://github.com/humoge7502?tab=achievements).
@@ -30,7 +30,7 @@ otherwise; treat them as planning checkpoints, never as a contract.
 | YOLO | Available | Earned — Default | Top visible tier reached | GitHub counter not exposed |
 | Quickdraw | Available | Earned — Default | Top visible tier reached | GitHub counter not exposed |
 | Starstruck | Available | Not earned | Default at 16 | 1 observed; 15 to base checkpoint |
-| Galaxy Brain | Limited / unclear | External route unverified | Default at 2 | No verified qualifying activity |
+| Galaxy Brain | Limited / unclear | Not earned — route limited | Default at 2 | 0 observed; 2 to base checkpoint |
 | Public Sponsor | Available | Blocked — spending authorization required | Default at 1 | 0 observed; 1 to base checkpoint |
 | Open Sourcerer | Not currently available | Not currently obtainable | — | Experimental; disabled after an accidental March 2026 rollout |
 | Heart On Your Sleeve | Not currently available | Not currently obtainable | — | Experimental; disabled after an accidental March 2026 rollout |

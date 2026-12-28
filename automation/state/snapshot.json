@@ -1,7 +1,7 @@
 {
   "account": "humoge7502",
   "achievements": {
-    "checked_at": "2026-12-28T16:20:28Z",
+    "checked_at": "2026-12-28T16:31:43Z",
     "earned": [
       {
         "asset_url": "https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png",
@@ -34,15 +34,15 @@
     ],
     "page_url": "https://github.com/humoge7502?tab=achievements"
   },
-  "authenticated_as": null,
-  "checked_at": "2026-12-28T16:20:28Z",
+  "authenticated_as": "humoge7502",
+  "checked_at": "2026-12-28T16:31:43Z",
   "metrics": {
     "accepted_discussion_answers": 0,
     "assigned_open_issues": 1,
     "contributions": {
-      "endedAt": "2026-12-28T23:59:59Z",
+      "endedAt": "2026-12-28T18:29:59Z",
       "restrictedContributionsCount": 11,
-      "startedAt": "2025-12-28T00:00:00Z",
+      "startedAt": "2025-12-27T18:30:00Z",
       "totalCommitContributions": 343,
       "totalIssueContributions": 3,
       "totalPullRequestContributions": 187,
@@ -86,6 +86,34 @@
   "repositories": [
     {
       "archived": false,
+      "created_at": "2026-10-23T17:11:09Z",
+      "default_branch": "master",
+      "description": "Sagitta — Android career app (Kotlin/Jetpack Compose): verified student opportunities, readiness and weekly planning.",
+      "disabled": false,
+      "fork": false,
+      "forks": 0,
+      "full_name": "humoge7502/Nexus",
+      "has_discussions": false,
+      "homepage": "",
+      "html_url": "https://github.com/humoge7502/Nexus",
+      "language": "Kotlin",
+      "license": "MIT",
+      "name": "Nexus",
+      "open_issues": 38,
+      "private": false,
+      "pushed_at": "2026-12-28T16:25:38Z",
+      "size_kib": 18892,
+      "stars": 0,
+      "topics": [
+        "android",
+        "career",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "updated_at": "2026-12-26T06:51:00Z"
+    },
+    {
+      "archived": false,
       "created_at": "2026-08-26T22:31:20Z",
       "default_branch": "main",
       "description": "Systems engineer building reliable infrastructure and post-quantum security systems.",
@@ -101,7 +129,7 @@
       "name": "humoge7502",
       "open_issues": 0,
       "private": false,
-      "pushed_at": "2026-12-28T16:20:05Z",
+      "pushed_at": "2026-12-28T16:25:28Z",
       "size_kib": 3957,
       "stars": 0,
       "topics": [
@@ -133,7 +161,7 @@
       "open_issues": 80,
       "private": false,
       "pushed_at": "2026-12-28T16:17:54Z",
-      "size_kib": 182700,
+      "size_kib": 182692,
       "stars": 1,
       "topics": [
         "attestation",
@@ -192,34 +220,6 @@
         "typescript"
       ],
       "updated_at": "2026-11-05T16:48:17Z"
-    },
-    {
-      "archived": false,
-      "created_at": "2026-10-23T17:11:09Z",
-      "default_branch": "master",
-      "description": "Sagitta — Android career app (Kotlin/Jetpack Compose): verified student opportunities, readiness and weekly planning.",
-      "disabled": false,
-      "fork": false,
-      "forks": 0,
-      "full_name": "humoge7502/Nexus",
-      "has_discussions": false,
-      "homepage": "",
-      "html_url": "https://github.com/humoge7502/Nexus",
-      "language": "Kotlin",
-      "license": "MIT",
-      "name": "Nexus",
-      "open_issues": 38,
-      "private": false,
-      "pushed_at": "2026-12-28T10:57:16Z",
-      "size_kib": 18892,
-      "stars": 0,
-      "topics": [
-        "android",
-        "career",
-        "jetpack-compose",
-        "kotlin"
-      ],
-      "updated_at": "2026-12-26T06:51:00Z"
     },
     {
       "archived": false,
@@ -614,5 +614,5 @@
     }
   ],
   "schema_version": 1,
-  "scope": "public"
+  "scope": "owner"
 }

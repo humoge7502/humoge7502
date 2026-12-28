@@ -727,11 +727,21 @@ def evaluate_rule(
         else:
             progress = "GitHub counter not exposed"
     elif rule.availability == "limited":
-        status = "External route unverified"
+        status = (
+            "Not earned — route limited"
+            if rule.slug == "galaxy-brain"
+            else "External route unverified"
+        )
         target = (
             f"{first_tier.label} at {first_tier.threshold:,}" if first_tier else "—"
         )
-        progress = "No verified qualifying activity"
+        if value is not None and first_tier:
+            progress = (
+                f"{int(value):,} observed; "
+                f"{max(0, first_tier.threshold - int(value)):,} to base checkpoint"
+            )
+        else:
+            progress = "No verified qualifying activity"
     elif rule.availability == "unavailable":
         status = "Not currently obtainable"
         target = "—"

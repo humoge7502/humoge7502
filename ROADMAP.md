@@ -12,6 +12,10 @@
   `dev25bansal-ops/OrbitDeck` (7 merged PRs).
 - **1 observed star** across all public repositories; 4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
+- **1 researched discussion reply is pending acceptance**:
+  [CycloneDX/cyclonedx-dotnet#1124](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506).
+  It is not counted toward Galaxy Brain until the maintainer marks it as the
+  answer.
 
 ## Priority order
 
