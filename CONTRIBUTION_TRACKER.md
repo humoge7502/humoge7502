@@ -63,7 +63,7 @@ an issue is unclaimed, reproducible, or appropriate. Check for linked PRs and
 read the repository's contribution guide before writing code.
 
 <!-- AUTOMATED:DISCOVERY_START -->
-_Last automated scan: `2026-12-28T16:06:08Z`. 9 screened leads; none are claimed or assigned._
+_Last automated scan: `2026-12-28T16:22:34Z`. 12 screened leads; none are claimed or assigned._
 
 These are machine-ranked discovery leads, not verified work. Before acting: read
 `CONTRIBUTING`, confirm the issue is still open and unassigned, check for linked or
@@ -71,15 +71,18 @@ competing PRs, and reproduce the problem locally.
 
 | Issue | Repository | Labels | Comments | Stars | Updated |
 | --- | --- | --- | ---: | ---: | --- |
-| [\[good first issue, hacktoberfest\] 🎐 Add new Learner Mistake 1065 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36531) | lingdojo/kana-dojo | help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-tim… | 1 | 4067 | 2026-12-28 |
-| [Contribute damage labels: help Gnom learn new architectures](https://github.com/wepiqx/MERNIK/issues/1) | wepiqx/MERNIK | help wanted, good first issue | 0 | 5 | 2026-12-28 |
-| [feat(previewer): add a preview height control](https://github.com/Aaqibhafeezkhan/DeHTML/issues/242) | Aaqibhafeezkhan/DeHTML | enhancement, help wanted, good first issue, up-for-grabs | 2 | 34 | 2026-12-28 |
-| [Discover every .vilok example in the CLI checks](https://github.com/sazid63/ViLok/issues/64) | sazid63/ViLok | enhancement, help wanted, good first issue, level 1 | 1 | 8 | 2026-12-28 |
-| [\[shared-ci\] go test ./... failing across kubestellar/console](https://github.com/kubestellar/console/issues/26639) | kubestellar/console | help wanted, agent/scanner, stage/010-actionable | 0 | 164 | 2026-12-28 |
-| [Python and TypeScript clients accept an endpoint with a password, query or fragment](https://github.com/HarshDubey23/SELLABLE/issues/454) | HarshDubey23/SELLABLE | bug, good first issue, javascript, merchant, wocs, level 1, swoc | 0 | 8 | 2026-12-28 |
-| [mission new rounds a budget with more than two decimals, sometimes up](https://github.com/HarshDubey23/SELLABLE/issues/453) | HarshDubey23/SELLABLE | bug, good first issue, cli, wocs, level 1, swoc | 0 | 8 | 2026-12-28 |
-| [Warm-up: cover CLI result-message variants with offline tests](https://github.com/elixpo/blogs.elixpo/issues/759) | elixpo/blogs.elixpo | good first issue, FEATURE, warm-up, area/backend, priority/medium, needs-triage | 2 | 51 | 2026-12-28 |
-| [Add a version command to the nearzero server command](https://github.com/nearzerohq/nearzero/issues/7) | nearzerohq/nearzero | enhancement, good first issue | 1 | 9 | 2026-12-28 |
+| [Console: clearer loading, empty and error states on the Tasks and Observations pages](https://github.com/Lumen-Labs/brainapi2/issues/222) | Lumen-Labs/brainapi2 | good first issue, help wanted | 1 | 566 | 2026-12-28 |
+| [Unit test `_parse_addresses`.](https://github.com/crickets-and-comb/bfb_delivery/issues/98) | crickets-and-comb/bfb_delivery | enhancement, good first issue, help wanted, test coverage | 1 | 6 | 2026-12-28 |
+| [Accept CSVs in `split_chunked_route`](https://github.com/crickets-and-comb/bfb_delivery/issues/81) | crickets-and-comb/bfb_delivery | enhancement, good first issue, help wanted, user request | 1 | 6 | 2026-12-28 |
+| [\[Refactor/Docs\]: Migrate Repository References and Architectural Namespaces from AgentMesh to FaultPlane](https://github.com/FaultPlane/FaultPlane/issues/44) | FaultPlane/FaultPlane | documentation, enhancement, help wanted, good first issue | 1 | 6 | 2026-12-28 |
+| [The install line the console hands over for an app's chat leaves out lucide-react, so a yarn project is missing it](https://github.com/stigmer/stigmer/issues/4222) | stigmer/stigmer | bug, good first issue, component: sdk-typescript | 1 | 161 | 2026-12-28 |
+| [Docs: show how to turn category counts into sampling probabilities](https://github.com/rodrigo-arenas/Sklearn-genetic-opt/issues/447) | rodrigo-arenas/Sklearn-genetic-opt | documentation, good first issue | 2 | 398 | 2026-12-28 |
+| [telemetry: a Confluence refusal that has its code in `errors` is recorded with no error code](https://github.com/brekkylab/backlot/issues/2149) | brekkylab/backlot | help wanted, telemetry | 0 | 237 | 2026-12-28 |
+| [\[BUG\] collapse() can give a generated cluster and an untouched node the same bound ID](https://github.com/graphistry/pygraphistry/issues/3276) | graphistry/pygraphistry | bug, help wanted, ai-friendly | 1 | 2594 | 2026-12-28 |
+| [MNT Decouple the static landing page updates from a release](https://github.com/fairlearn/fairlearn/issues/1494) | fairlearn/fairlearn | help wanted, maintenance | 1 | 2323 | 2026-12-28 |
+| [bug(elements): changing the value attribute on <m-tabs> recreates the tab bar](https://github.com/floor/material/issues/2395) | floor/material | bug, component/tabs, good first issue | 2 | 61 | 2026-12-28 |
+| [\[Feat\] Add .ics Calendar Export Timezone (Asia/Kolkata) & Midnight Rollover Tests](https://github.com/CoderSoham345/Mumbai_commute-disruption/issues/121) | CoderSoham345/Mumbai_commute-disruption | accessibility, enhancement, good first issue, wocs, level 2, Swoc2027 | 1 | 7 | 2026-12-28 |
+| [feat(report): add --format sarif so failures show up in GitHub code scanning](https://github.com/ramnnn2006/constare/issues/71) | ramnnn2006/constare | enhancement, help wanted, ci, cli, SWoC27, woc-2027 | 2 | 6 | 2026-12-28 |
 <!-- AUTOMATED:DISCOVERY_END -->
 
 ## Quality gates for every submitted change
