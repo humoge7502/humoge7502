@@ -1,0 +1,94 @@
+# Roadmap
+
+> Last reviewed: **2026-12-28** · Next scheduled re-verification: daily and
+> weekly GitHub Actions
+
+## Current position
+
+- **21 owned repositories**: 17 public, 4 private, 1 fork, 0 archived.
+- **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
+  Quickdraw, and Pair Extraordinaire Default.
+- **1 verified external repository with merged contributions**:
+  `dev25bansal-ops/OrbitDeck` (7 merged PRs).
+- **1 observed star** across all public repositories; 4 forks on q-trust.
+- **0 accepted discussion answers** in the latest automated search.
+
+## Priority order
+
+### 1. Keep the automation trustworthy
+
+- [x] Add a stdlib-only audited state engine with unit tests.
+- [x] Add daily, weekly, and monthly GitHub Actions.
+- [ ] Trigger each workflow manually on `main` and confirm a successful run.
+- [ ] Add the optional read-only `GROWTH_AUDIT_TOKEN` secret if owner-scoped
+      private-repository coverage is wanted.
+- [ ] Review the first weekly diff for noisy churn; keep the scheduled log
+      concise and factual.
+
+### 2. Restore repository trust signals
+
+1. Resolve the three observed failing default-branch workflows:
+   - q-trust: `Protection Parity`
+   - Nexus: `Deploy to Internal Testing`
+   - sahimauka: Dependabot `npm_and_yarn ... for glob` update
+2. Triage the 36 open authored q-trust PRs. Do not collapse the review gate;
+   fix or close stale work based on current evidence.
+3. Review the nine VoltHub Dependabot requests with tests and changelogs;
+   merging still requires owner authorization.
+4. Keep Nexus and MediSaathi review paths moving without bypassing checks.
+
+### 3. Build a credible external contribution record
+
+- Evaluate the automated discovery leads each week and choose at most one
+  well-understood issue at a time.
+- Prefer reproducible Python/TypeScript bugs, documentation gaps, and small
+  developer-tooling fixes in actively maintained projects.
+- Write tests first where the repository supports them; run its own test and
+  lint commands before opening a PR.
+- Track the pipeline in [CONTRIBUTION_TRACKER.md](CONTRIBUTION_TRACKER.md),
+  including rejected and abandoned leads so the same work is not repeated.
+- Realistic target: **2–4 high-quality external pull requests per month**, not
+  a fixed number of merged badges.
+
+### 4. Achievement work that remains legitimate
+
+| Achievement | Current position | Honest next step |
+| --- | --- | --- |
+| Pull Shark | Silver `x3`; 138 merged authored PRs observed; Gold at 1,024 is 886 away | Sustain real external contribution. Do not manufacture 886 PRs. |
+| Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
+| Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
+| Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |
+| Public Sponsor | Not earned | Blocked by the no-spending boundary. No payment or subscription without explicit owner authorization. |
+| Finishing Touch | Not earned | Research only until GitHub publishes an externally usable qualification route. Unrelated UI work does not count. |
+| Open Sourcerer / Heart On Your Sleeve | Not currently obtainable | Monitor official GitHub announcements; do not chase experimental badges. |
+| Arctic Code Vault / Mars 2020 | Retired | Preserve legacy status only; not obtainable for a 2026 account. |
+
+### 5. Profile presentation
+
+- Replace game-themed copy with a concise engineering introduction,
+  specializations, selected projects, verified achievements, contribution
+  evidence, and contact links.
+- Use six project slots for engineering work rather than the profile README
+  repository. The monthly audit ranks candidates from README, tests, CI,
+  license, docs, community files, releases, activity, and interest.
+- Keep every claim linkable. Do not claim CI-green status for a repository whose
+  latest default-branch workflow is failing.
+
+## Monthly review questions
+
+1. Did any badge appear without a corresponding real event? If so, investigate
+   before updating the tracker.
+2. Which open PRs or assigned issues have gone stale, and what is the concrete
+   blocker?
+3. Which external contribution produced a merged change, review, or maintainer
+   response?
+4. Are the pinned projects still the six strongest evidence-backed choices?
+5. Are any profile claims now inaccurate because CI, releases, or adoption
+   changed?
+
+## Guardrails
+
+No fake activity, no star purchases or exchanges, no fabricated co-authors, no
+security-check bypasses, no unreviewed dangerous merges, no account-security or
+visibility changes, and no spending. Reputation and engineering quality take
+precedence over badge count.

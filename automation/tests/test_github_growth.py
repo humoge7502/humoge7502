@@ -1,0 +1,145 @@
+"""Tests for deterministic parsing and rendering helpers."""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from achievement_rules import RULE_BY_SLUG  # noqa: E402
+from github_growth import (  # noqa: E402
+    evaluate_rule,
+    md_cell,
+    parse_achievements,
+    parse_pinned_repos,
+    replace_marker_block,
+)
+
+
+ACHIEVEMENT_HTML = """
+<div class="d-flex flex-wrap width-full gap-2">
+  <details class="details-reset" data-achievement-slug="pull-shark">
+    <summary>
+      <img src="https://example.test/pull-shark-silver.png" alt="Achievement: Pull Shark" />
+      <h3>Pull Shark</h3>
+      <span class="Label achievement-tier-label achievement-tier-label--silver">x3</span>
+    </summary>
+    <details-dialog src="/users/example/achievements/pull-shark/detail"></details-dialog>
+  </details>
+  <details class="details-reset" data-achievement-slug="yolo">
+    <summary>
+      <img src="https://example.test/yolo-default.png" alt="Achievement: YOLO" />
+      <h3>YOLO</h3>
+    </summary>
+  </details>
+</div>
+"""
+
+
+PINNED_HTML = """
+<ol>
+  <li><div class="Box pinned-item-list-item d-flex">
+    <a href="/humoge7502/q-trust">q-trust</a>
+  </div></li>
+  <li><div class="Box pinned-item-list-item d-flex">
+    <a href="/humoge7502/VoltHub-CSMS">VoltHub-CSMS</a>
+  </div></li>
+  <li><div class="Box pinned-item-list-item d-flex">
+    <a href="/humoge7502/humoge7502">humoge7502</a>
+  </div></li>
+</ol>
+"""
+
+
+class AchievementParserTests(unittest.TestCase):
+    def test_parses_tiered_and_default_cards(self) -> None:
+        result = parse_achievements(ACHIEVEMENT_HTML)
+        self.assertEqual([item["slug"] for item in result], ["pull-shark", "yolo"])
+        self.assertEqual(result[0]["tier"], "silver")
+        self.assertEqual(result[0]["label"], "x3")
+        self.assertEqual(result[0]["name"], "Pull Shark")
+        self.assertEqual(result[1]["tier"], "default")
+        self.assertEqual(result[1]["label"], "")
+
+    def test_ignores_non_card_markup(self) -> None:
+        self.assertEqual(parse_achievements("<main><h1>Achievements</h1></main>"), [])
+
+
+class RuleEvaluationTests(unittest.TestCase):
+    def test_pull_shark_gold_gap_uses_live_tier_not_max_threshold(self) -> None:
+        evaluation = evaluate_rule(
+            RULE_BY_SLUG["pull-shark"],
+            {"slug": "pull-shark", "tier": "silver", "label": "x3"},
+            {"prs_authored_merged": 138},
+        )
+        self.assertTrue(evaluation["earned"])
+        self.assertEqual(evaluation["target"], "Gold (x4) at 1,024")
+        self.assertIn("886 to next checkpoint", evaluation["progress"])
+
+    def test_default_badge_with_more_tiers_targets_bronze(self) -> None:
+        evaluation = evaluate_rule(
+            RULE_BY_SLUG["pair-extraordinaire"],
+            {"slug": "pair-extraordinaire", "tier": "default", "label": ""},
+            {},
+        )
+        self.assertIn("Bronze (x2) at 10", evaluation["target"])
+        self.assertEqual(evaluation["progress"], "GitHub counter not exposed")
+
+    def test_single_tier_badge_reports_top_tier(self) -> None:
+        evaluation = evaluate_rule(
+            RULE_BY_SLUG["yolo"],
+            {"slug": "yolo", "tier": "default", "label": ""},
+            {},
+        )
+        self.assertIn("Top visible tier", evaluation["target"])
+
+    def test_unavailable_rule_has_no_target(self) -> None:
+        evaluation = evaluate_rule(RULE_BY_SLUG["open-sourcerer"], None, {})
+        self.assertEqual(evaluation["status"], "Not currently obtainable")
+        self.assertEqual(evaluation["target"], "—")
+
+    def test_sponsor_is_blocked_not_silently_targeted(self) -> None:
+        evaluation = evaluate_rule(
+            RULE_BY_SLUG["public-sponsor"],
+            None,
+            {"public_sponsorships": 0},
+        )
+        self.assertIn("Blocked", evaluation["status"])
+        self.assertIn("1 to base checkpoint", evaluation["progress"])
+
+
+class ParsingAndRenderingTests(unittest.TestCase):
+    def test_pinned_repositories_preserve_order(self) -> None:
+        self.assertEqual(
+            parse_pinned_repos(PINNED_HTML),
+            ["q-trust", "VoltHub-CSMS", "humoge7502"],
+        )
+
+    def test_markdown_cell_neutralizes_tables_and_links(self) -> None:
+        rendered = md_cell("bug | [click](javascript:alert(1))\nsecond line")
+        self.assertIn("\\|", rendered)
+        self.assertIn("\\[click\\]", rendered)
+        self.assertNotIn("\n", rendered)
+
+    def test_marker_replacement_preserves_manual_sections(self) -> None:
+        text = (
+            "# Tracker\n\nManual notes.\n"
+            "<!-- AUTOMATED:DISCOVERY_START -->\nold\n<!-- AUTOMATED:DISCOVERY_END -->\n"
+            "Tail notes.\n"
+        )
+        rendered = replace_marker_block(text, "DISCOVERY", "new")
+        self.assertIn("Manual notes.", rendered)
+        self.assertIn("Tail notes.", rendered)
+        self.assertIn("new", rendered)
+        self.assertNotIn("old", rendered)
+
+    def test_marker_replacement_fails_closed(self) -> None:
+        with self.assertRaises(RuntimeError):
+            replace_marker_block("no markers", "DISCOVERY", "new")
+
+
+if __name__ == "__main__":
+    unittest.main()

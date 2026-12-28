@@ -1,183 +1,183 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     KRISHNA PURI · GTA VICE-CITY PROFILE README
-     Import guide: see INSTRUCTIONS.md in this pack
-     ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="assets/banner.svg" alt="Krishna Puri — Systems Engineer · Reliable Infra × Post-Quantum Security" width="100%"/>
+# Krishna Puri
 
-<a href="https://www.linkedin.com/in/krishna-puri-3a9bba432">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=800&color=FF2D95&center=true&vCenter=true&width=920&height=110&lines=MONEY+PATHS+THAT+NEVER+GO+WASTED;OCPP+GATEWAYS+%C2%B7+DUAL-ENGINE+DATABASES;POST-QUANTUM+CRYPTO+MIGRATIONS;RACE+CONDITIONS+FEAR+MY+CI" alt="Typing SVG" />
-</a>
+**Systems engineering · post-quantum security · AI safety infrastructure**
 
-<!-- status bar -->
-<a href="https://github.com/humoge7502/VoltHub-CSMS"><img alt="status" src="https://img.shields.io/badge/STATUS-OPEN_TO_MISSIONS-00F0FF?style=for-the-badge&labelColor=0A0118&logo=target&logoColor=00F0FF"/></a>
-<a href="https://www.linkedin.com/in/krishna-puri-3a9bba432"><img alt="linkedin" src="https://img.shields.io/badge/CO--OP_LINKEDIN-krishna--puri-FF2D95?style=for-the-badge&labelColor=0A0118&logo=linkedin&logoColor=FF2D95"/></a>
-<img alt="profile views" src="https://komarev.com/ghpvc/?username=humoge7502&label=PROFILE+VIEWS&color=9D4EDD&style=for-the-badge"/>
+[GitHub](https://github.com/humoge7502) · [LinkedIn](https://www.linkedin.com/in/krishna-puri-3a9bba432) · [Automation & evidence](https://github.com/humoge7502/humoge7502/blob/main/ROADMAP.md)
 
 </div>
 
-## 🎮 TRANSMISSION
+I build systems where correctness matters more than presentation: transactional
+infrastructure, cryptographic migration workflows, and deterministic safety
+boundaries around AI. My work is concentrated in Python and TypeScript, with
+Kotlin for Android and SQL-backed systems underneath.
 
-I build the parts of a system that **must not fail** — money paths, concurrency controls, telemetry pipelines, and cryptographic migration protocols. I don't do vibes-based engineering: every claim below is backed by a repository, a CI run, or a test that re-proves the behavior on every push.
+This profile keeps its claims close to evidence. The repository links below lead
+to the implementation, tests, and CI configuration; the achievement and
+contribution claims point to the live audit records maintained in this
+repository.
 
-**Press the buttons. Audit the evidence. That's the whole pitch.**
+## Focus areas
+
+- **Post-quantum readiness** — cryptographic inventory, migration planning, and
+  tamper-evident attestations.
+- **Reliable infrastructure** — transactional money paths, telemetry pipelines,
+  and protocol gateways with race-focused tests.
+- **AI safety and control planes** — deterministic authorization and clinical
+  guardrails around probabilistic models.
+- **Local-first privacy** — browser-side redaction and data minimization without
+  uploading sensitive documents.
+- **Reproducible research** — carefully scoped evaluation and validity audits,
+  including negative and null results.
+
+## Featured Projects
+
+### [Q-Trust](https://github.com/humoge7502/q-trust)
+
+Post-quantum cryptography migration and attestation protocol. The system scans
+cryptographic estates into CBOMs, scores migration exposure against NIST and
+CNSA guidance, plans migration work with a graph model, and anchors
+tamper-evident attestations on Base L2.
+
+`Python` · `TypeScript` · `Solidity` · `CycloneDX` · `PostgreSQL` · `Foundry`
+
+### [VoltHub-CSMS](https://github.com/humoge7502/VoltHub-CSMS)
+
+An EV charging management platform built around two deliberately separate
+engines: Oracle 23ai for billing and reservation integrity, and TimescaleDB for
+high-volume telemetry. An OCPP 1.6J gateway drives a simulated charger fleet,
+with CI designed to exercise both database paths.
+
+`JavaScript` · `Next.js` · `Oracle 23ai` · `TimescaleDB` · `OCPP 1.6J`
+
+### [MediSaathi](https://github.com/humoge7502/MediSaathi)
+
+A closed-loop medication guardian with a deterministic safety plane and a
+grounded copilot. The model reads and explains; explicit rules decide. It is
+designed as an information layer, not a replacement for clinical judgment.
+
+`TypeScript` · `Python` · `Next.js` · `FastAPI` · `Clinical safety`
+
+### [AegisTrace](https://github.com/humoge7502/aegistrace)
+
+Continuous execution attestation and runtime causal-trust provenance for
+autonomous agents. The project explores how an agent's actions can remain
+inspectable after the model that proposed them is gone.
+
+`Python` · `Attestation` · `Provenance` · `AI agents`
+
+### [AgentPassport](https://github.com/humoge7502/agentpassport)
+
+Portable identity and evidence-backed, capability-conditioned reputation for
+autonomous agents. Built around the idea that an agent's authorization should
+depend on verifiable history rather than self-asserted claims.
+
+`Python` · `Cryptography` · `Identity` · `Reputation`
+
+### [Sanjeevani](https://github.com/humoge7502/sanjeevani)
+
+Governed recovery for pharmaceutical supply networks: backend-enforced human
+approval, deterministic network-impact analysis, SAP-shaped execution, and a
+hash-chained audit ledger for every decision.
+
+`Python` · `FastAPI` · `React` · `Supply chain` · `Human-in-the-loop`
+
+### More work
+
+- [RedactLocal](https://github.com/humoge7502/redactlocal) — client-side PDF
+  redaction that deletes text instead of covering it.
+- [IntentGuard](https://github.com/humoge7502/IntentGuard) — runtime
+  authorization for autonomous agents: the model proposes, deterministic
+  enforcement decides.
+- [EEG Cross-Domain](https://github.com/humoge7502/eeg-crossdomain) —
+  zero-shot cross-paradigm EEG transfer with permutation and equivalence
+  audits.
+- [Q-Trust Validity Audit](https://github.com/humoge7502/qtrust-validity-audit)
+  — a reproducibility audit of two post-quantum migration benchmarks.
+
+## Open Source
+
+I contribute focused changes with tests and a clear rationale. Seven pull
+requests are merged in another maintainer's repository,
+[OrbitDeck](https://github.com/dev25bansal-ops/OrbitDeck), covering collaboration
+lanes, secret-material hygiene, fixed-step battery and thermal simulation, and
+Unity review work.
+
+At the **2026-12-28 audit**, GitHub indexed **138 merged authored pull
+requests**; a `reviewed-by` search returned **20 pull requests** I reviewed.
+Most of those merges are maintenance in repositories I own; the seven OrbitDeck
+merges are the external contribution record I would point to first.
+
+The contribution pipeline and verification rules are documented in
+[CONTRIBUTION_TRACKER.md](https://github.com/humoge7502/humoge7502/blob/main/CONTRIBUTION_TRACKER.md).
+Discovery is automated; implementation, testing, and review are not.
+
+## Verified Achievements
+
+The following badges are currently visible on my
+[GitHub achievements page](https://github.com/humoge7502?tab=achievements):
+
+| Achievement | Current tier |
+| --- | --- |
+| Pull Shark | Silver (`x3`) |
+| Pair Extraordinaire | Default |
+| YOLO | Earned |
+| Quickdraw | Earned |
+
+These are GitHub-managed awards, not self-assigned labels. The full landscape,
+known gaps, and safe next steps are tracked in
+[ACHIEVEMENT_TRACKER.md](https://github.com/humoge7502/humoge7502/blob/main/ACHIEVEMENT_TRACKER.md).
+The tracker deliberately does not treat retired, experimental, staff-only, or
+paid badges as freely obtainable.
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=humoge7502&theme=github_dark" alt="GitHub profile statistics" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=humoge7502&theme=github_dark" alt="Repository languages" />
+
+</div>
+
+The contribution graph records both public and private work. For a reproducible
+snapshot of repository quality, current open work, and CI status, see the
+generated [profile audit](https://github.com/humoge7502/humoge7502/blob/main/PROFILE_AUDIT.md).
+
+## Toolbox
+
+**Languages:** Python · TypeScript · JavaScript · Kotlin · SQL
+
+**Systems:** FastAPI · Next.js · React · PostgreSQL · TimescaleDB · Oracle 23ai
+· Docker · OCPP 1.6J
+
+**Security and delivery:** CBOM / CycloneDX · GitHub Actions · OpenSSF
+Scorecard · dependency review · secret scanning · deterministic test gates
+
+## Current work
+
+- Hardening the OCPP gateway and keeping the transactional and telemetry paths
+  independently testable.
+- Extending Q-Trust's cryptographic inventory and migration-attestation
+  coverage.
+- Improving the evidence quality of the automated profile and contribution
+  audits in this repository.
+- Looking for well-scoped Python/TypeScript contributions where a tested fix is
+  more useful than another drive-by change.
+
+## Connect
+
+I am open to engineering roles and research collaborations involving secure
+infrastructure, AI control planes, and post-quantum migration.
+
+The best route is [LinkedIn](https://www.linkedin.com/in/krishna-puri-3a9bba432)
+or a GitHub issue on the relevant repository. For security-sensitive reports,
+please use the repository's private vulnerability reporting channel rather than
+a public issue.
 
 ---
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="70%"/>
-</div>
-
-<div align="center">
-<img src="assets/header-projects.svg" alt="MISSION LOG" width="640"/>
-</div>
-
-### 🗂️ PINNED OPERATIONS
-
-<div align="center">
-
-<a href="https://github.com/humoge7502/VoltHub-CSMS">
-  <img src="assets/card-volthub.svg" alt="VoltHub CSMS — EV charging platform" width="90%"/>
-</a>
-
-<a href="https://github.com/humoge7502/q-trust">
-  <img src="assets/card-qtrust.svg" alt="Q-Trust — post-quantum crypto migration & attestation" width="90%"/>
-</a>
-
-</div>
-
-### 🎯 MISSION BRIEFINGS
-
-**`V-01 · VoltHub-CSMS`** — Two-engine EV charging management where the money path and the telemetry path are *deliberately* different databases: **Oracle 23ai** owns ACID billing + reservations, **TimescaleDB** owns high-volume telemetry. An **OCPP 1.6J** gateway drives a simulator fleet, and CI race-tests **both** engines on every push. Ships with a typography-led **Next.js** operations console, Codecov coverage, release automation and an OpenSSF Scorecard.
-
-**`Q-02 · Q-Trust`** — Post-quantum cryptography migration as an actual pipeline, not a slide deck: scan your cryptographic estate (**CBOM**), score it against **NIST & CNSA 2.0**, plan the migration with a **GNN**, then seal tamper-proof attestations onchain — **11 UUPS registries on Base L2**.
-
----
-
-<div align="center">
-<img src="assets/divider.svg" alt="" width="70%"/>
-</div>
-
-<div align="center">
-<img src="assets/header-stats.svg" alt="PLAYER STATS" width="640"/>
-</div>
-
-<div align="center">
-<img src="assets/stats-panel.svg" alt="Character select — Krishna Puri stat bars" width="88%"/>
-</div>
-
-### 📊 LIVE TELEMETRY
-
-<div align="center">
-
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=humoge7502&theme=github_dark" alt="GitHub stats"/>
-<img height="150" src="https://streak-stats.demolab.com?user=humoge7502&hide_border=true&background=0A0118&stroke=9D4EDD&ring=FF2D95&fire=FF8C42&currStreakNum=F3EFFF&sideNums=F3EFFF&currStreakLabel=00F0FF&sideLabels=B8A8D9&dates=7A6A99" alt="GitHub streak"/>
-
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=humoge7502&theme=github_dark" alt="Repos per language"/>
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=humoge7502&theme=github_dark" alt="Most committed language"/>
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=humoge7502&theme=github_dark" alt="Productive time — when the heists go down"/>
-
-</div>
-
-### 🐍 SNAKE CAM — LIVE FEED
-
-<div align="center">
-
-<!-- snake eats the contribution grid · regenerated nightly by GitHub Actions -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/humoge7502/humoge7502/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/humoge7502/humoge7502/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/humoge7502/humoge7502/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-*Eating commits since day one. Auto-regenerated by `.github/workflows/snake.yml` — no manual work, ever.*
-
-</div>
-
----
-
-<div align="center">
-<img src="assets/divider.svg" alt="" width="70%"/>
-</div>
-
-<div align="center">
-<img src="assets/header-skills.svg" alt="SKILL TREE" width="640"/>
-</div>
-
-### 🧰 PRIMARY LOADOUT
-
-<div align="center">
-
-**⌨️ LANGUAGES**
-<img src="https://img.shields.io/badge/Python-FF2D95?style=for-the-badge&logo=python&logoColor=0A0118&labelColor=0A0118" alt="Python"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0A0118" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=0A0118&labelColor=0A0118" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/SQL-00F0FF?style=for-the-badge&logo=postgresql&logoColor=0A0118&labelColor=0A0118" alt="SQL"/>
-
-**🗄️ DATABASE ENGINES**
-<img src="https://img.shields.io/badge/Oracle_23ai-F80000?style=for-the-badge&logo=oracle&logoColor=white&labelColor=0A0118" alt="Oracle 23ai"/>
-<img src="https://img.shields.io/badge/TimescaleDB-FFB703?style=for-the-badge&logo=timescale&logoColor=0A0118&labelColor=0A0118" alt="TimescaleDB"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0A0118" alt="PostgreSQL"/>
-
-**🔐 PROTOCOLS & SECURITY**
-<img src="https://img.shields.io/badge/OCPP_1.6J-FF8C42?style=for-the-badge&logo=lightning&logoColor=0A0118&labelColor=0A0118" alt="OCPP 1.6J"/>
-<img src="https://img.shields.io/badge/Post--Quantum_Crypto-9D4EDD?style=for-the-badge&logo=shield&logoColor=white&labelColor=0A0118" alt="Post-quantum crypto"/>
-<img src="https://img.shields.io/badge/CBOM_Scanning-00F0FF?style=for-the-badge&logo=cyclonedx&logoColor=0A0118&labelColor=0A0118" alt="CBOM"/>
-<img src="https://img.shields.io/badge/Base_L2_UUPS-FF2D95?style=for-the-badge&logo=ethereum&logoColor=white&labelColor=0A0118" alt="Base L2"/>
-
-**⚙️ INFRA & TOOLING**
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0A0118" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0A0118" alt="Docker"/>
-<img src="https://img.shields.io/badge/Next.js-FF2D95?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0A0118" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Codecov-F01F7A?style=for-the-badge&logo=codecov&logoColor=white&labelColor=0A0118" alt="Codecov"/>
-<img src="https://img.shields.io/badge/OpenSSF_Scorecard-3FDD78?style=for-the-badge&labelColor=0A0118" alt="OpenSSF"/>
-
-</div>
-
----
-
-<div align="center">
-<img src="assets/divider.svg" alt="" width="70%"/>
-</div>
-
-<div align="center">
-<img src="assets/header-now.svg" alt="CURRENT PLAYTHROUGH" width="640"/>
-</div>
-
-### 🗺️ QUEST LOG
-
-- 🟢 **ACTIVE QUEST** — Hardening the OCPP 1.6J gateway: edge cases, reconnect storms, firmware-update flows.
-- 🟢 **ACTIVE QUEST** — Expanding Q-Trust CBOM coverage across deeper dependency trees and more language ecosystems.
-- 🟡 **SIDE QUEST** — PQC handshake benchmarks on commodity hardware (numbers or it didn't happen).
-- 🔵 **CO-OP SLOT OPEN** — Building something that must not fail? My DMs are open.
-
----
-
-<div align="center">
-<img src="assets/divider.svg" alt="" width="70%"/>
-</div>
-
-<div align="center">
-<img src="assets/header-connect.svg" alt="JOIN THE CREW" width="640"/>
-</div>
-
-<div align="center">
-
-**The fastest co-op invite is a direct one.**
-
-<a href="https://www.linkedin.com/in/krishna-puri-3a9bba432"><img src="https://img.shields.io/badge/JOIN_MY_CREW_ON_LINKEDIN-FF2D95?style=for-the-badge&logo=linkedin&logoColor=0A0118&labelColor=0A0118" alt="LinkedIn"/></a>
-<a href="https://github.com/humoge7502"><img src="https://img.shields.io/badge/FOLLOW_@HUMOGE7502-F3EFFF?style=for-the-badge&logo=github&logoColor=0A0118&labelColor=0A0118" alt="GitHub"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="assets/footer-mission.svg" alt="Mission passed — +respect" width="80%"/>
-</div>
-
-<div align="center">
-<sub>⚠️ No shortcuts were used in the making of this profile — every stat is real, every badge is earned, every claim is CI-verified.</sub>
-</div>
+<sub>Profile claims are kept in sync with the public
+<a href="https://github.com/humoge7502/humoge7502/blob/main/PROFILE_AUDIT.md">audit record</a>.
+The automation in <code>automation/</code> runs read-only checks and does not
+submit contributions, merge changes, or spend money.</sub>
