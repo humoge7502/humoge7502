@@ -1,6 +1,6 @@
 {
   "account": "humoge7502",
-  "checked_at": "2026-12-28T16:11:39Z",
+  "checked_at": "2026-12-28T16:25:26Z",
   "failing_workflows": [
     {
       "branch": "main",
@@ -36,6 +36,24 @@
     },
     "authored_open_prs": {
       "items": [
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 381,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): isolate tenant KMS keys and persist wrapped rotation state (QT-64)",
+          "updated_at": "2026-12-28T16:18:06Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/381"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 339,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): operator-only stats and honest scan-history retention (QT-104)",
+          "updated_at": "2026-12-28T16:13:16Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/339"
+        },
         {
           "author": "humoge7502",
           "labels": [],
@@ -98,15 +116,6 @@
           "title": "fix(backend): fail the request when a tenant write is not durable (QT-47)",
           "updated_at": "2026-12-28T14:33:38Z",
           "url": "https://github.com/humoge7502/q-trust/pull/303"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 339,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): operator-only stats and honest scan-history retention (QT-104)",
-          "updated_at": "2026-12-28T14:24:37Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/339"
         },
         {
           "author": "humoge7502",
@@ -388,7 +397,7 @@
           "url": "https://github.com/humoge7502/Nexus/pull/25"
         }
       ],
-      "total_count": 39
+      "total_count": 40
     },
     "review_requested_prs": {
       "items": [
@@ -505,6 +514,6 @@
     }
   },
   "schema_version": 1,
-  "scope": "owner",
+  "scope": "public",
   "skipped_repository_checks": []
 }
