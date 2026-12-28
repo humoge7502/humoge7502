@@ -88,7 +88,7 @@ new comments or PRs, and read the repository's contribution guide before writing
 code.
 
 <!-- AUTOMATED:DISCOVERY_START -->
-_Last automated scan: `2026-12-28T18:36:50Z`. 11 screened leads; none had comments, an assignee, or an open linked PR at scan time._
+_Last automated scan: `2026-12-28T18:53:00Z`. 6 screened leads; none had comments, an assignee, or an open linked PR at scan time._
 
 These are machine-ranked discovery leads, not verified work. Before acting: read
 `CONTRIBUTING`, confirm the issue is still open and unassigned, check for linked or
@@ -96,17 +96,12 @@ competing PRs, and reproduce the problem locally.
 
 | Issue | Repository | Labels | Comments | Stars | Updated |
 | --- | --- | --- | ---: | ---: | --- |
-| [Smart API Request Manager with Cancellation and Stale Response Protection](https://github.com/moizycodes/moizy-open-source-issues/issues/261) | moizycodes/moizy-open-source-issues | documentation, enhancement, help wanted, good first issue, intermediate, needs-docs, testing, front… | 0 | 10 | 2026-12-28 |
-| [Clearing the advertisement search does not restore the list](https://github.com/PalisadoesFoundation/talawa-admin/issues/7631) | PalisadoesFoundation/talawa-admin | bug, good first issue, unapproved, test | 0 | 264 | 2026-12-28 |
-| [The layout audit says a line sits too close to its box's top when a scroll area cuts it](https://github.com/stigmer/stigmer/issues/4257) | stigmer/stigmer | bug, good first issue, component: tooling | 0 | 161 | 2026-12-28 |
-| [Adding a resource kind means copying its name and id prefix into the CLI by hand](https://github.com/stigmer/stigmer/issues/4256) | stigmer/stigmer | enhancement, good first issue, component: cli | 0 | 161 | 2026-12-28 |
-| [Lua: a function assigned to a table inside another function gets the wrong name](https://github.com/glowfin-dev/Glowfin/issues/220) | glowfin-dev/Glowfin | bug, good first issue, area/indexing | 0 | 52 | 2026-12-28 |
-| [Ollama: a model that isn't pulled should suggest `ollama pull`](https://github.com/glowfin-dev/Glowfin/issues/219) | glowfin-dev/Glowfin | enhancement, good first issue, area/answers | 0 | 52 | 2026-12-28 |
+| [Submit your swarm to the alineo marketplace](https://github.com/DrejT/alineo/issues/551) | DrejT/alineo | enhancement, help wanted, good first issue | 0 | 49 | 2026-12-28 |
+| [Two tests fail when the temp folder path has a space](https://github.com/glowfin-dev/Glowfin/issues/218) | glowfin-dev/Glowfin | good first issue, tests | 0 | 52 | 2026-12-28 |
+| [switching to Dolby AC-4](https://github.com/iamprivacy/Waves/issues/77) | iamprivacy/Waves | help wanted | 0 | 274 | 2026-12-28 |
 | [Reuse Step Time trend calculations across diagnosis and terminal display](https://github.com/traceopt-ai/traceml/issues/783) | traceopt-ai/traceml | help wanted, runtime | 0 | 191 | 2026-12-28 |
+| [The layout audit misses words that sit right on a neighbouring box's border](https://github.com/stigmer/stigmer/issues/4259) | stigmer/stigmer | bug, help wanted, component: tooling | 0 | 161 | 2026-12-28 |
 | [Sessions-budget warning spends its hour cooldown before the database write, so one failed write hides it for up to an h…](https://github.com/WingedGuardian/GENesis-AGI/issues/6204) | WingedGuardian/GENesis-AGI | help wanted, area:autonomy, kind:defect, source:review, priority:normal | 0 | 107 | 2026-12-28 |
-| [\[maintainer-audit-failure\] Weekly maintainer audits workflow failing](https://github.com/kubestellar/docs/issues/8264) | kubestellar/docs | help wanted, ci-failure, stage/010-actionable | 0 | 27 | 2026-12-28 |
-| [Looking for a second maintainer](https://github.com/sattyamjjain/agent-audit-kit/issues/1717) | sattyamjjain/agent-audit-kit | help wanted | 0 | 12 | 2026-12-28 |
-| [Pick a task: more than 60 small things to build](https://github.com/scalingwolf/db-aimirror-mcp/issues/155) | scalingwolf/db-aimirror-mcp | help wanted | 0 | 5 | 2026-12-28 |
 <!-- AUTOMATED:DISCOVERY_END -->
 
 ## Quality gates for every submitted change

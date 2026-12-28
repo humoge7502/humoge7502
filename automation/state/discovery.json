@@ -1,146 +1,65 @@
 {
-  "candidate_count": 11,
+  "candidate_count": 6,
   "candidates": [
     {
       "body_present": true,
       "comments": 0,
       "contributing_guide": null,
-      "created_at": "2026-12-28T18:23:31Z",
+      "created_at": "2026-12-28T18:38:32Z",
       "labels": [
-        "documentation",
         "enhancement",
         "help wanted",
-        "good first issue",
-        "intermediate",
-        "needs-docs",
-        "testing",
-        "frontend",
-        "backend",
-        "javascript",
-        "api",
-        "dev-experience",
-        "docs-needed",
-        "async",
-        "api-design",
-        "developer-experience",
-        "real-world"
+        "good first issue"
       ],
-      "number": 261,
-      "query_group": "JavaScript good first issue",
-      "repository": "moizycodes/moizy-open-source-issues",
-      "repository_language": "JavaScript",
-      "repository_pushed_at": "2026-12-23T18:59:42Z",
-      "repository_stars": 10,
-      "score": 13,
-      "title": "Smart API Request Manager with Cancellation and Stale Response Protection",
-      "updated_at": "2026-12-28T18:23:56Z",
-      "url": "https://github.com/moizycodes/moizy-open-source-issues/issues/261"
-    },
-    {
-      "body_present": true,
-      "comments": 0,
-      "contributing_guide": null,
-      "created_at": "2026-12-28T17:56:24Z",
-      "labels": [
-        "bug",
-        "good first issue",
-        "unapproved",
-        "test"
-      ],
-      "number": 7631,
+      "number": 551,
       "query_group": "TypeScript good first issue",
-      "repository": "PalisadoesFoundation/talawa-admin",
+      "repository": "DrejT/alineo",
       "repository_language": "TypeScript",
-      "repository_pushed_at": "2026-11-01T00:05:19Z",
-      "repository_stars": 264,
-      "score": 12,
-      "title": "Clearing the advertisement search does not restore the list",
-      "updated_at": "2026-12-28T18:04:13Z",
-      "url": "https://github.com/PalisadoesFoundation/talawa-admin/issues/7631"
+      "repository_pushed_at": "2026-12-28T18:36:43Z",
+      "repository_stars": 49,
+      "score": 14,
+      "title": "Submit your swarm to the alineo marketplace",
+      "updated_at": "2026-12-28T18:38:32Z",
+      "url": "https://github.com/DrejT/alineo/issues/551"
     },
     {
       "body_present": true,
       "comments": 0,
       "contributing_guide": null,
-      "created_at": "2026-12-28T18:11:59Z",
+      "created_at": "2026-12-28T18:25:28Z",
       "labels": [
-        "bug",
         "good first issue",
-        "component: tooling"
+        "tests"
       ],
-      "number": 4257,
-      "query_group": "TypeScript good first issue",
-      "repository": "stigmer/stigmer",
-      "repository_language": "TypeScript",
-      "repository_pushed_at": "2026-12-28T18:35:42Z",
-      "repository_stars": 161,
-      "score": 12,
-      "title": "The layout audit says a line sits too close to its box's top when a scroll area cuts it",
-      "updated_at": "2026-12-28T18:12:56Z",
-      "url": "https://github.com/stigmer/stigmer/issues/4257"
-    },
-    {
-      "body_present": true,
-      "comments": 0,
-      "contributing_guide": null,
-      "created_at": "2026-12-28T18:11:57Z",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "component: cli"
-      ],
-      "number": 4256,
-      "query_group": "TypeScript good first issue",
-      "repository": "stigmer/stigmer",
-      "repository_language": "TypeScript",
-      "repository_pushed_at": "2026-12-28T18:35:42Z",
-      "repository_stars": 161,
-      "score": 12,
-      "title": "Adding a resource kind means copying its name and id prefix into the CLI by hand",
-      "updated_at": "2026-12-28T18:12:54Z",
-      "url": "https://github.com/stigmer/stigmer/issues/4256"
-    },
-    {
-      "body_present": true,
-      "comments": 0,
-      "contributing_guide": null,
-      "created_at": "2026-12-28T18:25:52Z",
-      "labels": [
-        "bug",
-        "good first issue",
-        "area/indexing"
-      ],
-      "number": 220,
+      "number": 218,
       "query_group": "Python good first issue",
       "repository": "glowfin-dev/Glowfin",
       "repository_language": "Python",
-      "repository_pushed_at": "2026-12-28T18:12:37Z",
+      "repository_pushed_at": "2026-12-28T18:48:09Z",
       "repository_stars": 52,
       "score": 11,
-      "title": "Lua: a function assigned to a table inside another function gets the wrong name",
-      "updated_at": "2026-12-28T18:25:52Z",
-      "url": "https://github.com/glowfin-dev/Glowfin/issues/220"
+      "title": "Two tests fail when the temp folder path has a space",
+      "updated_at": "2026-12-28T18:25:28Z",
+      "url": "https://github.com/glowfin-dev/Glowfin/issues/218"
     },
     {
       "body_present": true,
       "comments": 0,
       "contributing_guide": null,
-      "created_at": "2026-12-28T18:25:40Z",
+      "created_at": "2026-12-28T18:39:56Z",
       "labels": [
-        "enhancement",
-        "good first issue",
-        "area/answers"
+        "help wanted"
       ],
-      "number": 219,
-      "query_group": "Python good first issue",
-      "repository": "glowfin-dev/Glowfin",
+      "number": 77,
+      "query_group": "Python help wanted",
+      "repository": "iamprivacy/Waves",
       "repository_language": "Python",
-      "repository_pushed_at": "2026-12-28T18:12:37Z",
-      "repository_stars": 52,
-      "score": 11,
-      "title": "Ollama: a model that isn't pulled should suggest `ollama pull`",
-      "updated_at": "2026-12-28T18:25:40Z",
-      "url": "https://github.com/glowfin-dev/Glowfin/issues/219"
+      "repository_pushed_at": "2026-12-28T15:40:13Z",
+      "repository_stars": 274,
+      "score": 10,
+      "title": "switching to Dolby AC-4",
+      "updated_at": "2026-12-28T18:40:00Z",
+      "url": "https://github.com/iamprivacy/Waves/issues/77"
     },
     {
       "body_present": true,
@@ -155,12 +74,33 @@
       "query_group": "Python help wanted",
       "repository": "traceopt-ai/traceml",
       "repository_language": "Python",
-      "repository_pushed_at": "2026-12-28T11:11:20Z",
+      "repository_pushed_at": "2026-12-28T18:50:26Z",
       "repository_stars": 191,
       "score": 10,
       "title": "Reuse Step Time trend calculations across diagnosis and terminal display",
       "updated_at": "2026-12-28T18:33:01Z",
       "url": "https://github.com/traceopt-ai/traceml/issues/783"
+    },
+    {
+      "body_present": true,
+      "comments": 0,
+      "contributing_guide": null,
+      "created_at": "2026-12-28T18:16:41Z",
+      "labels": [
+        "bug",
+        "help wanted",
+        "component: tooling"
+      ],
+      "number": 4259,
+      "query_group": "TypeScript help wanted",
+      "repository": "stigmer/stigmer",
+      "repository_language": "TypeScript",
+      "repository_pushed_at": "2026-12-28T18:42:58Z",
+      "repository_stars": 161,
+      "score": 10,
+      "title": "The layout audit misses words that sit right on a neighbouring box's border",
+      "updated_at": "2026-12-28T18:16:41Z",
+      "url": "https://github.com/stigmer/stigmer/issues/4259"
     },
     {
       "body_present": true,
@@ -178,73 +118,14 @@
       "query_group": "Python help wanted",
       "repository": "WingedGuardian/GENesis-AGI",
       "repository_language": "Python",
-      "repository_pushed_at": "2026-12-28T18:32:05Z",
+      "repository_pushed_at": "2026-12-28T18:41:06Z",
       "repository_stars": 107,
       "score": 10,
       "title": "Sessions-budget warning spends its hour cooldown before the database write, so one failed write hides it for up to an hour",
       "updated_at": "2026-12-28T18:26:44Z",
       "url": "https://github.com/WingedGuardian/GENesis-AGI/issues/6204"
-    },
-    {
-      "body_present": true,
-      "comments": 0,
-      "contributing_guide": null,
-      "created_at": "2026-12-28T17:38:45Z",
-      "labels": [
-        "help wanted",
-        "ci-failure",
-        "stage/010-actionable"
-      ],
-      "number": 8264,
-      "query_group": "TypeScript help wanted",
-      "repository": "kubestellar/docs",
-      "repository_language": "TypeScript",
-      "repository_pushed_at": "2026-12-28T18:16:02Z",
-      "repository_stars": 27,
-      "score": 9,
-      "title": "[maintainer-audit-failure] Weekly maintainer audits workflow failing",
-      "updated_at": "2026-12-28T18:10:52Z",
-      "url": "https://github.com/kubestellar/docs/issues/8264"
-    },
-    {
-      "body_present": true,
-      "comments": 0,
-      "contributing_guide": null,
-      "created_at": "2026-12-28T18:01:50Z",
-      "labels": [
-        "help wanted"
-      ],
-      "number": 1717,
-      "query_group": "Python help wanted",
-      "repository": "sattyamjjain/agent-audit-kit",
-      "repository_language": "Python",
-      "repository_pushed_at": "2026-12-28T18:24:35Z",
-      "repository_stars": 12,
-      "score": 8,
-      "title": "Looking for a second maintainer",
-      "updated_at": "2026-12-28T18:01:50Z",
-      "url": "https://github.com/sattyamjjain/agent-audit-kit/issues/1717"
-    },
-    {
-      "body_present": true,
-      "comments": 0,
-      "contributing_guide": null,
-      "created_at": "2026-12-24T13:05:15Z",
-      "labels": [
-        "help wanted"
-      ],
-      "number": 155,
-      "query_group": "AI / developer tooling",
-      "repository": "scalingwolf/db-aimirror-mcp",
-      "repository_language": "JavaScript",
-      "repository_pushed_at": "2026-12-28T18:03:32Z",
-      "repository_stars": 5,
-      "score": 8,
-      "title": "Pick a task: more than 60 small things to build",
-      "updated_at": "2026-12-28T18:02:57Z",
-      "url": "https://github.com/scalingwolf/db-aimirror-mcp/issues/155"
     }
   ],
-  "generated_at": "2026-12-28T18:36:50Z",
+  "generated_at": "2026-12-28T18:53:00Z",
   "note": "Automated discovery only. Every lead must be manually checked against the contribution guide, open assignments, linked PRs and current maintainer intent."
 }
