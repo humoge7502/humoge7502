@@ -12,9 +12,9 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 184 | GitHub issue search, all states, 2026-12-28 18:34 UTC |
-| Merged authored pull requests | 135 | 134 in owned repositories; 1 external (`fournarin/claymation#69`) |
-| Open authored pull requests | 36 | GitHub issue search, 2026-12-28 18:34 UTC |
+| Authored pull requests | 185 | GitHub issue search, all states, 2026-12-28 19:55 UTC |
+| Merged authored pull requests | 137 | 136 in owned repositories; 1 external (`fournarin/claymation#69`) |
+| Open authored pull requests | 35 | GitHub issue search, 2026-12-28 19:55 UTC |
 | Closed without merge | 13 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
@@ -36,9 +36,10 @@ one tracked external merge is
 The latest verified increments are the external
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
 (merged by maintainer `fournarin` at `2026-12-28T18:27:00Z` after both CI checks
-passed) and the owned-repository
-[q-trust#338](https://github.com/humoge7502/q-trust/pull/338) (merged at
-`2026-12-28T18:22:07Z`).
+passed), and owned-repository merges
+[q-trust#338](https://github.com/humoge7502/q-trust/pull/338),
+[q-trust#303](https://github.com/humoge7502/q-trust/pull/303), and
+[q-trust#316](https://github.com/humoge7502/q-trust/pull/316).
 
 ## Pipeline
 
@@ -49,12 +50,13 @@ passed) and the owned-repository
 | Work | Stage | Evidence | Next legitimate action |
 | --- | --- | --- | --- |
 | q-trust open pull-request backlog | PR Submitted / paused | Maintainer [discussion #384](https://github.com/humoge7502/q-trust/discussions/384) asks to pause new PRs, resolve existing reviews and merge conflicts, and clear stacked work in order | Do not open new q-trust PRs. Address existing feedback without duplicating another contributor's edits or bypassing review. |
-| q-trust scanner redirect review (#345 / QT-92) | PR Updated / awaiting CI and re-review | [PR #345](https://github.com/humoge7502/q-trust/pull/345) commit [`72aa20b`](https://github.com/humoge7502/q-trust/commit/72aa20b154328c65030bc8fcd6bc84e94e902e4e) rejects hosted-scanner redirects instead of following them. Two new regressions cover HTTPS-to-HTTP downgrade and cross-origin HTTPS redirects. Focused tests 15/15; full backend 707 passed, 2 skipped; typecheck, build, and audit clean; lint 0 errors (11 existing warnings). | Wait for CI and maintainer re-review. Never self-merge or self-approve. |
+| q-trust scanner redirect review (#345 / QT-92) | PR Updated / CI green, awaiting re-review | [PR #345](https://github.com/humoge7502/q-trust/pull/345) commit [`72aa20b`](https://github.com/humoge7502/q-trust/commit/72aa20b154328c65030bc8fcd6bc84e94e902e4e) rejects hosted-scanner redirects instead of following them. Two new regressions cover HTTPS-to-HTTP downgrade and cross-origin HTTPS redirects. Focused tests 15/15; full backend 707 passed, 2 skipped; typecheck, build, and audit clean; lint 0 errors (11 existing warnings). All non-skipped CI jobs passed at this head. | Wait for maintainer re-review. Never self-merge or self-approve. |
+| q-trust outbox lease review (#354 / QT-56) | PR Updated / re-review | A concurrent update on this account pushed [`479a4fd`](https://github.com/humoge7502/q-trust/commit/479a4fd) and [`be368c4`](https://github.com/humoge7502/q-trust/commit/be368c4), claiming one row per delivery with fenced leases and updating the regression fakes. No duplicate patch was pushed from this session. | Review the new head for CI and maintainer feedback; never overwrite concurrent branch updates. |
 | Nexus open pull requests | PR Submitted / blocked | 2 open authored PRs | Reproduce the failing default-branch workflow before proposing a fix. |
 | MediSaathi open pull request | PR Submitted / review | 1 open authored PR | Wait for or request review; keep the existing test evidence attached. |
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
-| Stigmer clipped-line layout audit | Claimed / awaiting assignment | [issue #4257](https://github.com/stigmer/stigmer/issues/4257) is open, unassigned, and gives a code pointer and acceptance test. The required claim comment is posted; no patch or PR exists yet. | Wait for maintainer assignment before editing, as Stigmer's contributing steps require. |
+| Stigmer clipped-line layout audit | Assigned / implementation in progress | Maintainer `whysosuresh` assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257) to `humoge7502` at `2026-12-28T19:39:16Z` and asked for a failing Playwright regression first. A separate local worktree contains in-progress test edits; no PR exists yet. | Complete the failing-then-passing clipped-line regression, minimal fix, pending-entry cleanup, and requested focused Playwright command. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
