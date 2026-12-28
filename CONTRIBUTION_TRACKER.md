@@ -48,18 +48,21 @@ passed) and the owned-repository
 
 | Work | Stage | Evidence | Next legitimate action |
 | --- | --- | --- | --- |
-| q-trust open pull-request backlog | PR Submitted / blocked | 31 open authored PRs in the latest search; repo requires review | Review each diff and resolve failing checks. Do not self-merge through the review gate. |
+| q-trust open pull-request backlog | PR Submitted / paused | Maintainer [discussion #384](https://github.com/humoge7502/q-trust/discussions/384) asks to pause new PRs, resolve existing reviews and merge conflicts, and clear stacked work in order | Do not open new q-trust PRs. Address existing feedback without duplicating another contributor's edits or bypassing review. |
 | Nexus open pull requests | PR Submitted / blocked | 2 open authored PRs | Reproduce the failing default-branch workflow before proposing a fix. |
 | MediSaathi open pull request | PR Submitted / review | 1 open authored PR | Wait for or request review; keep the existing test evidence attached. |
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
+| Stigmer clipped-line layout audit | Claimed / awaiting assignment | [issue #4257](https://github.com/stigmer/stigmer/issues/4257) is open, unassigned, and gives a code pointer and acceptance test. The required claim comment is posted; no patch or PR exists yet. | Wait for maintainer assignment before editing, as Stigmer's contributing steps require. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
-### Released without submission
+### Screened out without submission
 
 | Issue | Reason no PR was submitted |
 | --- | --- |
 | [sujalmallick/pqc-migration-skill#357](https://github.com/sujalmallick/pqc-migration-skill/issues/357) | Became assigned to `imanhaikal` and [PR #372](https://github.com/sujalmallick/pqc-migration-skill/pull/372) opened before submission. The local scratch patch was discarded; no duplicate PR was opened. |
+| [p2r3/convert#848](https://github.com/p2r3/convert/issues/848) | Stopped before editing. The repository's README AI Usage Policy forbids agents creating PRs without human oversight, forbids LLM-written PR descriptions, and requires the human contributor to understand and manually review the diff. |
+| [glowfin-dev/Glowfin#220](https://github.com/glowfin-dev/Glowfin/issues/220) | Another contributor assigned the issue to themselves in a comment and a closing pull request was already linked. Skipped before editing to avoid duplicate work. |
 
 ### External pull requests in review
 

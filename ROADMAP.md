@@ -54,8 +54,10 @@
    - q-trust: `Protection Parity`
    - Nexus: `Deploy to Internal Testing`
    - Re-check the sahimauka Dependabot run if it reappears in the daily audit.
-2. Triage the open authored q-trust PRs shown in the latest daily snapshot. Do not collapse the review gate;
-   fix or close stale work based on current evidence.
+2. Honor the maintainer request in
+   [q-trust discussion #384](https://github.com/humoge7502/q-trust/discussions/384):
+   pause new q-trust PRs, address feedback on the existing open PRs, follow the
+   stacked merge order, and keep branches current without duplicating work.
 3. Review the nine VoltHub Dependabot requests with tests and changelogs;
    merging still requires owner authorization.
 4. Keep Nexus and MediSaathi review paths moving without bypassing checks.
@@ -70,6 +72,9 @@
   lint commands before opening a PR.
 - Track the pipeline in [CONTRIBUTION_TRACKER.md](CONTRIBUTION_TRACKER.md),
   including rejected and abandoned leads so the same work is not repeated.
+- Respect project AI policies before contributing: `p2r3/convert` forbids
+  autonomous agent PRs without human oversight and was screened out; Stigmer
+  permits coding agents but requires a claim and maintainer assignment first.
 - Realistic target: **2–4 high-quality external pull requests per month**, not
   a fixed number of merged badges.
 
