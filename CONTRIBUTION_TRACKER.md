@@ -13,8 +13,8 @@
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
 | Authored pull requests | 190 | GitHub issue search, all states, 2026-12-28 20:50 UTC |
-| Merged authored pull requests | 138 | 137 in owned repositories; 1 external (`fournarin/claymation#69`) |
-| Open authored pull requests | 37 | GitHub issue search, 2026-12-28 20:50 UTC |
+| Merged authored pull requests | 140 | 139 in owned repositories; 1 external (`fournarin/claymation#69`) |
+| Open authored pull requests | 35 | GitHub issue search, 2026-12-28 21:45 UTC |
 | Closed without merge | 15 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
@@ -28,7 +28,7 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 138 tracked merged pull requests, 137 are in repositories owned by this
+Of the 140 tracked merged pull requests, 139 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
 one tracked external merge is
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69).
@@ -41,7 +41,9 @@ passed), and owned-repository merges
 [q-trust#303](https://github.com/humoge7502/q-trust/pull/303), and
 [q-trust#316](https://github.com/humoge7502/q-trust/pull/316), together with the
 stacked [q-trust#367](https://github.com/humoge7502/q-trust/pull/367) and the
-more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339).
+more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
+[q-trust#341](https://github.com/humoge7502/q-trust/pull/341), and
+[q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
 ## Pipeline
 
@@ -84,6 +86,10 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339).
 | Pull request | Issue | Merged | Verification |
 | --- | --- | --- | --- |
 | [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) | [#41](https://github.com/fournarin/claymation/issues/41) | `2026-12-28T18:27:00Z` by `@fournarin` | Both CI checks (`test (22)`, `test (24)`) passed. The maintainer confirmed the one-line missing-path output and the preserved syntax-error diagnostic, then merged. Adds 2 regression tests. |
+
+The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
+records the problem, root cause, scoped change, tests, and maintainer
+confirmation.
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
