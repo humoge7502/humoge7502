@@ -1,6 +1,6 @@
 # Achievement Tracker
 
-> Last verified: `2026-12-28T16:05:40Z` · Account: [@humoge7502](https://github.com/humoge7502) · Scope: Owner-authenticated audit; restricted contribution totals may be included, but only public repository metadata is persisted in this public repository.
+> Last verified: `2026-12-28T16:20:28Z` · Account: [@humoge7502](https://github.com/humoge7502) · Scope: Public-data audit through the GitHub token available to GitHub Actions; private repositories and restricted contributions may be excluded.
 >
 > GitHub awards achievements automatically and intentionally does not publish complete
 > eligibility criteria. The live page is authoritative: [achievements](https://github.com/humoge7502?tab=achievements).

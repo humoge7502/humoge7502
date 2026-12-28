@@ -1,7 +1,7 @@
 {
   "account": "humoge7502",
   "achievements": {
-    "checked_at": "2026-12-28T16:05:40Z",
+    "checked_at": "2026-12-28T16:20:28Z",
     "earned": [
       {
         "asset_url": "https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png",
@@ -34,32 +34,32 @@
     ],
     "page_url": "https://github.com/humoge7502?tab=achievements"
   },
-  "authenticated_as": "humoge7502",
-  "checked_at": "2026-12-28T16:05:40Z",
+  "authenticated_as": null,
+  "checked_at": "2026-12-28T16:20:28Z",
   "metrics": {
     "accepted_discussion_answers": 0,
     "assigned_open_issues": 1,
     "contributions": {
-      "endedAt": "2026-12-28T18:29:59Z",
+      "endedAt": "2026-12-28T23:59:59Z",
       "restrictedContributionsCount": 11,
-      "startedAt": "2025-12-27T18:30:00Z",
-      "totalCommitContributions": 341,
+      "startedAt": "2025-12-28T00:00:00Z",
+      "totalCommitContributions": 343,
       "totalIssueContributions": 3,
-      "totalPullRequestContributions": 186,
+      "totalPullRequestContributions": 187,
       "totalPullRequestReviewContributions": 19,
       "totalRepositoriesWithContributedCommits": 15,
       "totalRepositoriesWithContributedIssues": 1,
       "totalRepositoriesWithContributedPullRequestReviews": 1,
       "totalRepositoriesWithContributedPullRequests": 16,
-      "total_contributions": 581
+      "total_contributions": 584
     },
     "issues_authored_all": 3,
     "issues_authored_open": 0,
     "max_repo_stars": 1,
-    "prs_authored_all": 186,
+    "prs_authored_all": 187,
     "prs_authored_closed_unmerged": 9,
     "prs_authored_merged": 138,
-    "prs_authored_open": 39,
+    "prs_authored_open": 40,
     "prs_reviewed_by": 20,
     "public_repos": 17,
     "public_sponsorships": 0,
@@ -86,6 +86,37 @@
   "repositories": [
     {
       "archived": false,
+      "created_at": "2026-08-26T22:31:20Z",
+      "default_branch": "main",
+      "description": "Systems engineer building reliable infrastructure and post-quantum security systems.",
+      "disabled": false,
+      "fork": false,
+      "forks": 0,
+      "full_name": "humoge7502/humoge7502",
+      "has_discussions": true,
+      "homepage": "https://www.linkedin.com/in/krishna-puri-3a9bba432",
+      "html_url": "https://github.com/humoge7502/humoge7502",
+      "language": "Python",
+      "license": null,
+      "name": "humoge7502",
+      "open_issues": 0,
+      "private": false,
+      "pushed_at": "2026-12-28T16:20:05Z",
+      "size_kib": 3957,
+      "stars": 0,
+      "topics": [
+        "ci-cd",
+        "cryptography",
+        "developer-portfolio",
+        "ev-charging",
+        "github-profile",
+        "post-quantum",
+        "systems-engineering"
+      ],
+      "updated_at": "2026-12-28T16:10:19Z"
+    },
+    {
+      "archived": false,
       "created_at": "2026-08-21T17:42:28Z",
       "default_branch": "main",
       "description": "Post-quantum cryptography migration & attestation protocol — CBOM scanning, GNN planning, Base L2 anchoring.",
@@ -99,9 +130,9 @@
       "language": "Python",
       "license": "MIT",
       "name": "q-trust",
-      "open_issues": 79,
+      "open_issues": 80,
       "private": false,
-      "pushed_at": "2026-12-28T15:37:12Z",
+      "pushed_at": "2026-12-28T16:17:54Z",
       "size_kib": 182700,
       "stars": 1,
       "topics": [
@@ -218,37 +249,6 @@
         "students"
       ],
       "updated_at": "2026-12-26T06:50:22Z"
-    },
-    {
-      "archived": false,
-      "created_at": "2026-08-26T22:31:20Z",
-      "default_branch": "main",
-      "description": "Systems engineer building reliable infrastructure and post-quantum security systems.",
-      "disabled": false,
-      "fork": false,
-      "forks": 0,
-      "full_name": "humoge7502/humoge7502",
-      "has_discussions": true,
-      "homepage": "https://www.linkedin.com/in/krishna-puri-3a9bba432",
-      "html_url": "https://github.com/humoge7502/humoge7502",
-      "language": null,
-      "license": null,
-      "name": "humoge7502",
-      "open_issues": 0,
-      "private": false,
-      "pushed_at": "2026-12-28T05:03:53Z",
-      "size_kib": 3957,
-      "stars": 0,
-      "topics": [
-        "ci-cd",
-        "cryptography",
-        "developer-portfolio",
-        "ev-charging",
-        "github-profile",
-        "post-quantum",
-        "systems-engineering"
-      ],
-      "updated_at": "2026-09-06T09:18:14Z"
     },
     {
       "archived": false,
@@ -614,5 +614,5 @@
     }
   ],
   "schema_version": 1,
-  "scope": "owner"
+  "scope": "public"
 }
