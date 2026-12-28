@@ -23,9 +23,14 @@
 
 - [x] Add a stdlib-only audited state engine with unit tests.
 - [x] Add daily, weekly, and monthly GitHub Actions.
-- [ ] Trigger each workflow manually on `main` and confirm a successful run.
-- [ ] Add the optional read-only `GROWTH_AUDIT_TOKEN` secret if owner-scoped
-      private-repository coverage is wanted.
+- [x] Trigger each workflow manually on `main` and confirm a successful run:
+      [daily](https://github.com/humoge7502/humoge7502/actions/runs/52336364812),
+      [weekly achievements](https://github.com/humoge7502/humoge7502/actions/runs/52337783238),
+      [weekly discovery](https://github.com/humoge7502/humoge7502/actions/runs/52335830439),
+      and [monthly profile](https://github.com/humoge7502/humoge7502/actions/runs/52336091254).
+- [ ] Add the optional read-only `GROWTH_AUDIT_TOKEN` secret if
+      owner-authenticated aggregate metrics are wanted; public repository
+      metadata is always the only repository state persisted here.
 - [ ] Review the first weekly diff for noisy churn; keep the scheduled log
       concise and factual.
 
