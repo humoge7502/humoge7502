@@ -39,6 +39,25 @@ IST = timezone(timedelta(hours=5, minutes=30))
 JSON_ACCEPT = "application/vnd.github+json"
 USER_AGENT = "humoge7502-profile-automation"
 FAILED_CONCLUSIONS = {"failure", "timed_out", "startup_failure"}
+# Accounts whose repositories are excluded from tracked contribution counts,
+# contribution audits, open-work audits, and opportunity discovery at the
+# owner's request. Never target these accounts for new contributions.
+EXCLUDED_ACCOUNTS = ("dev25bansal-ops",)
+_EXCLUDED_ACCOUNTS_LOWER = frozenset(account.lower() for account in EXCLUDED_ACCOUNTS)
+CONTRIBUTION_BREAKDOWN_FIELDS = {
+    "totalCommitContributions": "commitContributionsByRepository",
+    "totalIssueContributions": "issueContributionsByRepository",
+    "totalPullRequestContributions": "pullRequestContributionsByRepository",
+    "totalPullRequestReviewContributions": "pullRequestReviewContributionsByRepository",
+}
+CONTRIBUTION_REPOSITORY_COUNT_FIELDS = {
+    "totalRepositoriesWithContributedCommits": "commitContributionsByRepository",
+    "totalRepositoriesWithContributedIssues": "issueContributionsByRepository",
+    "totalRepositoriesWithContributedPullRequests": "pullRequestContributionsByRepository",
+    "totalRepositoriesWithContributedPullRequestReviews": (
+        "pullRequestReviewContributionsByRepository"
+    ),
+}
 
 
 def utc_now() -> datetime:
@@ -49,6 +68,16 @@ def iso_z(value: datetime) -> str:
     return value.astimezone(timezone.utc).replace(microsecond=0).isoformat().replace(
         "+00:00", "Z"
     )
+
+
+def excluded_search_qualifiers() -> str:
+    """GitHub search qualifiers that omit excluded account-owned repositories."""
+    return " ".join(f"-user:{account}" for account in EXCLUDED_ACCOUNTS)
+
+
+def is_excluded_repository(full_name: str) -> bool:
+    owner = full_name.split("/", 1)[0].strip().lower()
+    return owner in _EXCLUDED_ACCOUNTS_LOWER
 
 
 def short_date(value: str | None) -> str:
@@ -383,7 +412,8 @@ def collect_repositories(api: GitHubAPI, scope: str) -> list[dict[str, Any]]:
     return sorted(repos, key=lambda item: item.get("pushed_at") or "", reverse=True)
 
 
-def search_counts(api: GitHubAPI) -> dict[str, int]:
+def contribution_search_queries() -> dict[str, str]:
+    exclusion = excluded_search_qualifiers()
     queries = {
         "prs_authored_all": f"author:{LOGIN} is:pr",
         "prs_authored_open": f"author:{LOGIN} is:pr is:open",
@@ -395,47 +425,101 @@ def search_counts(api: GitHubAPI) -> dict[str, int]:
         "review_requested_open": f"review-requested:{LOGIN} is:pr is:open",
         "assigned_open_issues": f"assignee:{LOGIN} is:issue is:open",
     }
-    return {name: api.search_count(query) for name, query in queries.items()}
+    return {
+        name: f"{query} {exclusion}".strip() for name, query in queries.items()
+    }
+
+
+def search_counts(api: GitHubAPI) -> dict[str, int]:
+    return {
+        name: api.search_count(query)
+        for name, query in contribution_search_queries().items()
+    }
+
+
+def adjust_contribution_totals(collection: dict[str, Any]) -> dict[str, Any]:
+    """Subtract excluded-account contributions and drop per-repository details."""
+    result = dict(collection)
+    removed_by_field: dict[str, int] = {}
+    excluded_repos_by_field: dict[str, int] = {}
+    for field in set(CONTRIBUTION_BREAKDOWN_FIELDS.values()):
+        removed = 0
+        repos: set[str] = set()
+        for item in result.get(field) or []:
+            if not isinstance(item, dict):
+                continue
+            repo = (item.get("repository") or {}).get("nameWithOwner") or ""
+            if not is_excluded_repository(repo):
+                continue
+            contributions = item.get("contributions") or {}
+            removed += int(contributions.get("totalCount") or 0)
+            repos.add(repo.lower())
+        removed_by_field[field] = removed
+        excluded_repos_by_field[field] = len(repos)
+    for total_field, field in CONTRIBUTION_BREAKDOWN_FIELDS.items():
+        if total_field in result:
+            result[total_field] = max(
+                0, int(result.get(total_field) or 0) - removed_by_field[field]
+            )
+    for count_field, field in CONTRIBUTION_REPOSITORY_COUNT_FIELDS.items():
+        if count_field in result:
+            result[count_field] = max(
+                0,
+                int(result.get(count_field) or 0) - excluded_repos_by_field[field],
+            )
+    calendar = result.pop("contributionCalendar", {}) or {}
+    removed_total = sum(removed_by_field.values())
+    if calendar.get("totalContributions") is not None:
+        result["total_contributions"] = max(
+            0, int(calendar["totalContributions"]) - removed_total
+        )
+    result["excluded_contributions_removed"] = removed_total
+    for field in set(CONTRIBUTION_BREAKDOWN_FIELDS.values()):
+        result.pop(field, None)
+    return result
 
 
 def contribution_metrics(api: GitHubAPI, scope: str) -> dict[str, Any]:
-    if scope == "owner":
-        target = """
-          viewer {
-            contributionsCollection {
-              startedAt endedAt restrictedContributionsCount
-              totalCommitContributions totalIssueContributions
-              totalPullRequestContributions totalPullRequestReviewContributions
-              totalRepositoriesWithContributedCommits
-              totalRepositoriesWithContributedIssues
-              totalRepositoriesWithContributedPullRequests
-              totalRepositoriesWithContributedPullRequestReviews
-              contributionCalendar { totalContributions }
-            }
+    breakdown = """
+          commitContributionsByRepository(maxRepositories: 100) {
+            repository { nameWithOwner }
+            contributions { totalCount }
           }
-        """
-    else:
-        target = f"""
-          user(login: "{LOGIN}") {{
-            contributionsCollection {{
-              startedAt endedAt restrictedContributionsCount
-              totalCommitContributions totalIssueContributions
-              totalPullRequestContributions totalPullRequestReviewContributions
-              totalRepositoriesWithContributedCommits
-              totalRepositoriesWithContributedIssues
-              totalRepositoriesWithContributedPullRequests
-              totalRepositoriesWithContributedPullRequestReviews
-              contributionCalendar {{ totalContributions }}
-            }}
+          issueContributionsByRepository(maxRepositories: 100) {
+            repository { nameWithOwner }
+            contributions { totalCount }
+          }
+          pullRequestContributionsByRepository(maxRepositories: 100) {
+            repository { nameWithOwner }
+            contributions { totalCount }
+          }
+          pullRequestReviewContributionsByRepository(maxRepositories: 100) {
+            repository { nameWithOwner }
+            contributions { totalCount }
+          }
+    """
+    target = f"""
+          contributionsCollection {{
+            startedAt endedAt restrictedContributionsCount
+            totalCommitContributions totalIssueContributions
+            totalPullRequestContributions totalPullRequestReviewContributions
+            totalRepositoriesWithContributedCommits
+            totalRepositoriesWithContributedIssues
+            totalRepositoriesWithContributedPullRequests
+            totalRepositoriesWithContributedPullRequestReviews
+            contributionCalendar {{ totalContributions }}
+            {breakdown}
           }}
-        """
+    """
+    if scope == "owner":
+        query = "query { viewer { " + target + " } }"
+    else:
+        query = f'query {{ user(login: "{LOGIN}") {{ {target} }} }}'
     try:
-        data = api.graphql("query {" + target + "}")
+        data = api.graphql(query)
         node = data.get("viewer") or data.get("user") or {}
         collection = node.get("contributionsCollection") or {}
-        calendar = collection.pop("contributionCalendar", {}) or {}
-        collection["total_contributions"] = calendar.get("totalContributions")
-        return collection
+        return adjust_contribution_totals(collection)
     except (RuntimeError, GitHubError):
         return {}
 
@@ -543,10 +627,11 @@ def collect_core(api: GitHubAPI) -> dict[str, Any]:
 
 
 def search_open_work(api: GitHubAPI) -> dict[str, Any]:
+    exclusion = excluded_search_qualifiers()
     definitions = {
-        "authored_open_prs": f"author:{LOGIN} is:pr is:open",
-        "review_requested_prs": f"review-requested:{LOGIN} is:pr is:open",
-        "assigned_open_issues": f"assignee:{LOGIN} is:issue is:open",
+        "authored_open_prs": f"author:{LOGIN} is:pr is:open {exclusion}",
+        "review_requested_prs": f"review-requested:{LOGIN} is:pr is:open {exclusion}",
+        "assigned_open_issues": f"assignee:{LOGIN} is:issue is:open {exclusion}",
     }
     output: dict[str, Any] = {}
     for name, query in definitions.items():
@@ -812,6 +897,7 @@ def render_achievement_tracker(snapshot: dict[str, Any]) -> None:
             "Observed counts are proxies, not GitHub's internal achievement counters. Numeric",
             "tier checkpoints are community-observed unless GitHub's badge detail page states",
             "otherwise; treat them as planning checkpoints, never as a contract.",
+            "Owner-excluded accounts are omitted from observed counts and discovery results.",
             "",
             "| Achievement | Availability | Status | Next target | Observed progress / gap |",
             "| --- | --- | --- | --- | --- |",
@@ -974,14 +1060,19 @@ def screen_open_issue(
     return not has_open_linked_pull_request(timeline)
 
 
+def build_discovery_query(qualifiers: str, cutoff: str) -> str:
+    return (
+        f"is:issue is:open no:assignee comments:0 updated:>={cutoff} "
+        f"{qualifiers} {excluded_search_qualifiers()}"
+    ).strip()
+
+
 def discover_opportunities(api: GitHubAPI) -> list[dict[str, Any]]:
     today = utc_now()
     cutoff = (today - timedelta(days=45)).date().isoformat()
     candidates: dict[str, dict[str, Any]] = {}
     for label, qualifiers in DISCOVERY_QUERIES:
-        query = (
-            f"is:issue is:open no:assignee comments:0 updated:>={cutoff} {qualifiers}"
-        )
+        query = build_discovery_query(qualifiers, cutoff)
         try:
             result = api.search_issues(query, per_page=20, sort="updated", order="desc")
         except GitHubError as exc:
@@ -990,7 +1081,11 @@ def discover_opportunities(api: GitHubAPI) -> list[dict[str, Any]]:
             raise
         for item in result.get("items", []):
             repo_name = item.get("repository_url", "").split("/repos/")[-1]
-            if not repo_name or repo_name.lower().startswith(LOGIN.lower() + "/"):
+            if (
+                not repo_name
+                or repo_name.lower().startswith(LOGIN.lower() + "/")
+                or is_excluded_repository(repo_name)
+            ):
                 continue
             url = item.get("html_url")
             if not url or url in candidates:

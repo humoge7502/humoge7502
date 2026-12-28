@@ -13,8 +13,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from achievement_rules import RULE_BY_SLUG  # noqa: E402
 from github_growth import (  # noqa: E402
+    EXCLUDED_ACCOUNTS,
+    adjust_contribution_totals,
+    build_discovery_query,
+    contribution_search_queries,
     evaluate_rule,
     has_open_linked_pull_request,
+    is_excluded_repository,
     md_cell,
     parse_achievements,
     parse_pinned_repos,
@@ -212,6 +217,88 @@ class DiscoveryScreeningTests(unittest.TestCase):
         ]
         self.assertFalse(has_open_linked_pull_request(timeline))
         self.assertTrue(screen_open_issue(self.OPEN_UNCLAIMED_ISSUE, timeline))
+
+
+class ExclusionPolicyTests(unittest.TestCase):
+    def test_search_queries_exclude_configured_accounts(self) -> None:
+        for query in contribution_search_queries().values():
+            for account in EXCLUDED_ACCOUNTS:
+                self.assertIn(f"-user:{account}", query)
+
+    def test_excluded_owner_is_recognized_case_insensitively(self) -> None:
+        self.assertTrue(is_excluded_repository("dev25bansal-ops/OrbitDeck"))
+        self.assertTrue(is_excluded_repository("DEV25BANSAL-OPS/another-repo"))
+        self.assertFalse(is_excluded_repository("humoge7502/q-trust"))
+        self.assertFalse(is_excluded_repository(""))
+
+    def test_discovery_query_excludes_configured_accounts(self) -> None:
+        query = build_discovery_query(
+            'language:Python label:"good first issue"', "2026-11-13"
+        )
+        for account in EXCLUDED_ACCOUNTS:
+            self.assertIn(f"-user:{account}", query)
+
+    def test_contribution_totals_remove_excluded_accounts_and_breakdowns(self) -> None:
+        collection = {
+            "restrictedContributionsCount": 2,
+            "totalCommitContributions": 10,
+            "totalIssueContributions": 4,
+            "totalPullRequestContributions": 5,
+            "totalPullRequestReviewContributions": 3,
+            "totalRepositoriesWithContributedCommits": 3,
+            "totalRepositoriesWithContributedIssues": 2,
+            "totalRepositoriesWithContributedPullRequests": 3,
+            "totalRepositoriesWithContributedPullRequestReviews": 1,
+            "contributionCalendar": {"totalContributions": 22},
+            "commitContributionsByRepository": [
+                {
+                    "repository": {"nameWithOwner": "dev25bansal-ops/OrbitDeck"},
+                    "contributions": {"totalCount": 4},
+                },
+                {
+                    "repository": {"nameWithOwner": "humoge7502/q-trust"},
+                    "contributions": {"totalCount": 6},
+                },
+            ],
+            "issueContributionsByRepository": [
+                {
+                    "repository": {"nameWithOwner": "dev25bansal-ops/OrbitDeck"},
+                    "contributions": {"totalCount": 2},
+                },
+                {
+                    "repository": {"nameWithOwner": "humoge7502/q-trust"},
+                    "contributions": {"totalCount": 2},
+                },
+            ],
+            "pullRequestContributionsByRepository": [
+                {
+                    "repository": {"nameWithOwner": "dev25bansal-ops/OrbitDeck"},
+                    "contributions": {"totalCount": 5},
+                },
+            ],
+            "pullRequestReviewContributionsByRepository": [],
+        }
+        adjusted = adjust_contribution_totals(collection)
+        self.assertEqual(adjusted["totalCommitContributions"], 6)
+        self.assertEqual(adjusted["totalIssueContributions"], 2)
+        self.assertEqual(adjusted["totalPullRequestContributions"], 0)
+        self.assertEqual(adjusted["totalPullRequestReviewContributions"], 3)
+        self.assertEqual(adjusted["totalRepositoriesWithContributedCommits"], 2)
+        self.assertEqual(adjusted["totalRepositoriesWithContributedIssues"], 1)
+        self.assertEqual(adjusted["totalRepositoriesWithContributedPullRequests"], 2)
+        self.assertEqual(
+            adjusted["totalRepositoriesWithContributedPullRequestReviews"], 1
+        )
+        self.assertEqual(adjusted["total_contributions"], 11)
+        self.assertEqual(adjusted["excluded_contributions_removed"], 11)
+        for field in (
+            "commitContributionsByRepository",
+            "issueContributionsByRepository",
+            "pullRequestContributionsByRepository",
+            "pullRequestReviewContributionsByRepository",
+        ):
+            self.assertNotIn(field, adjusted)
+        self.assertNotIn("OrbitDeck", str(adjusted))
 
 
 class WorkflowIntegrityTests(unittest.TestCase):

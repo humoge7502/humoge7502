@@ -24,6 +24,16 @@ follow-up agent workflow must verify the current issue, contribution guide,
 assignment state, competing pull requests, tests, and security implications
 before making a contribution.
 
+## Owner exclusions
+
+`EXCLUDED_ACCOUNTS` in `automation/github_growth.py` lists accounts whose
+repositories are excluded from all tracked contribution counts, the adjusted
+contribution-calendar total, open-work audits, and opportunity discovery. This
+is an owner-imposed exclusion: those projects are not counted as contribution
+evidence and must not receive new contributions. The per-repository GraphQL
+breakdown used to subtract them is discarded before state is written, so only
+adjusted totals are persisted.
+
 ## Owner README policy
 
 The original animated Vice-City profile README is owner-controlled. Automation
