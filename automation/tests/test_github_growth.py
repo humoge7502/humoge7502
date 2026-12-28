@@ -185,6 +185,24 @@ class WorkflowIntegrityTests(unittest.TestCase):
                     text.index("python3 automation/github_growth.py"),
                 )
 
+    def test_owner_animated_readme_is_preserved(self) -> None:
+        root = Path(__file__).resolve().parents[2]
+        readme = (root / "README.md").read_text(encoding="utf-8")
+        for marker in (
+            "KRISHNA PURI · GTA VICE-CITY PROFILE README",
+            "assets/banner.svg",
+            "SNAKE CAM",
+            "output/github-contribution-grid-snake-dark.svg",
+            "JOIN THE CREW",
+            "assets/footer-mission.svg",
+        ):
+            self.assertIn(marker, readme)
+        for name in self.WORKFLOWS:
+            workflow = (root / ".github" / "workflows" / name).read_text(
+                encoding="utf-8"
+            )
+            self.assertNotIn("git add README.md", workflow)
+
 
 if __name__ == "__main__":
     unittest.main()

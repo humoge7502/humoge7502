@@ -23,6 +23,8 @@
 
 - [x] Add a stdlib-only audited state engine with unit tests.
 - [x] Add daily, weekly, and monthly GitHub Actions.
+- [x] Restore the owner's original animated README exactly (`5daab92`) and lock the
+      automation to milestone-only reporting. The README is owner-controlled.
 - [x] Trigger each workflow manually on `main` and confirm a successful run:
       [daily](https://github.com/humoge7502/humoge7502/actions/runs/52336364812),
       [weekly achievements](https://github.com/humoge7502/humoge7502/actions/runs/52337783238),
@@ -36,11 +38,11 @@
 
 ### 2. Restore repository trust signals
 
-1. Resolve the three observed failing default-branch workflows:
+1. Resolve the currently observed failing default-branch workflows:
    - q-trust: `Protection Parity`
    - Nexus: `Deploy to Internal Testing`
-   - sahimauka: Dependabot `npm_and_yarn ... for glob` update
-2. Triage the 36 open authored q-trust PRs. Do not collapse the review gate;
+   - Re-check the sahimauka Dependabot run if it reappears in the daily audit.
+2. Triage the open authored q-trust PRs shown in the latest daily snapshot. Do not collapse the review gate;
    fix or close stale work based on current evidence.
 3. Review the nine VoltHub Dependabot requests with tests and changelogs;
    merging still requires owner authorization.
@@ -72,16 +74,14 @@
 | Open Sourcerer / Heart On Your Sleeve | Not currently obtainable | Monitor official GitHub announcements; do not chase experimental badges. |
 | Arctic Code Vault / Mars 2020 | Retired | Preserve legacy status only; not obtainable for a 2026 account. |
 
-### 5. Profile presentation
+### 5. Milestone collection and profile evidence
 
-- Replace game-themed copy with a concise engineering introduction,
-  specializations, selected projects, verified achievements, contribution
-  evidence, and contact links.
-- Use six project slots for engineering work rather than the profile README
-  repository. The monthly audit ranks candidates from README, tests, CI,
-  license, docs, community files, releases, activity, and interest.
-- Keep every claim linkable. Do not claim CI-green status for a repository whose
-  latest default-branch workflow is failing.
+- Keep the owner's original animated README intact; do not auto-rewrite its
+  theme, copy, assets, or layout.
+- Record verified achievement and contribution milestones only in the tracker
+  files and log.
+- The monthly audit reports repository and pin evidence for review but makes no
+  presentation changes. Any profile edit requires an owner request.
 
 ## Monthly review questions
 
@@ -91,9 +91,10 @@
    blocker?
 3. Which external contribution produced a merged change, review, or maintainer
    response?
-4. Are the pinned projects still the six strongest evidence-backed choices?
-5. Are any profile claims now inaccurate because CI, releases, or adoption
-   changed?
+4. Did any tracked count, badge, merge, review, or open-work queue change since
+   the previous audit?
+5. Does the original owner README remain intact, and did milestone trackers
+   avoid making unsupported claims?
 
 ## Guardrails
 

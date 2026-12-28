@@ -13,7 +13,7 @@
 | --- | ---: | --- |
 | Authored pull requests | 186 | GitHub issue search, all states |
 | Merged authored pull requests | 138 | 131 in owned repositories; 7 in `dev25bansal-ops/OrbitDeck` |
-| Open authored pull requests | 39 | GitHub issue search, current snapshot |
+| Open authored pull requests | 40 | Latest daily snapshot, 2026-12-28 16:25 UTC |
 | Closed without merge | 9 | Includes 1 external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 20 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
@@ -39,6 +39,12 @@ presented as independent open-source adoption.
 | MediSaathi open pull request | PR Submitted / review | 1 open authored PR | Wait for or request review; keep the existing test evidence attached. |
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
+
+### Released without submission
+
+| Issue | Reason no PR was submitted |
+| --- | --- |
+| [sujalmallick/pqc-migration-skill#357](https://github.com/sujalmallick/pqc-migration-skill/issues/357) | Became assigned to `imanhaikal` and [PR #372](https://github.com/sujalmallick/pqc-migration-skill/pull/372) opened before submission. The local scratch patch was discarded; no duplicate PR was opened. |
 
 ### Recent verified external contribution
 

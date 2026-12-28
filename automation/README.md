@@ -24,6 +24,13 @@ follow-up agent workflow must verify the current issue, contribution guide,
 assignment state, competing pull requests, tests, and security implications
 before making a contribution.
 
+## Owner README policy
+
+The original animated Vice-City profile README is owner-controlled. Automation
+must never rewrite, restyle, or replace `README.md`. It records verified
+milestones in the tracker files and may check that the owner's README markers
+remain present, but it does not score or redesign the profile presentation.
+
 ## Runtime
 
 The scripts use only the Python standard library. They do not install packages

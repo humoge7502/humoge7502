@@ -1247,14 +1247,16 @@ def run_monthly_profile(api: GitHubAPI) -> None:
         "recommended_pins": recommended,
         "ranked_repositories": ranked,
         "readme_characters": len(readme),
-        "readme_sections": {
+        "readme_owner_markers": {
             phrase: phrase.lower() in readme.lower()
             for phrase in (
-                "Featured Projects",
-                "Open Source",
-                "Verified Achievements",
-                "GitHub Activity",
-                "Connect",
+                "GTA VICE-CITY PROFILE README",
+                "PINNED OPERATIONS",
+                "MISSION BRIEFINGS",
+                "LIVE TELEMETRY",
+                "SNAKE CAM",
+                "PRIMARY LOADOUT",
+                "JOIN THE CREW",
             )
         },
         "social_accounts": social,
@@ -1291,6 +1293,7 @@ def render_profile_audit(review: dict[str, Any]) -> None:
         "",
         f"> Generated `{review.get('generated_at')}` from public profile data. Pins and metadata",
         "> may require the GitHub web UI; this audit reports evidence, not unverified claims.",
+        "> The owner's original animated README is preserved exactly and is never rewritten by automation.",
         "",
         "## Identity and metadata",
         "",
@@ -1318,10 +1321,10 @@ def render_profile_audit(review: dict[str, Any]) -> None:
         [
             "",
             f"- README size: **{review.get('readme_characters', 0):,} characters**.",
-            "- README sections detected: "
+            "- Owner README markers detected: "
             + ", ".join(
                 f"`{name}`={'yes' if present else 'no'}"
-                for name, present in review.get("readme_sections", {}).items()
+                for name, present in review.get("readme_owner_markers", {}).items()
             )
             + ".",
             "- Social links configured on the GitHub profile: "
@@ -1372,13 +1375,13 @@ def render_profile_audit(review: dict[str, Any]) -> None:
             "",
             "## Profile actions",
             "",
-            "1. Keep the profile README factual and current; do not claim an award, metric, or",
-            "   contribution that cannot be linked to evidence.",
-            "2. Prefer the six evidence-ranked projects for pins. If the API cannot change pins,",
-            "   make the same change once in the GitHub web UI.",
-            "3. Populate the empty bio/company/location/website fields manually when the owner",
-            "   wants that information public; this audit does not fabricate personal details.",
-            "4. Keep repository CI green before using a project as a showcase.",
+            "1. Preserve the owner's original animated README exactly as requested. Automation",
+            "   records verified milestones only and must never rewrite, restyle, or replace it.",
+            "2. Record factual progress in ACHIEVEMENT_TRACKER.md, CONTRIBUTION_TRACKER.md, and",
+            "   AUTOMATION_LOG.md. Do not change README presentation without an owner request.",
+            "3. The pin list is informational only; any pin change requires a manual web-UI edit.",
+            "4. Populate empty profile metadata manually only if the owner wants it public.",
+            "5. Keep repository CI green before citing a project as an engineering showcase.",
             "",
             "## Scope and limits",
             "",

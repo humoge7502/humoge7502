@@ -1,7 +1,8 @@
 # Profile Audit
 
-> Generated `2026-12-28T16:24:03Z` from public profile data. Pins and metadata
+> Generated `2026-12-28T17:14:59Z` from public profile data. Pins and metadata
 > may require the GitHub web UI; this audit reports evidence, not unverified claims.
+> The owner's original animated README is preserved exactly and is never rewritten by automation.
 
 ## Identity and metadata
 
@@ -19,8 +20,8 @@
 | Public repositories | 17 | Set |
 | Open to work | True | Set |
 
-- README size: **7,851 characters**.
-- README sections detected: `Featured Projects`=yes, `Open Source`=yes, `Verified Achievements`=yes, `GitHub Activity`=yes, `Connect`=yes.
+- README size: **9,330 characters**.
+- Owner README markers detected: `GTA VICE-CITY PROFILE README`=yes, `PINNED OPERATIONS`=yes, `MISSION BRIEFINGS`=yes, `LIVE TELEMETRY`=yes, `SNAKE CAM`=yes, `PRIMARY LOADOUT`=yes, `JOIN THE CREW`=yes.
 - Social links configured on the GitHub profile: none
 
 ## Pin review
@@ -52,24 +53,24 @@ use a showcase slot to demonstrate engineering work.
 | [IntentGuard](https://github.com/humoge7502/IntentGuard) | 8/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-09-12 |
 | [dastakde](https://github.com/humoge7502/dastakde) | 7/12 | 0 | 0 | 1 workflow(s) | no | yes | MIT | 2026-12-28 |
 | [eeg-crossdomain](https://github.com/humoge7502/eeg-crossdomain) | 5/12 | 0 | 0 | none | yes | no | MIT | 2026-12-26 |
-| [sahimauka](https://github.com/humoge7502/sahimauka) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-26 |
 | [muhurat](https://github.com/humoge7502/muhurat) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-26 |
 | [pqc-readiness-brief](https://github.com/humoge7502/pqc-readiness-brief) | 3/12 | 0 | 0 | none | no | no | MIT | 2026-12-26 |
 | [qtrust-validity-audit](https://github.com/humoge7502/qtrust-validity-audit) | 3/12 | 0 | 0 | none | no | no | MIT | 2026-10-14 |
+| [sahimauka](https://github.com/humoge7502/sahimauka) | 2/12 | 0 | 0 | failing: npm_and_yarn in /sahimauka-app for glob - Update #1825097181 | no | yes | MIT | 2026-12-26 |
 
 ## Profile actions
 
-1. Keep the profile README factual and current; do not claim an award, metric, or
-   contribution that cannot be linked to evidence.
-2. Prefer the six evidence-ranked projects for pins. If the API cannot change pins,
-   make the same change once in the GitHub web UI.
-3. Populate the empty bio/company/location/website fields manually when the owner
-   wants that information public; this audit does not fabricate personal details.
-4. Keep repository CI green before using a project as a showcase.
+1. Preserve the owner's original animated README exactly as requested. Automation
+   records verified milestones only and must never rewrite, restyle, or replace it.
+2. Record factual progress in ACHIEVEMENT_TRACKER.md, CONTRIBUTION_TRACKER.md, and
+   AUTOMATION_LOG.md. Do not change README presentation without an owner request.
+3. The pin list is informational only; any pin change requires a manual web-UI edit.
+4. Populate empty profile metadata manually only if the owner wants it public.
+5. Keep repository CI green before citing a project as an engineering showcase.
 
 ## Scope and limits
 
-- Audit scope: **public** GitHub API data.
+- Audit scope: **owner** GitHub API data.
 - Pins, profile metadata, and README rendering are not fully exposed by the API;
   this audit re-reads the public profile HTML and repository trees.
 - GitHub achievements are intentionally not fully documented; see
