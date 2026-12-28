@@ -5,7 +5,7 @@
 
 ## Current position
 
-- **23 owned repositories**: 19 public, 4 private, 3 forks, 0 archived.
+- **25 owned repositories**: 21 public, 4 private, 5 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
 - **1 verified external repository with a merged contribution**:
@@ -13,13 +13,18 @@
   merged by maintainer `fournarin` on 2026-12-28 after both CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **135 tracked merged authored pull requests**: 134 in owned repositories and
-  1 external. The latest merges are `claymation#69` (external) and
-  [q-trust#338](https://github.com/humoge7502/q-trust/pull/338) (owned).
-- **1 external pull request open for review**:
+- **138 tracked merged authored pull requests**: 137 in owned repositories and
+  1 external (`fournarin/claymation#69`). Recent owned merges include
+  [q-trust#338](https://github.com/humoge7502/q-trust/pull/338),
+  [#303](https://github.com/humoge7502/q-trust/pull/303),
+  [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
+  [#367](https://github.com/humoge7502/q-trust/pull/367).
+- **2 external pull requests open for review**:
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
-  adds regression tests for security headers and model caching. It is not
-  counted as merged until the maintainer merges it.
+  adds security-header/model-cache tests, and
+  [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) shares the
+  fixed-origin viewport helper and adds horizontal-pan coverage. Neither is
+  counted as merged until its maintainer merges it.
 - **1 observed star** across all public repositories; 4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
 - **1 researched discussion reply is pending acceptance**:
