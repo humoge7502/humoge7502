@@ -12,10 +12,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 185 | GitHub issue search, all states, 2026-12-28 19:55 UTC |
-| Merged authored pull requests | 137 | 136 in owned repositories; 1 external (`fournarin/claymation#69`) |
-| Open authored pull requests | 35 | GitHub issue search, 2026-12-28 19:55 UTC |
-| Closed without merge | 13 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
+| Authored pull requests | 190 | GitHub issue search, all states, 2026-12-28 20:50 UTC |
+| Merged authored pull requests | 138 | 137 in owned repositories; 1 external (`fournarin/claymation#69`) |
+| Open authored pull requests | 37 | GitHub issue search, 2026-12-28 20:50 UTC |
+| Closed without merge | 15 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
@@ -28,7 +28,7 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 135 tracked merged pull requests, 134 are in repositories owned by this
+Of the 138 tracked merged pull requests, 137 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
 one tracked external merge is
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69).
@@ -39,7 +39,9 @@ The latest verified increments are the external
 passed), and owned-repository merges
 [q-trust#338](https://github.com/humoge7502/q-trust/pull/338),
 [q-trust#303](https://github.com/humoge7502/q-trust/pull/303), and
-[q-trust#316](https://github.com/humoge7502/q-trust/pull/316).
+[q-trust#316](https://github.com/humoge7502/q-trust/pull/316), together with the
+stacked [q-trust#367](https://github.com/humoge7502/q-trust/pull/367) and the
+more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339).
 
 ## Pipeline
 
@@ -56,7 +58,8 @@ passed), and owned-repository merges
 | MediSaathi open pull request | PR Submitted / review | 1 open authored PR | Wait for or request review; keep the existing test evidence attached. |
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
-| Stigmer clipped-line layout audit | Assigned / implementation in progress | Maintainer `whysosuresh` assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257) to `humoge7502` at `2026-12-28T19:39:16Z` and asked for a failing Playwright regression first. A separate local worktree contains in-progress test edits; no PR exists yet. | Complete the failing-then-passing clipped-line regression, minimal fix, pending-entry cleanup, and requested focused Playwright command. |
+| 8f4e viewport fixture tests | PR Submitted / CI green, awaiting review | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review are green. | Await maintainer review; do not self-merge. |
+| Stigmer clipped-line layout audit | PR Submitted / review | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) at commit [`8731f8d`](https://github.com/stigmer/stigmer/commit/8731f8d234c261605ec80f65f3fa36d77c851c35) fixes the assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). The new regression fails against the old audit with `top 6px from its border` and passes after the fix; `readers read a page` is 37/37, test-support typecheck passes, and the conformance inventory reports 0 problems. Windows-only conformance/support unit failures are disclosed in the PR. | Monitor CI and maintainer review this PR; address only real feedback and never self-merge. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
@@ -72,6 +75,8 @@ passed), and owned-repository merges
 | Pull request | Issue | Evidence | Status |
 | --- | --- | --- | --- |
 | [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | Adds security-header and model-cache regression tests. `npm run check` (209 tests plus production build) passed locally. | Open, awaiting review; not counted as merged. |
+| [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | Shares fixed-origin viewport setup across 15 drawing tests, adds the helper and horizontal-pan regression, and updates package dependencies and docs. Local affected typecheck/lint, core/plugin suites and 9 screenshot suites passed; GitHub CI is green. | Open, awaiting review; not counted as merged. |
+| [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | Preserves a clipped line's original height for the layout audit's leading calculation, adds the requested scroll-clipping regression, and removes two obsolete pending entries. Red failure reproduced with `top 6px from its border`; the focused Playwright suite passes 37/37 after the fix. | Open, mergeable, issued from the assigned fork branch; checks and review pending. Not counted as merged. |
 
 ### Verified external contributions
 
