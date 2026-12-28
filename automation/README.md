@@ -73,6 +73,12 @@ GitHub Actions schedules use UTC; the IST times above are fixed because India
 does not observe daylight saving time. Each workflow also supports manual
 `workflow_dispatch`.
 
+All four jobs share one repository-wide concurrency group. They sync from
+`origin/main` after acquiring the lock, so a scheduled run cannot commit stale
+state over another audit's log. When testing manually, dispatch one workflow
+and wait for it to finish before dispatching the next; GitHub keeps only one
+pending run per concurrency group.
+
 ## State and idempotence
 
 `automation/state/automation-log.jsonl` is intentionally retained so scheduled

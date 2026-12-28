@@ -30,6 +30,9 @@ jobs:
         with:
           persist-credentials: true
 
+      - name: Sync to latest main before auditing
+        run: git pull --rebase --autostash origin main
+
       - name: Review profile and repository evidence
         run: python3 automation/github_growth.py monthly-profile
 
@@ -56,5 +59,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(profile): refresh monthly evidence audit"
-          git pull --rebase --autostash origin main
           git push origin HEAD:main

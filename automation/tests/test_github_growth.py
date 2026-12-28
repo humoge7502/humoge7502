@@ -6,6 +6,8 @@ import sys
 import unittest
 from pathlib import Path
 
+import yaml
+
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -139,6 +141,39 @@ class ParsingAndRenderingTests(unittest.TestCase):
     def test_marker_replacement_fails_closed(self) -> None:
         with self.assertRaises(RuntimeError):
             replace_marker_block("no markers", "DISCOVERY", "new")
+
+
+class WorkflowIntegrityTests(unittest.TestCase):
+    WORKFLOWS = (
+        "daily-github-audit.yml",
+        "weekly-achievement-audit.yml",
+        "weekly-opensource-discovery.yml",
+        "monthly-profile-review.yml",
+    )
+
+    def test_scheduled_workflows_share_lock_and_resync_before_audit(self) -> None:
+        root = Path(__file__).resolve().parents[2]
+        for name in self.WORKFLOWS:
+            with self.subTest(workflow=name):
+                text = (root / ".github" / "workflows" / name).read_text(
+                    encoding="utf-8"
+                )
+                data = yaml.safe_load(text)
+                self.assertEqual(
+                    data["concurrency"]["group"],
+                    "github-growth-agent",
+                    "all write-capable audits must share one lock",
+                )
+                self.assertFalse(data["concurrency"]["cancel-in-progress"])
+                self.assertIn(
+                    "git pull --rebase --autostash origin main",
+                    text,
+                )
+                # It must happen before the generated state is committed.
+                self.assertLess(
+                    text.index("git pull --rebase --autostash origin main"),
+                    text.index("python3 automation/github_growth.py"),
+                )
 
 
 if __name__ == "__main__":

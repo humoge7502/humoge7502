@@ -12,7 +12,7 @@ permissions:
   pull-requests: read
 
 concurrency:
-  group: github-growth-agent-daily
+  group: github-growth-agent
   cancel-in-progress: false
 
 jobs:
@@ -29,6 +29,9 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: true
+
+      - name: Sync to latest main before auditing
+        run: git pull --rebase --autostash origin main
 
       - name: Run daily account audit
         run: python3 automation/github_growth.py daily
@@ -54,5 +57,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(audit): refresh daily GitHub audit"
-          git pull --rebase --autostash origin main
           git push origin HEAD:main

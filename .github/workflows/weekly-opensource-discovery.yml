@@ -29,6 +29,9 @@ jobs:
         with:
           persist-credentials: true
 
+      - name: Sync to latest main before auditing
+        run: git pull --rebase --autostash origin main
+
       - name: Discover screened external issues
         run: python3 automation/github_growth.py weekly-discovery
 
@@ -54,5 +57,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(discovery): refresh open-source leads"
-          git pull --rebase --autostash origin main
           git push origin HEAD:main
