@@ -12,29 +12,33 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 183 | GitHub issue search, all states, 2026-12-28 18:21 UTC |
-| Merged authored pull requests | 133 | GitHub issue search; all 133 in owned repositories |
-| Open authored pull requests | 37 | GitHub issue search, 2026-12-28 18:21 UTC |
+| Authored pull requests | 184 | GitHub issue search, all states, 2026-12-28 18:34 UTC |
+| Merged authored pull requests | 135 | 134 in owned repositories; 1 external (`fournarin/claymation#69`) |
+| Open authored pull requests | 36 | GitHub issue search, 2026-12-28 18:34 UTC |
 | Closed without merge | 13 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
 | Assigned open issues | 1 | `humoge7502/q-trust#227` |
-| Contributions in the last year | 564 | GraphQL calendar adjusted to remove 22 excluded-account contributions, 2026-12-28 18:21 UTC |
-| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-28 18:21 UTC |
+| Contributions in the last year | 570 | GraphQL calendar adjusted to remove 22 excluded-account contributions, 2026-12-28 18:34 UTC |
+| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-28 18:34 UTC |
 
 **Exclusion policy:** at the owner's instruction, repositories owned by excluded
 accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-All 133 tracked merged authored pull requests are in repositories owned by this
-account and should not be presented as independent open-source adoption.
+Of the 135 tracked merged pull requests, 134 are in repositories owned by this
+account and should not be presented as independent open-source adoption. The
+one tracked external merge is
+[fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69).
 
-The latest verified increment is
-[q-trust#322](https://github.com/humoge7502/q-trust/pull/322), approved by
-`Gracy769` and merged at `2026-12-28T17:49:13Z` with 45 completed checks and no
-failures. It is an owned-repository contribution.
+The latest verified increments are the external
+[fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
+(merged by maintainer `fournarin` at `2026-12-28T18:27:00Z` after both CI checks
+passed) and the owned-repository
+[q-trust#338](https://github.com/humoge7502/q-trust/pull/338) (merged at
+`2026-12-28T18:22:07Z`).
 
 ## Pipeline
 
@@ -48,8 +52,7 @@ failures. It is an owned-repository contribution.
 | Nexus open pull requests | PR Submitted / blocked | 2 open authored PRs | Reproduce the failing default-branch workflow before proposing a fix. |
 | MediSaathi open pull request | PR Submitted / review | 1 open authored PR | Wait for or request review; keep the existing test evidence attached. |
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
-| yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Address maintainer feedback; project checks need maintainer action before merge. |
-| claymation missing-scene error | PR Submitted / review | Claimed in [issue #41](https://github.com/fournarin/claymation/issues/41); [PR #69](https://github.com/fournarin/claymation/pull/69) prints one clear line for a missing scene file, preserves syntax-error diagnostics, and adds 2 regression tests. `node --test tests/render-scene.test.mjs` passed locally. | Wait for CI and maintainer review; address feedback. Not counted as merged. |
+| yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Released without submission
@@ -63,7 +66,12 @@ failures. It is an owned-repository contribution.
 | Pull request | Issue | Evidence | Status |
 | --- | --- | --- | --- |
 | [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | Adds security-header and model-cache regression tests. `npm run check` (209 tests plus production build) passed locally. | Open, awaiting review; not counted as merged. |
-| [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) | [#41](https://github.com/fournarin/claymation/issues/41) | Reports a mistyped scene file in one clear line and keeps Node's full diagnostic for a syntax error; adds 2 regression tests. | Open, awaiting review; not counted as merged. |
+
+### Verified external contributions
+
+| Pull request | Issue | Merged | Verification |
+| --- | --- | --- | --- |
+| [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) | [#41](https://github.com/fournarin/claymation/issues/41) | `2026-12-28T18:27:00Z` by `@fournarin` | Both CI checks (`test (22)`, `test (24)`) passed. The maintainer confirmed the one-line missing-path output and the preserved syntax-error diagnostic, then merged. Adds 2 regression tests. |
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
@@ -80,7 +88,7 @@ new comments or PRs, and read the repository's contribution guide before writing
 code.
 
 <!-- AUTOMATED:DISCOVERY_START -->
-_Last automated scan: `2026-12-28T18:00:06Z`. 12 screened leads; none had comments, an assignee, or an open linked PR at scan time._
+_Last automated scan: `2026-12-28T18:36:50Z`. 11 screened leads; none had comments, an assignee, or an open linked PR at scan time._
 
 These are machine-ranked discovery leads, not verified work. Before acting: read
 `CONTRIBUTING`, confirm the issue is still open and unassigned, check for linked or
@@ -88,18 +96,17 @@ competing PRs, and reproduce the problem locally.
 
 | Issue | Repository | Labels | Comments | Stars | Updated |
 | --- | --- | --- | ---: | ---: | --- |
-| [Build a flashcard deck on course roles and permissions \[DECK-course-permissions\]](https://github.com/Berserk-hub150/moodle-ai-skill-navigator/issues/250) | Berserk-hub150/moodle-ai-skill-navigator | help wanted, good first issue, micro-contribution, up-for-grabs | 0 | 281 | 2026-12-28 |
-| [Build a flashcard deck on checking generated answers \[DECK-source-checking\]](https://github.com/Berserk-hub150/moodle-ai-skill-navigator/issues/249) | Berserk-hub150/moodle-ai-skill-navigator | help wanted, good first issue, micro-contribution, up-for-grabs | 0 | 281 | 2026-12-28 |
-| [Add failure modes guidance for Finding titles \[MC-110\]](https://github.com/Berserk-hub150/skillhawk/issues/354) | Berserk-hub150/skillhawk | help wanted, good first issue, up-for-grabs, micro-contribution | 0 | 124 | 2026-12-28 |
-| [Add beginner explanation guidance for Finding titles \[MC-109\]](https://github.com/Berserk-hub150/skillhawk/issues/353) | Berserk-hub150/skillhawk | help wanted, good first issue, up-for-grabs, micro-contribution | 0 | 124 | 2026-12-28 |
-| [Share fixed-origin viewport fixtures and test horizontal panning across font changes](https://github.com/8f4e/8f4e/issues/1786) | 8f4e/8f4e | help wanted, good first issue, easy | 0 | 46 | 2026-12-28 |
-| [\[Content\] Write the v2.18.0 release announcement: a short social thread and a LinkedIn post](https://github.com/IkarusAILabs/SafeAI/issues/398) | IkarusAILabs/SafeAI | help wanted, good first issue, marketing, community | 0 | 35 | 2026-12-28 |
-| [\[Advocacy\] Draft outreach posts to find independent reviewers for SafeAI's research studies](https://github.com/IkarusAILabs/SafeAI/issues/400) | IkarusAILabs/SafeAI | help wanted, good first issue, marketing, community | 0 | 35 | 2026-12-28 |
-| [\[Good first issue\] Prepare release screenshot alt-text pack EN/BN](https://github.com/hasan2733/panic-support-website/issues/569) | hasan2733/panic-support-website | help wanted, good first issue | 0 | 7 | 2026-12-28 |
-| [\[Good first issue\] Add companion help/FAQ link and anchor tests](https://github.com/hasan2733/panic-support-website/issues/568) | hasan2733/panic-support-website | help wanted, good first issue | 0 | 7 | 2026-12-28 |
-| [\[Feature\] Add seperate files switch](https://github.com/p2r3/convert/issues/848) | p2r3/convert | enhancement, good first issue | 0 | 4297 | 2026-12-28 |
-| [添加一个非常重要的数据源](https://github.com/ktwu01/benchmark-radar/issues/1849) | ktwu01/benchmark-radar | good first issue, model-card, urgent | 0 | 494 | 2026-12-28 |
+| [Smart API Request Manager with Cancellation and Stale Response Protection](https://github.com/moizycodes/moizy-open-source-issues/issues/261) | moizycodes/moizy-open-source-issues | documentation, enhancement, help wanted, good first issue, intermediate, needs-docs, testing, front… | 0 | 10 | 2026-12-28 |
 | [Clearing the advertisement search does not restore the list](https://github.com/PalisadoesFoundation/talawa-admin/issues/7631) | PalisadoesFoundation/talawa-admin | bug, good first issue, unapproved, test | 0 | 264 | 2026-12-28 |
+| [The layout audit says a line sits too close to its box's top when a scroll area cuts it](https://github.com/stigmer/stigmer/issues/4257) | stigmer/stigmer | bug, good first issue, component: tooling | 0 | 161 | 2026-12-28 |
+| [Adding a resource kind means copying its name and id prefix into the CLI by hand](https://github.com/stigmer/stigmer/issues/4256) | stigmer/stigmer | enhancement, good first issue, component: cli | 0 | 161 | 2026-12-28 |
+| [Lua: a function assigned to a table inside another function gets the wrong name](https://github.com/glowfin-dev/Glowfin/issues/220) | glowfin-dev/Glowfin | bug, good first issue, area/indexing | 0 | 52 | 2026-12-28 |
+| [Ollama: a model that isn't pulled should suggest `ollama pull`](https://github.com/glowfin-dev/Glowfin/issues/219) | glowfin-dev/Glowfin | enhancement, good first issue, area/answers | 0 | 52 | 2026-12-28 |
+| [Reuse Step Time trend calculations across diagnosis and terminal display](https://github.com/traceopt-ai/traceml/issues/783) | traceopt-ai/traceml | help wanted, runtime | 0 | 191 | 2026-12-28 |
+| [Sessions-budget warning spends its hour cooldown before the database write, so one failed write hides it for up to an h…](https://github.com/WingedGuardian/GENesis-AGI/issues/6204) | WingedGuardian/GENesis-AGI | help wanted, area:autonomy, kind:defect, source:review, priority:normal | 0 | 107 | 2026-12-28 |
+| [\[maintainer-audit-failure\] Weekly maintainer audits workflow failing](https://github.com/kubestellar/docs/issues/8264) | kubestellar/docs | help wanted, ci-failure, stage/010-actionable | 0 | 27 | 2026-12-28 |
+| [Looking for a second maintainer](https://github.com/sattyamjjain/agent-audit-kit/issues/1717) | sattyamjjain/agent-audit-kit | help wanted | 0 | 12 | 2026-12-28 |
+| [Pick a task: more than 60 small things to build](https://github.com/scalingwolf/db-aimirror-mcp/issues/155) | scalingwolf/db-aimirror-mcp | help wanted | 0 | 5 | 2026-12-28 |
 <!-- AUTOMATED:DISCOVERY_END -->
 
 ## Quality gates for every submitted change
