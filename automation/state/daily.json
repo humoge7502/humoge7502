@@ -1,6 +1,6 @@
 {
   "account": "humoge7502",
-  "checked_at": "2026-12-28T16:07:07Z",
+  "checked_at": "2026-12-28T16:11:39Z",
   "failing_workflows": [
     {
       "branch": "main",
@@ -17,14 +17,6 @@
       "updated_at": "2026-12-27T07:00:56Z",
       "url": "https://github.com/humoge7502/Nexus/actions/runs/52072098451",
       "workflow": "Deploy to Internal Testing"
-    },
-    {
-      "branch": "main",
-      "conclusion": "failure",
-      "repository": "humoge7502/sahimauka",
-      "updated_at": "2026-12-26T08:51:31Z",
-      "url": "https://github.com/humoge7502/sahimauka/actions/runs/51921511490",
-      "workflow": "npm_and_yarn in /sahimauka-app for glob - Update #1825097181"
     }
   ],
   "open_work": {
@@ -44,6 +36,33 @@
     },
     "authored_open_prs": {
       "items": [
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 327,
+          "repository": "humoge7502/q-trust",
+          "title": "docs(audit): add verified remediation report",
+          "updated_at": "2026-12-28T16:09:16Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/327"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 341,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): sanitize API errors and Sentry telemetry (QT-68)",
+          "updated_at": "2026-12-28T16:08:57Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/341"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 333,
+          "repository": "humoge7502/q-trust",
+          "title": "docs(audit): add master remediation tracker and evidence log",
+          "updated_at": "2026-12-28T16:06:57Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/333"
+        },
         {
           "author": "humoge7502",
           "labels": [],
@@ -97,24 +116,6 @@
           "title": "fix(backend): sign certification evidence coverage and truncation (QT-107)",
           "updated_at": "2026-12-28T14:10:10Z",
           "url": "https://github.com/humoge7502/q-trust/pull/367"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 327,
-          "repository": "humoge7502/q-trust",
-          "title": "docs(audit): add verified remediation report",
-          "updated_at": "2026-12-28T14:08:13Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/327"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 333,
-          "repository": "humoge7502/q-trust",
-          "title": "docs(audit): add master remediation tracker and evidence log",
-          "updated_at": "2026-12-28T14:06:03Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/333"
         },
         {
           "author": "humoge7502",
@@ -268,15 +269,6 @@
           "title": "fix(backend): guard and meter hosted scanner proxy before forwarding (QT-80)",
           "updated_at": "2026-12-28T11:40:53Z",
           "url": "https://github.com/humoge7502/q-trust/pull/355"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 341,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): sanitize API errors and Sentry telemetry (QT-68)",
-          "updated_at": "2026-12-28T11:40:50Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/341"
         },
         {
           "author": "humoge7502",
