@@ -1,7 +1,7 @@
 {
   "account": "humoge7502",
   "achievements": {
-    "checked_at": "2026-12-28T18:34:51Z",
+    "checked_at": "2026-12-28T18:50:07Z",
     "earned": [
       {
         "asset_url": "https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png",
@@ -34,25 +34,25 @@
     ],
     "page_url": "https://github.com/humoge7502?tab=achievements"
   },
-  "authenticated_as": "humoge7502",
-  "checked_at": "2026-12-28T18:34:51Z",
+  "authenticated_as": null,
+  "checked_at": "2026-12-28T18:50:07Z",
   "metrics": {
     "accepted_discussion_answers": 0,
     "assigned_open_issues": 1,
     "contributions": {
-      "endedAt": "2026-12-29T18:29:59Z",
+      "endedAt": "2026-12-28T23:59:59Z",
       "excluded_contributions_removed": 22,
       "restrictedContributionsCount": 0,
-      "startedAt": "2025-12-27T18:30:00Z",
-      "totalCommitContributions": 340,
+      "startedAt": "2025-12-28T00:00:00Z",
+      "totalCommitContributions": 339,
       "totalIssueContributions": 3,
-      "totalPullRequestContributions": 184,
+      "totalPullRequestContributions": 183,
       "totalPullRequestReviewContributions": 19,
       "totalRepositoriesWithContributedCommits": 15,
       "totalRepositoriesWithContributedIssues": 1,
       "totalRepositoriesWithContributedPullRequestReviews": 1,
       "totalRepositoriesWithContributedPullRequests": 17,
-      "total_contributions": 570
+      "total_contributions": 568
     },
     "issues_authored_all": 3,
     "issues_authored_open": 0,
@@ -102,7 +102,7 @@
       "name": "humoge7502",
       "open_issues": 0,
       "private": false,
-      "pushed_at": "2026-12-28T18:33:53Z",
+      "pushed_at": "2026-12-28T18:48:46Z",
       "size_kib": 4060,
       "stars": 0,
       "topics": [
@@ -133,8 +133,8 @@
       "name": "q-trust",
       "open_issues": 73,
       "private": false,
-      "pushed_at": "2026-12-28T18:31:34Z",
-      "size_kib": 182741,
+      "pushed_at": "2026-12-28T18:36:51Z",
+      "size_kib": 182880,
       "stars": 1,
       "topics": [
         "attestation",
@@ -684,5 +684,5 @@
     }
   ],
   "schema_version": 1,
-  "scope": "owner"
+  "scope": "public"
 }
