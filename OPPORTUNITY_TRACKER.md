@@ -1,7 +1,7 @@
 # Opportunity Tracker
 
 > Owner: [@humoge7502](https://github.com/humoge7502) · Last checked:
-> **2026-12-29** (Asia/Kolkata) · Scope: official program pages only.
+> **2026-12-29 08:35 UTC** (Asia/Kolkata) · Scope: official program pages only.
 >
 > This is a separate opportunity-intelligence record from the contribution
 > tracker. A program is only described as open when its official page supports
@@ -21,11 +21,11 @@
 | Contributor applications | **March 15, 2027, 18:00 UTC to March 30, 2027, 18:00 UTC** |
 | Accepted projects | Announced April 29, 2027 |
 | Coding begins | May 24, 2027 |
-| Eligibility | **Not verified in this pass.** Review the official [rules](https://summerofcode.withgoogle.com/rules). |
+| Eligibility | Official [rules](https://summerofcode.withgoogle.com/rules): at least 18 at registration; eligible to work in the country of residence for the program duration; not an organization administrator or mentor in the program; and a student or a beginner to open-source software development. |
 | Required skills | Varies by project and mentoring organization; no public accepted-organization list exists yet for 2027. |
 | Prior contribution history | Not listed as a universal eligibility prerequisite on the official timeline. Mentoring organizations evaluate proposals; relevant project evidence may help, but no outcome is guaranteed. |
 | Selection criteria | Organization proposal rankings are due April 20, 2027; accepted projects are announced April 29. Project-specific criteria are set by each mentoring organization. |
-| Funding | **Not verified in this pass.** Check the official rules and the selected project page. |
+| Funding | Official rules: stipends are offered at Google's discretion and adjusted to cost of living based generally on the country of residence. Contributors must provide proof of residency and payment-processor documentation; tax documentation is due by June 30, 2027. Final terms depend on the accepted project. |
 | Travel support | **Not verified in this pass.** |
 | Application materials | Contributor proposal submitted during the March 15-30 window; requirements vary by organization. |
 | Preparation | Watch for the accepted organization list on February 18, discuss project ideas with organizations, and prepare a proposal grounded in their codebase and contribution guide. |
@@ -72,18 +72,18 @@
 | Field | Verified information |
 | --- | --- |
 | Official URL | [MLH Fellowship application](https://fellowship.mlh.io/apply), [Open Source track](https://fellowship.mlh.io/programs/open-source), [official FAQ](https://fellowship.mlh.io/faq) |
-| Current status | **Spring 2027 announced with applications open on the official application page.** |
+| Current status | Spring 2027 dates and the January 4 deadline are published. **However, the official FAQ says the application is not open for India/APAC because current employer demand is not focused there.** Treat it as unavailable to India/APAC residents unless the official page changes. |
 | Dates | January 25, 2027 to April 16, 2027; Monday, Wednesday and Friday; 20 hours per week. |
 | Application deadline | **January 4, 2027** for applicants from all regions according to the official application page. |
-| Eligibility | At least 18 years old and resident in a country not embargoed by the United States are stated in the official FAQ. Track restrictions may apply. For example, the official FAQ restricts the Production Engineering track to residents of the United States, Canada or Mexico; verify the selected track before applying. |
-| Required skills | At least one programming language. The official application page says projects in JavaScript, TypeScript, Python and Rust give the strongest admission chance, while other languages remain allowed. |
+| Eligibility | The official FAQ requires age 18 or older and residence outside a US-embargoed country, and restricts Production Engineering to residents of the United States, Canada or Mexico. More importantly for this account, its FAQ currently says the application is not open for India/APAC. Verify the FAQ again before treating any track as available. |
+| Required skills | At least one programming language, proficiency in written and spoken English, a remote video-capable connection, and availability for 20 hours per week. The Open Source track lists willingness to work during normal business hours in ET, PT, GMT or IST. |
 | Prior contribution history | No mandatory prior open-source contribution history is stated on the verified official pages. The application requires evidence of programming ability and motivation. |
 | Selection criteria | Official pages describe the application, coordinator interview and a code discussion/mentor conversation. Selection is competitive. |
-| Funding | **Not verified in this pass.** Check the official application and track pages for compensation terms. |
+| Funding | The official FAQ says compensation type depends on the admitted program track; accepted fellows sign an educational agreement stating whether they receive a stipend or college credits. Compensation is not guaranteed for every track. |
 | Travel support | Not stated on the verified official pages. |
 | Application materials | Candidate application and programming evidence/project, followed by a coordinator interview and code discussion. The official FAQ points to additional requirements for some participants. |
-| Preparation | Apply before January 4, 2027 if the time commitment fits. Use only non-sensitive project links, including the verified open-source PRs in this repository; never share credentials. |
-| Career alignment | High for global remote mentorship and open-source/software engineering tracks. The Production Engineering track's regional restriction makes it unsuitable unless residency requirements change. |
+| Preparation | Do not spend application time on the India/APAC track while the official FAQ says it is not open. Recheck the FAQ and application page before January 4, 2027; apply only if the regional status changes. Use only non-sensitive project links and never share credentials. |
+| Career alignment | The format is otherwise a strong fit for remote open-source work, but the current India/APAC restriction and the Production Engineering residency limit make it unsuitable unless the official eligibility changes. Redirect effort to GSoC, LFX Mentorship, and the next verified Outreachy cohort. |
 
 ## Opportunity queue not yet verified
 
@@ -102,8 +102,9 @@ pages in this pass. They are not reported as open:
 
 1. Recheck GSoC before January 18, 2027 for organization applications and before
    February 18 for the accepted organization list.
-2. Recheck MLH's official application page before its January 4, 2027 deadline
-   for compensation, time-zone, eligibility and application details.
+2. Recheck the official MLH FAQ before its January 4, 2027 deadline: it currently
+   says the India/APAC application is not open, so apply only if that status
+   changes.
 3. Recheck LFX Mentorship project/term pages for official dates before
    committing to an application.
 4. Check Outreachy's official current-round page for the next cohort rather than
