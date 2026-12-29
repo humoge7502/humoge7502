@@ -8,7 +8,7 @@
 - **28 owned repositories**: 24 public, 4 private, 8 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **6 verified external repositories with merged contributions**:
+- **7 verified external repositories with merged contributions**:
   [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
   [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
   plus its follow-up fixes
@@ -17,21 +17,26 @@
   [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
   [#174](https://github.com/esploro-group/lexcore/pull/174), and
   [#176](https://github.com/esploro-group/lexcore/pull/176),
-  [#177](https://github.com/esploro-group/lexcore/pull/177) and
+  [#177](https://github.com/esploro-group/lexcore/pull/177),
   [#178](https://github.com/esploro-group/lexcore/pull/178),
+  [#180](https://github.com/esploro-group/lexcore/pull/180) and
+  [#181](https://github.com/esploro-group/lexcore/pull/181),
+  [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790),
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
   [shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503),
   and [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **152 tracked merged authored pull requests**: 140 in owned repositories and
-  12 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **160 tracked merged authored pull requests**: 145 in owned repositories and
+  15 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
-  `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`,
-  `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`).
+  `esploro-group/lexcore#178`, `8f4e/8f4e#1790`,
+  `esploro-group/lexcore#180`, `esploro-group/lexcore#181`,
+  `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`,
+  `stigmer/stigmer#4269`).
   Recent owned merges include
   [q-trust#396](https://github.com/humoge7502/q-trust/pull/396),
   [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
@@ -43,10 +48,10 @@
   [#367](https://github.com/humoge7502/q-trust/pull/367).
 - **2 external pull requests open for review**:
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
-  bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
-  and [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) shares the
-  fixed-origin viewport helper and adds horizontal-pan coverage. Neither is
-  counted as merged until its maintainer merges it.
+  bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests.
+  [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310)
+  adds the account's talent-directory page; its validation check currently reports
+  failure. Neither is counted as merged until its maintainer merges it.
 - **1 observed star** across all public repositories; 4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
 - **1 researched discussion reply is pending acceptance**:
