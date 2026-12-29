@@ -1,7 +1,7 @@
 # Contribution Tracker
 
 > Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
-> **2026-12-28** · Latest PR totals refreshed **2026-12-29 17:13 UTC** · Scope:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-29 20:07 UTC** · Scope:
 > owner-authenticated GitHub API data with owner-excluded accounts omitted
 > from every count.
 >
@@ -13,25 +13,25 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 220 | GitHub issue search, all states, 2026-12-29 17:13 UTC |
-| Merged authored pull requests | 161 | 146 in owned repositories; 15 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`) |
-| Open authored pull requests | 39 | GitHub issue search, all states, 2026-12-29 17:13 UTC |
-| Closed without merge | 20 | GitHub issue search, 2026-12-29 17:13 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
-| Pull-request reviews contributed | 31 | Automated snapshot, 2026-12-29 17:13 UTC |
+| Authored pull requests | 225 | GitHub issue search, all states, 2026-12-29 20:07 UTC |
+| Merged authored pull requests | 166 | 150 in owned repositories; 16 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`) |
+| Open authored pull requests | 36 | GitHub issue search, all states, 2026-12-29 20:07 UTC |
+| Closed without merge | 23 | GitHub issue search, 2026-12-29 20:07 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, and `esploro-group/lexcore#185` |
+| Pull-request reviews contributed | 37 | Automated snapshot, 2026-12-29 20:07 UTC |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
-| Assigned open issues | 2 | Automated snapshot, 2026-12-29 17:13 UTC |
-| Contributions in the last year | 559 | GraphQL calendar adjusted to remove 25 excluded-account contributions, 2026-12-29 17:13 UTC |
-| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-29 17:13 UTC |
+| Assigned open issues | 3 | Automated snapshot, 2026-12-29 20:07 UTC |
+| Contributions in the last year | 576 | GraphQL calendar adjusted to remove 25 excluded-account contributions, 2026-12-29 20:07 UTC |
+| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-29 20:07 UTC |
 
 **Exclusion policy:** at the owner's instruction, repositories owned by excluded
 accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 161 tracked merged pull requests, 146 are in repositories owned by this
+Of the 166 tracked merged pull requests, 150 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-fifteen tracked external merges are
+sixteen tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -47,9 +47,16 @@ the three BondFoundry fixes,
 [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269),
 [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790),
 [esploro-group/lexcore#180](https://github.com/esploro-group/lexcore/pull/180),
-and [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181).
+[esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181),
+and [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310).
 
 The latest verified external increment is
+[esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310),
+approved by `dipankar` at `2026-12-29T19:30:59Z` and merged at
+`2026-12-29T19:31:02Z`. It adds the account's community talent-directory page
+after the profile eligibility check was satisfied.
+
+The preceding verified external increment is
 [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181),
 approved by maintainer `dipankar` at `2026-12-29T17:01:47Z` and merged at
 `2026-12-29T17:01:50Z` as `d9d8c51` after all seven CI checks passed. It adds
@@ -59,10 +66,13 @@ edition difference (`17 CFR 40.11`'s root, 2026-12-03 versus 2026-12-09) is
 reported separately. [Issue #78](https://github.com/esploro-group/lexcore/issues/78)
 closed as completed.
 
-The newest merged PR overall is the owned
-[q-trust#406](https://github.com/humoge7502/q-trust/pull/406), merged at
-`2026-12-29T17:07:50Z`. Other owned merges on the same day were
-[q-trust#394](https://github.com/humoge7502/q-trust/pull/394),
+Other owned merges on 2026-12-29 include the newest
+[q-trust#405](https://github.com/humoge7502/q-trust/pull/405), followed by
+[#333](https://github.com/humoge7502/q-trust/pull/333),
+[#349](https://github.com/humoge7502/q-trust/pull/349),
+[#371](https://github.com/humoge7502/q-trust/pull/371),
+[#406](https://github.com/humoge7502/q-trust/pull/406),
+[#394](https://github.com/humoge7502/q-trust/pull/394),
 [#403](https://github.com/humoge7502/q-trust/pull/403),
 [#390](https://github.com/humoge7502/q-trust/pull/390),
 [#345](https://github.com/humoge7502/q-trust/pull/345), and
@@ -99,9 +109,9 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352), and
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396).
 
-The latest three merged PRs in the counted scope are lexcore #181
-(`2026-12-29T17:01:50Z`), lexcore #180 (`2026-12-29T15:04:41Z`), and 8f4e
-#1790 (`2026-12-29T13:00:03Z`).
+The latest three merged PRs in the counted scope are q-trust #405
+(`2026-12-29T20:01:53Z`), esploro-group/talent #310 (`2026-12-29T19:31:02Z`),
+and q-trust #333 (`2026-12-29T19:25:57Z`).
 
 The verified external merge immediately before lexcore #172 is
 [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
@@ -169,13 +179,15 @@ Galaxy Brain.
 
 | Pull request | Issue | Outcome |
 | --- | --- | --- |
+| [esploro-group/lexcore#185](https://github.com/esploro-group/lexcore/pull/185) | [#144](https://github.com/esploro-group/lexcore/issues/144) | Closed without merge while conflicting; not counted. |
 | [esploro-group/bondfoundry#329](https://github.com/esploro-group/bondfoundry/pull/329) | [#322](https://github.com/esploro-group/bondfoundry/issues/322) | Closed by maintainer `dipankar` without merge. The issue was reserved for contributors with two or fewer merged pull requests and already had open PR #323; the maintainer asked this account to leave it and focus on lexcore #78. Not counted as merged. |
 
 ### External pull requests open
 
 | Pull request | Issue | Evidence | Status |
 | --- | --- | --- | --- |
-| [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310) | None linked | Adds `people/humoge7502.md` for the repository's community talent directory. No review yet; the `check` workflow currently reports failure. | Open, validation failing; not counted as merged. |
+| [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327) | [#4286](https://github.com/stigmer/stigmer/issues/4286) | Retries failed Temporal worker startup. | Open; two `Review verdict` checks currently fail; not counted as merged. |
+| [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237) | [#6204](https://github.com/WingedGuardian/GENesis-AGI/issues/6204) | Advances the sessions-budget cooldown only after the note lookup or write succeeds, with retry regressions for failed lookup and failed write. | Open; merge-gate checks currently fail; not counted as merged. |
 | [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | [#1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) | Bounds `EventDeduplicator` fingerprints to 10,000 by default with deterministic FIFO eviction, an explicit `None` opt-out, validated bounds, and locked `is_duplicate()`/`clear()` operations. Adds bounded-growth, concurrency, normalization-preservation and fragment coverage. Head `9e5d190` addresses all three Sourcery threads. | Open, first-time contributor workflows await maintainer approval; not counted as merged. |
 
 ### Verified external contributions
@@ -197,6 +209,7 @@ Galaxy Brain.
 | [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | `2026-12-29T13:00:03Z` by `@andorthehood` | Approved by `irimias57` and `andorthehood`; merged as `b0aa360` with all four checks green (test, two native test jobs, Repowise). Adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 files, updates seven package manifests and lockfile, and adds the horizontal-panning regression; 26 files, 103 insertions, 17 deletions. |
 | [esploro-group/lexcore#180](https://github.com/esploro-group/lexcore/pull/180) | [#78](https://github.com/esploro-group/lexcore/issues/78) | `2026-12-29T15:04:41Z` by `@dipankar` | Approved and merged as `dd4b9ea` after all seven CI checks passed. Adds a dependency-free identifier/status/subdivision crosswalk and Markdown/JSON reports: 37/37 sections shared and `.inForce`, 835/938 exact identifier matches, with unavailable lean-us-law source hashes explicitly marked. |
 | [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181) | [#78](https://github.com/esploro-group/lexcore/issues/78) | `2026-12-29T17:01:50Z` by `@dipankar` | Approved and merged as `d9d8c51` after all seven CI checks passed. Fetches official eCFR versioner XML at lexcore `as_of` and lean-us-law's 2026-12-03 edition, parses with lexcore's existing normalisation, and reports 938/938 as-of hashes reproduce with one separately explained edition difference (`17 CFR 40.11` root). |
+| [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310) | None linked | `2026-12-29T19:31:02Z` by `@dipankar` | Approved and merged after the profile eligibility check was rerun. Adds `people/humoge7502.md` to the community talent directory. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer

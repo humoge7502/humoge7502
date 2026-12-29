@@ -8,7 +8,7 @@
 - **28 owned repositories**: 24 public, 4 private, 8 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **7 verified external repositories with merged contributions**:
+- **8 verified external repositories with merged contributions**:
   [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
   [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
   plus its follow-up fixes
@@ -22,34 +22,38 @@
   [#180](https://github.com/esploro-group/lexcore/pull/180) and
   [#181](https://github.com/esploro-group/lexcore/pull/181),
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790),
+  [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310),
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
   [shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503),
   and [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **161 tracked merged authored pull requests**: 146 in owned repositories and
-  15 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **166 tracked merged authored pull requests**: 150 in owned repositories and
+  16 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
   `esploro-group/lexcore#178`, `8f4e/8f4e#1790`,
   `esploro-group/lexcore#180`, `esploro-group/lexcore#181`,
   `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`,
-  `stigmer/stigmer#4269`).
+  `stigmer/stigmer#4269`, `esploro-group/talent#310`).
   Recent owned merges include
-  [q-trust#406](https://github.com/humoge7502/q-trust/pull/406),
-  [#394](https://github.com/humoge7502/q-trust/pull/394),
-  [#403](https://github.com/humoge7502/q-trust/pull/403),
-  [#390](https://github.com/humoge7502/q-trust/pull/390),
-  [#345](https://github.com/humoge7502/q-trust/pull/345), and
-  [#344](https://github.com/humoge7502/q-trust/pull/344).
-- **2 external pull requests open for review**:
+  [q-trust#405](https://github.com/humoge7502/q-trust/pull/405),
+  [#333](https://github.com/humoge7502/q-trust/pull/333),
+  [#349](https://github.com/humoge7502/q-trust/pull/349),
+  [#371](https://github.com/humoge7502/q-trust/pull/371),
+  [#406](https://github.com/humoge7502/q-trust/pull/406),
+  [#394](https://github.com/humoge7502/q-trust/pull/394), and
+  [#403](https://github.com/humoge7502/q-trust/pull/403).
+- **3 external pull requests open for review**:
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
-  bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests.
-  [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310)
-  adds the account's talent-directory page; its validation check currently reports
-  failure. Neither is counted as merged until its maintainer merges it.
+  bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
+  [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327)
+  retries failed Temporal worker startup, and
+  [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237)
+  defers the sessions-budget cooldown until the note lookup/write succeeds.
+  None is counted as merged until its maintainer merges it.
 - **2 observed stars** across all public repositories (best repository: 1);
   4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
@@ -120,7 +124,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 161 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 863 away | Sustain real external contribution. Do not manufacture 863 PRs. |
+| Pull Shark | Silver `x3`; 166 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 858 away | Sustain real external contribution. Do not manufacture 858 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |
