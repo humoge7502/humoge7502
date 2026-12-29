@@ -14,14 +14,15 @@
   plus its follow-up fixes
   [#293](https://github.com/esploro-group/bondfoundry/pull/293) and
   [#295](https://github.com/esploro-group/bondfoundry/pull/295), and
-  [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
+  [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
+  and [#174](https://github.com/esploro-group/lexcore/pull/174),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **145 tracked merged authored pull requests**: 140 in owned repositories and
-  5 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **146 tracked merged authored pull requests**: 140 in owned repositories and
+  6 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
-  `esploro-group/lexcore#172`).
+  `esploro-group/lexcore#172`, `esploro-group/lexcore#174`).
   Recent owned merges include
   [q-trust#396](https://github.com/humoge7502/q-trust/pull/396),
   [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
