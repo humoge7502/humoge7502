@@ -110,7 +110,10 @@ allow-list correction the entire replay job passed. The maintainer noted that
 `nanoda` checked 201,044 declarations cleanly.
 
 The merge commit `f543a3b` changes four files with 115 insertions and one
-deletion, and issue #61 closed as completed.
+deletion, and issue #61 closed as completed. Post-merge CI run
+[`52474200431`](https://github.com/esploro-group/lexcore/actions/runs/52474200431)
+on `main` at `f543a3b` passed all six jobs, including `kernel-replay`, satisfying
+the issue's “passes on `main`” condition.
 
 ## What this demonstrates
 
