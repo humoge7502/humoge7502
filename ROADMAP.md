@@ -46,7 +46,10 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **3 external pull requests open for review**:
+- **4 external pull requests open for review**:
+  [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792)
+  rejects a touch blocked by a navigation glide instead of recording it as a
+  widget claim, with unit and real-browser regressions,
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
   [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327)
