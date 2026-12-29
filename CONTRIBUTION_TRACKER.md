@@ -12,10 +12,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 193 | GitHub issue search, all states, 2026-12-29 02:06 UTC |
-| Merged authored pull requests | 141 | 139 in owned repositories; 2 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`) |
-| Open authored pull requests | 36 | GitHub issue search, 2026-12-29 02:06 UTC |
-| Closed without merge | 16 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
+| Authored pull requests | 195 | GitHub issue search, all states, 2026-12-29 02:30 UTC |
+| Merged authored pull requests | 142 | 139 in owned repositories; 3 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`) |
+| Open authored pull requests | 38 | GitHub issue search, 2026-12-29 02:30 UTC |
+| Closed without merge | 15 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
@@ -28,11 +28,13 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 141 tracked merged pull requests, 139 are in repositories owned by this
+Of the 142 tracked merged pull requests, 139 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-two tracked external merges are
+three tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
-[esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291).
+the two BondFoundry fixes
+[#291](https://github.com/esploro-group/bondfoundry/pull/291) and
+[#293](https://github.com/esploro-group/bondfoundry/pull/293).
 
 The latest verified increment is the external
 [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -49,6 +51,12 @@ stacked [q-trust#367](https://github.com/humoge7502/q-trust/pull/367) and the
 more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#341](https://github.com/humoge7502/q-trust/pull/341), and
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
+
+The most recent verified merge is
+[esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293),
+approved and merged by maintainer `dipankar` at `2026-12-29T02:29:28Z` after
+all 16 CI checks passed. It validates `allowed_tools` when loading FIX session
+maps instead of splitting a string into letters.
 
 ## Pipeline
 
@@ -93,6 +101,7 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 | --- | --- | --- | --- |
 | [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) | [#41](https://github.com/fournarin/claymation/issues/41) | `2026-12-28T18:27:00Z` by `@fournarin` | Both CI checks (`test (22)`, `test (24)`) passed. The maintainer confirmed the one-line missing-path output and the preserved syntax-error diagnostic, then merged. Adds 2 regression tests. |
 | [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291) | [#285](https://github.com/esploro-group/bondfoundry/issues/285) | `2026-12-29T02:06:09Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Preserves a zero mock-curve base rate while `None` keeps the 3% default, rejects NaN/infinite values with 422, and adds 6 regression tests plus the Unreleased changelog entry. |
+| [esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293) | [#289](https://github.com/esploro-group/bondfoundry/issues/289) | `2026-12-29T02:29:28Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Keeps the default when `allowed_tools` is missing, accepts a list of non-empty tool names, and rejects bare strings or invalid entries with a `ValueError` naming the key, session and file path. Adds focused and parameterized rejection tests. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
