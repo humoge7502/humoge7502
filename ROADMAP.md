@@ -15,14 +15,16 @@
   [#293](https://github.com/esploro-group/bondfoundry/pull/293) and
   [#295](https://github.com/esploro-group/bondfoundry/pull/295), and
   [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
-  and [#174](https://github.com/esploro-group/lexcore/pull/174),
+  [#174](https://github.com/esploro-group/lexcore/pull/174), and
+  [#176](https://github.com/esploro-group/lexcore/pull/176),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **146 tracked merged authored pull requests**: 140 in owned repositories and
-  6 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **147 tracked merged authored pull requests**: 140 in owned repositories and
+  7 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
-  `esploro-group/lexcore#172`, `esploro-group/lexcore#174`).
+  `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
+  `esploro-group/lexcore#176`).
   Recent owned merges include
   [q-trust#396](https://github.com/humoge7502/q-trust/pull/396),
   [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
@@ -32,9 +34,7 @@
   [#303](https://github.com/humoge7502/q-trust/pull/303),
   [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
   [#367](https://github.com/humoge7502/q-trust/pull/367).
-- **5 external pull requests open for review**:
-  [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174)
-  adds a weekly Lean release-candidate canary,
+- **4 external pull requests open for review**:
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)

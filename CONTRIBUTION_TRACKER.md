@@ -13,8 +13,8 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 209 | GitHub issue search, all states, 2026-12-29 06:04 UTC |
-| Merged authored pull requests | 146 | 140 in owned repositories; 6 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`) |
+| Authored pull requests | 210 | GitHub issue search, all states, 2026-12-29 06:32 UTC |
+| Merged authored pull requests | 147 | 140 in owned repositories; 7 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`) |
 | Open authored pull requests | 45 | GitHub issue search, 2026-12-29 06:04 UTC |
 | Closed without merge | 18 | GitHub issue search, 2026-12-29 06:04 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
@@ -29,27 +29,32 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 146 tracked merged pull requests, 140 are in repositories owned by this
+Of the 147 tracked merged pull requests, 140 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-six tracked external merges are
+seven tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
 [#293](https://github.com/esploro-group/bondfoundry/pull/293), and
 [#295](https://github.com/esploro-group/bondfoundry/pull/295), plus
 [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
+[esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174),
 and
-[esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174).
+[esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176).
 
 The latest verified increment is the external
-[esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174),
-approved by maintainer `dipankar` at `2026-12-29T05:56:43Z` and merged at
-`2026-12-29T05:56:46Z` as `2fc6ed0` after all five CI checks passed;
-[issue #81](https://github.com/esploro-group/lexcore/issues/81) closed as
-completed. It adds a weekly/manual read-only Lean release-candidate canary that
-finds the newest `-rcN` newer than the stable pin, skips cleanly when none
-exists, and runs the existing Lean verification stack without changing the
-committed toolchain. Earlier verified increments include the external
+[esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176),
+approved by maintainer `dipankar` and merged at `2026-12-29T06:29:25Z` as
+`96af54b` after all five CI checks passed at merged head `e3e86ee`;
+[issue #58](https://github.com/esploro-group/lexcore/issues/58) closed as
+completed. It adds ADR 0001 recording the current core-only runtime position, an
+ADR index, and a Python-3.10-compatible CI guard that reads only the root
+`lakefile.toml`, rejects root `[[require]]` tables, and leaves nested tooling
+packages such as `docbuild/` exempt. The guard recognized bare, spaced and
+quoted table headers, ignored comments, and failed on the expected root line in
+a temporary red-path worktree. Earlier verified increments include the external
+[esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174)
+and
 [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
 (merged at `2026-12-29T04:30:43Z`),
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
@@ -64,10 +69,12 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
 The most recent merged PR in the counted scope is the external
+[lexcore#176](https://github.com/esploro-group/lexcore/pull/176), merged at
+`2026-12-29T06:29:25Z`. Before that merge, the most recent were the external
 [lexcore#174](https://github.com/esploro-group/lexcore/pull/174), merged at
-`2026-12-29T05:56:46Z`. Before that merge, the most recent was the external
+`2026-12-29T05:56:46Z`, and
 [lexcore#172](https://github.com/esploro-group/lexcore/pull/172), merged at
-`2026-12-29T04:30:43Z`; before that was the owned
+`2026-12-29T04:30:43Z`; before those was the owned
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396), closed at
 `2026-12-29T03:45:33Z`.
 
@@ -103,6 +110,7 @@ maps instead of splitting a string into letters.
 | SNAGLINE bounded deduplicator cache (#1320) | PR Updated / review fix pushed, CI awaiting approval | Claimed [issue #1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) after reproducing 1,200 unique payloads leaving all 1,200 hashes in an unbounded `set`. [PR #1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) adds `max_entries=10_000` by default, FIFO oldest-insertion eviction, an explicit `None` opt-out, validation, and `changelog.d/1320.fixed.md`. Original commit `5be54ac`; review fix `9e5d190` serializes duplicate lookup/insertion/eviction/clear with a lock and strengthens the unbounded and concurrency tests. Focused tests, Ruff, format and mypy pass. | Await maintainer approval to run first-time contributor workflows and review; reply to Sourcery threads with review-fix evidence; do not self-merge. |
 | lexcore corpus docstrings (#64) | Merged externally / evidence recorded | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. An independent audit checked all 56 modules and 13,874 docstrings (13,106 visible-text, 768 containers) with zero structural mismatches. All six workflows, including Lean and `doc-gen4`, passed at `e8c57d9`. | Approved by `dipankar` and merged as `4ef1efd` at `2026-12-29T04:30:43Z`; issue #64 closed as completed. No further action requested. |
 | lexcore Lean RC canary (#81) | Merged externally / evidence recorded | [PR #174](https://github.com/esploro-group/lexcore/pull/174) implements assigned [issue #81](https://github.com/esploro-group/lexcore/issues/81). Adds the weekly/manual read-only `Lean RC canary` workflow, numeric `-rcN` selector script and tests, and docs/changelog entries. It selects the newest prerelease newer than the stable pin, skips cleanly when none exists, and overwrites only the runner's `lean-toolchain`. Review follow-up `d95ddd4` scopes the automatic read-only `GH_TOKEN` to the release-lookup step only and adds a regression. Local full pytest: 333 passed, 1 skipped; Ruff and actionlint pass. All five GitHub CI checks passed at `d95ddd4`, including Lean. | Approved by `dipankar` and merged as `2fc6ed0` at `2026-12-29T05:56:46Z`; issue #81 closed as completed. The workflow is on `main`; a contributor token cannot trigger `workflow_dispatch` (admin rights required), so the first run will be the Monday schedule or a maintainer dispatch. |
+| lexcore dependency ADR and guard (#58) | Merged externally / evidence recorded | [PR #176](https://github.com/esploro-group/lexcore/pull/176) implements assigned [issue #58](https://github.com/esploro-group/lexcore/issues/58). Adds ADR 0001 describing the no-runtime-dependency position as current and revisitable, what it protects, and how CI enforces it; adds an ADR index, links the dependency policy, and records the change in the changelog. `tests/test_runtime_dependencies.py` reads only the root `lakefile.toml`, rejects bare/spaced/quoted `[[require]]` tables, ignores comments, and leaves nested tooling such as `docbuild/` exempt. Local full pytest, Ruff, format, verify, gen-lean and import checks pass; a temporary red-path worktree failed on the expected root line 13 after adding a dependency. | Approved by `dipankar` and merged as `96af54b` at `2026-12-29T06:29:25Z` after all five CI checks passed at `e3e86ee`; issue #58 closed as completed. No further action requested. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
@@ -136,6 +144,7 @@ maps instead of splitting a string into letters.
 | [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295) | [#292](https://github.com/esploro-group/bondfoundry/issues/292) | `2026-12-29T03:17:55Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Normalizes or strips currency codes in both FX providers, `FXConverter` and `convert_to_usd`; compares static-provider keys case-insensitively; keeps `KeyError` for missing codes. Red baseline 4 failing tests, final focused run 8/8 plus 22/22 conventions; Ruff, format, mypy and CI passed. |
 | [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172) | [#64](https://github.com/esploro-group/lexcore/issues/64) | `2026-12-29T04:30:43Z` by `@dipankar` | Approved and merged after all six CI checks passed, including Lean and `doc-gen4`. Adds citation, source URL and `sha256` headers to all 13,874 generated provision docstrings while preserving the original body and placeholder rules; 56 Lean modules regenerated separately. Local full pytest, Ruff, verify, gen-lean check and import check pass; maintainer accepted the corrected scope after the first review omitted provision bodies. |
 | [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174) | [#81](https://github.com/esploro-group/lexcore/issues/81) | `2026-12-29T05:56:46Z` by `@dipankar` | Approved and merged after all five CI checks passed. Adds a weekly/manual read-only Lean RC canary with numeric `-rcN` selection newer than the stable pin, clean skip when none exists, checksum-verified elan reuse, and runner-only toolchain override. Maintainer-requested follow-up scopes `GH_TOKEN` to the release-lookup step. Local full pytest 333 passed, 1 skipped; Ruff; selector and shell-path checks pass. |
+| [esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176) | [#58](https://github.com/esploro-group/lexcore/issues/58) | `2026-12-29T06:29:25Z` by `@dipankar` | Approved and merged after all five CI checks passed at `e3e86ee`, including Lean. Adds ADR 0001, the ADR index, policy links and changelog entry, plus a root-lakefile dependency guard and tests that reject runtime `[[require]]` entries while exempting nested tooling packages. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
