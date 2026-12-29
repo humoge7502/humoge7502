@@ -1,8 +1,9 @@
 # Contribution Tracker
 
-> Account: [@humoge7502](https://github.com/humoge7502) · Baseline verified:
-> **2026-12-28** · Scope: owner-authenticated GitHub API data with
-> owner-excluded accounts omitted from every count.
+> Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-29** · Scope:
+> owner-authenticated GitHub API data with owner-excluded accounts omitted
+> from every count.
 >
 > This tracker measures real work, not activity volume. A contribution is only
 > counted as merged when GitHub exposes the merged pull request. Reviews,
@@ -12,9 +13,9 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 201 | GitHub issue search, all states, 2026-12-29 03:50 UTC |
-| Merged authored pull requests | 144 | 140 in owned repositories; 4 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`) |
-| Open authored pull requests | 41 | GitHub issue search, 2026-12-29 03:50 UTC |
+| Authored pull requests | 203 | GitHub issue search, all states, 2026-12-29 04:32 UTC |
+| Merged authored pull requests | 145 | 140 in owned repositories; 5 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`) |
+| Open authored pull requests | 42 | GitHub issue search, 2026-12-29 04:32 UTC |
 | Closed without merge | 16 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
@@ -28,23 +29,27 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 144 tracked merged pull requests, 140 are in repositories owned by this
+Of the 145 tracked merged pull requests, 140 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-four tracked external merges are
+five tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
-the three BondFoundry fixes
+the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
 [#293](https://github.com/esploro-group/bondfoundry/pull/293), and
-[#295](https://github.com/esploro-group/bondfoundry/pull/295).
+[#295](https://github.com/esploro-group/bondfoundry/pull/295), plus
+[esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172).
 
 The latest verified increment is the external
-[esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291),
-approved and merged by maintainer `dipankar` at `2026-12-29T02:06:09Z` after
-all 16 CI checks passed; [issue #285](https://github.com/esploro-group/bondfoundry/issues/285)
-closed as completed. Earlier verified increments include the external
+[esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
+approved by maintainer `dipankar` at `2026-12-29T04:30:40Z` and merged at
+`2026-12-29T04:30:43Z` after all six CI checks passed;
+[issue #64](https://github.com/esploro-group/lexcore/issues/64) closed as
+completed. The PR adds citation, source URL and `sha256` headers to the
+docstrings generated for every corpus provision while retaining their existing
+bodies and placeholders. Earlier verified increments include the external
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
 (merged by maintainer `fournarin` at `2026-12-28T18:27:00Z` after both CI checks
-passed), and owned-repository merges
+passed), the three merged BondFoundry fixes, and owned-repository merges
 [q-trust#338](https://github.com/humoge7502/q-trust/pull/338),
 [q-trust#303](https://github.com/humoge7502/q-trust/pull/303), and
 [q-trust#316](https://github.com/humoge7502/q-trust/pull/316), together with the
@@ -53,11 +58,13 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#341](https://github.com/humoge7502/q-trust/pull/341), and
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
-The most recent merged PR in the counted scope is the owned
+The most recent merged PR in the counted scope is the external
+[lexcore#172](https://github.com/esploro-group/lexcore/pull/172), merged at
+`2026-12-29T04:30:43Z`. Before that merge, the most recent was the owned
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396), closed at
 `2026-12-29T03:45:33Z`.
 
-The most recent verified external merge is
+The verified external merge immediately before lexcore #172 is
 [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
 approved and merged by maintainer `dipankar` at `2026-12-29T03:17:55Z` after
 all 16 CI checks passed. It normalizes FX currency codes in both providers and
@@ -86,7 +93,7 @@ maps instead of splitting a string into letters.
 | yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
 | 8f4e viewport fixture tests | PR Submitted / CI green, awaiting review | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review are green. | Await maintainer review; do not self-merge. |
 | Stigmer clipped-line layout audit | PR Updated / CI rerun, re-approval pending | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) head [`21bc8b`](https://github.com/stigmer/stigmer/commit/21bc8b638a407caad0bfea57314fbd74cf66e34b) fixes the assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). The first 68-check run found that the fix also resolved a listed `story-in-product` break, so KIT-15 rejected the stale pending entry. Removed it as requested, merged current `origin/main`, and confirmed `layout-pending.json` parses. On the merged tree, the KIT-15 `story-in-product` test passes 1/1 and the reader audit suite passes 37/37. | Wait for CI on the new head and maintainer re-approval; do not self-merge. |
-| lexcore corpus docstrings (#64) | PR Updated / review fix pushed, CI awaiting approval | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. | Maintainer needs to approve and re-review workflows at head `e8c57d9`; CI covers `lake build` and the axiom audit because Lean is unavailable locally. |
+| lexcore corpus docstrings (#64) | Merged externally / evidence recorded | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. An independent audit checked all 56 modules and 13,874 docstrings (13,106 visible-text, 768 containers) with zero structural mismatches. All six workflows, including Lean and `doc-gen4`, passed at `e8c57d9`. | Approved by `dipankar` and merged as `4ef1efd` at `2026-12-29T04:30:43Z`; issue #64 closed as completed. No further action requested. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
@@ -107,7 +114,6 @@ maps instead of splitting a string into letters.
 | [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | Adds security-header and model-cache regression tests. `npm run check` (209 tests plus production build) passed locally. | Open, awaiting review; not counted as merged. |
 | [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | Shares fixed-origin viewport setup across 15 drawing tests, adds the helper and horizontal-pan regression, and updates package dependencies and docs. Local affected typecheck/lint, core/plugin suites and 9 screenshot suites passed; GitHub CI is green. | Open, awaiting review; not counted as merged. |
 | [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | Preserves a clipped line's original height for the layout audit's leading calculation, adds the requested scroll-clipping regression with the 84px font-robust fixture, and removes three now-stale pending entries including the `story-in-product` case found by CI. Red failure reproduced with `top 6px from its border`; the KIT-15 scene test and all 37 reader-audit tests pass locally. | Open, mergeable, updated at `21bc8b`; CI rerunning and maintainer re-approval pending. Not counted as merged. |
-| [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172) | [#64](https://github.com/esploro-group/lexcore/issues/64) | Adds citation/source URL/`sha256` headers to every generated corpus docstring while preserving the existing bodies; tests cover header lines, visible and withheld text, containers, and empty bodies; 56 Lean modules regenerated in separate commits. Full Python suite, Ruff, verify, gen-lean check and import check pass locally. | Open at `e8c57d9`; maintainer review fix pushed, CI awaiting workflow approval; not counted as merged. |
 
 ### Verified external contributions
 
@@ -117,6 +123,7 @@ maps instead of splitting a string into letters.
 | [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291) | [#285](https://github.com/esploro-group/bondfoundry/issues/285) | `2026-12-29T02:06:09Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Preserves a zero mock-curve base rate while `None` keeps the 3% default, rejects NaN/infinite values with 422, and adds 6 regression tests plus the Unreleased changelog entry. |
 | [esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293) | [#289](https://github.com/esploro-group/bondfoundry/issues/289) | `2026-12-29T02:29:28Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Keeps the default when `allowed_tools` is missing, accepts a list of non-empty tool names, and rejects bare strings or invalid entries with a `ValueError` naming the key, session and file path. Adds focused and parameterized rejection tests. |
 | [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295) | [#292](https://github.com/esploro-group/bondfoundry/issues/292) | `2026-12-29T03:17:55Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Normalizes or strips currency codes in both FX providers, `FXConverter` and `convert_to_usd`; compares static-provider keys case-insensitively; keeps `KeyError` for missing codes. Red baseline 4 failing tests, final focused run 8/8 plus 22/22 conventions; Ruff, format, mypy and CI passed. |
+| [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172) | [#64](https://github.com/esploro-group/lexcore/issues/64) | `2026-12-29T04:30:43Z` by `@dipankar` | Approved and merged after all six CI checks passed, including Lean and `doc-gen4`. Adds citation, source URL and `sha256` headers to all 13,874 generated provision docstrings while preserving the original body and placeholder rules; 56 Lean modules regenerated separately. Local full pytest, Ruff, verify, gen-lean check and import check pass; maintainer accepted the corrected scope after the first review omitted provision bodies. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
@@ -125,6 +132,10 @@ confirmation.
 The [BondFoundry zero-rate case study](docs/case-studies/bondfoundry-285.md)
 records the API boundary bug, finite-value validation, test matrix, upstream
 integration, and maintainer approval.
+
+The [Lexcore citation-first docstring case study](docs/case-studies/lexcore-64.md)
+records the generation design, the maintainer-requested restoration of
+searchable provision bodies, corpus verification, and merge evidence.
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
