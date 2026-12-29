@@ -5,26 +5,34 @@
 
 ## Current position
 
-- **25 owned repositories**: 21 public, 4 private, 5 forks, 0 archived.
+- **26 owned repositories**: 22 public, 4 private, 6 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **1 verified external repository with a merged contribution**:
-  [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
-  merged by maintainer `fournarin` on 2026-12-28 after both CI checks passed.
+- **2 verified external repositories with merged contributions**:
+  [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
+  and
+  [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291),
+  merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **138 tracked merged authored pull requests**: 137 in owned repositories and
-  1 external (`fournarin/claymation#69`). Recent owned merges include
-  [q-trust#338](https://github.com/humoge7502/q-trust/pull/338),
+- **141 tracked merged authored pull requests**: 139 in owned repositories and
+  2 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`).
+  Recent owned merges include
+  [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
+  [#341](https://github.com/humoge7502/q-trust/pull/341),
+  [#339](https://github.com/humoge7502/q-trust/pull/339),
+  [#338](https://github.com/humoge7502/q-trust/pull/338),
   [#303](https://github.com/humoge7502/q-trust/pull/303),
   [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
   [#367](https://github.com/humoge7502/q-trust/pull/367).
-- **2 external pull requests open for review**:
+- **3 external pull requests open for review**:
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
-  adds security-header/model-cache tests, and
+  adds security-header/model-cache tests,
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) shares the
-  fixed-origin viewport helper and adds horizontal-pan coverage. Neither is
-  counted as merged until its maintainer merges it.
+  fixed-origin viewport helper and adds horizontal-pan coverage, and
+  [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) fixes the
+  clipped-line layout audit. None is counted as merged until its maintainer
+  merges it.
 - **1 observed star** across all public repositories; 4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
 - **1 researched discussion reply is pending acceptance**:
@@ -77,6 +85,9 @@
   lint commands before opening a PR.
 - Track the pipeline in [CONTRIBUTION_TRACKER.md](CONTRIBUTION_TRACKER.md),
   including rejected and abandoned leads so the same work is not repeated.
+- Track verified fellowships and mentorship programmes separately in
+  [OPPORTUNITY_TRACKER.md](OPPORTUNITY_TRACKER.md), with official URLs and
+  checked dates. Do not report unverified dates as open opportunities.
 - Respect project AI policies before contributing: `p2r3/convert` forbids
   autonomous agent PRs without human oversight and was screened out; Stigmer
   permits coding agents but requires a claim and maintainer assignment first.
