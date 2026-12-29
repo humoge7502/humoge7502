@@ -8,23 +8,26 @@
 - **28 owned repositories**: 24 public, 4 private, 8 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **3 verified external repositories with merged contributions**:
+- **4 verified external repositories with merged contributions**:
   [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
   [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
   plus its follow-up fixes
   [#293](https://github.com/esploro-group/bondfoundry/pull/293) and
   [#295](https://github.com/esploro-group/bondfoundry/pull/295), and
-  [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
+  [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
   [#174](https://github.com/esploro-group/lexcore/pull/174), and
   [#176](https://github.com/esploro-group/lexcore/pull/176),
+  [#177](https://github.com/esploro-group/lexcore/pull/177), and
+  [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **147 tracked merged authored pull requests**: 140 in owned repositories and
-  7 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **149 tracked merged authored pull requests**: 140 in owned repositories and
+  9 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
-  `esploro-group/lexcore#176`).
+  `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
+  `mitarthpathak/yap-render#121`).
   Recent owned merges include
   [q-trust#396](https://github.com/humoge7502/q-trust/pull/396),
   [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
@@ -34,11 +37,9 @@
   [#303](https://github.com/humoge7502/q-trust/pull/303),
   [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
   [#367](https://github.com/humoge7502/q-trust/pull/367).
-- **4 external pull requests open for review**:
+- **3 external pull requests open for review**:
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
-  [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
-  adds security-header/model-cache tests,
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) shares the
   fixed-origin viewport helper and adds horizontal-pan coverage, and
   [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) fixes the

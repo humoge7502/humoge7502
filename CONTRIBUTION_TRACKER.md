@@ -13,10 +13,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 210 | GitHub issue search, all states, 2026-12-29 06:32 UTC |
-| Merged authored pull requests | 147 | 140 in owned repositories; 7 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`) |
-| Open authored pull requests | 45 | GitHub issue search, 2026-12-29 06:04 UTC |
-| Closed without merge | 18 | GitHub issue search, 2026-12-29 06:04 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
+| Authored pull requests | 211 | GitHub issue search, all states, 2026-12-29 07:40 UTC |
+| Merged authored pull requests | 149 | 140 in owned repositories; 9 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `mitarthpathak/yap-render#121`) |
+| Open authored pull requests | 44 | GitHub issue search, 2026-12-29 07:40 UTC |
+| Closed without merge | 18 | GitHub issue search, 2026-12-29 07:40 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
@@ -29,30 +29,37 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 147 tracked merged pull requests, 140 are in repositories owned by this
+Of the 149 tracked merged pull requests, 140 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-seven tracked external merges are
+nine tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
 [#293](https://github.com/esploro-group/bondfoundry/pull/293), and
 [#295](https://github.com/esploro-group/bondfoundry/pull/295), plus
-[esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
+[esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
 [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174),
+[esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176),
+[esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177),
 and
-[esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176).
+[mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121).
 
 The latest verified increment is the external
-[esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176),
-approved by maintainer `dipankar` and merged at `2026-12-29T06:29:25Z` as
-`96af54b` after all five CI checks passed at merged head `e3e86ee`;
-[issue #58](https://github.com/esploro-group/lexcore/issues/58) closed as
-completed. It adds ADR 0001 recording the current core-only runtime position, an
-ADR index, and a Python-3.10-compatible CI guard that reads only the root
-`lakefile.toml`, rejects root `[[require]]` tables, and leaves nested tooling
-packages such as `docbuild/` exempt. The guard recognized bare, spaced and
-quoted table headers, ignored comments, and failed on the expected root line in
-a temporary red-path worktree. Earlier verified increments include the external
+[esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177),
+approved by maintainer `dipankar` at `2026-12-29T07:36:19Z` and merged at
+`2026-12-29T07:36:22Z` as `f543a3b` after all six CI checks passed;
+[issue #61](https://github.com/esploro-group/lexcore/issues/61) closed as
+completed. It adds an independent kernel-replay CI job using pinned
+`leanprover/lean-action@v1` with `--wfail`, an axiom audit matching
+`scripts/AuditAxioms.lean`, `leanchecker`, and `nanoda` with `sorry` disallowed.
+A guard fails the job unless `nanoda-status` is exactly `SUCCESS`. Review
+removed an unrelated Dependabot configuration and aligned the axiom allow-list
+after CI showed existing proofs depend on `Classical.choice`. Earlier verified
+increments include the external
+[mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
+(merged at `2026-12-29T07:13:35Z`),
+[esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176)
+(merged at `2026-12-29T06:29:25Z`), and
 [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174)
 and
 [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172)
@@ -69,12 +76,16 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
 The most recent merged PR in the counted scope is the external
+[lexcore#177](https://github.com/esploro-group/lexcore/pull/177), merged at
+`2026-12-29T07:36:22Z`. Before that were the external
+[yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121), merged
+at `2026-12-29T07:13:35Z`, and
 [lexcore#176](https://github.com/esploro-group/lexcore/pull/176), merged at
-`2026-12-29T06:29:25Z`. Before that merge, the most recent were the external
+`2026-12-29T06:29:25Z`; before those were
 [lexcore#174](https://github.com/esploro-group/lexcore/pull/174), merged at
 `2026-12-29T05:56:46Z`, and
 [lexcore#172](https://github.com/esploro-group/lexcore/pull/172), merged at
-`2026-12-29T04:30:43Z`; before those was the owned
+`2026-12-29T04:30:43Z`. Before those was the owned
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396), closed at
 `2026-12-29T03:45:33Z`.
 
@@ -104,13 +115,14 @@ maps instead of splitting a string into letters.
 | Nexus open pull requests | PR Submitted / blocked | 2 open authored PRs | Reproduce the failing default-branch workflow before proposing a fix. |
 | MediSaathi open pull request | PR Submitted / review | 1 open authored PR | Wait for or request review; keep the existing test evidence attached. |
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
-| yap-render security-header tests | PR Ready / maintainer merge signal, upstream Vercel authorization blocking | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 64 lines in `test/app-headers.test.cjs`. Covers the five security headers, camera/microphone self-only permissions, one-day caching for both avatar rigs and MediaPipe tasks, and asserts the exact `Cache-Control` source allowlist so broadening to `/models/:path*` or `/mediapipe/:path*` fails. Merged current `main` (`9057696`) for the new `human.glb` rule. The maintainer asked how HTTP delivery and cache scope were verified; replied with production `next start` probe evidence and test-layer rationale at head `af1e8f4`. Four focused tests, Prettier, ESLint and full `npm run check` pass. Maintainer commented "All checks pass, Merge time" at `2026-12-29T06:12:53Z`; the repository `check` workflow is green at `af1e8f4`, while Vercel remains red with "Authorization required to deploy" for the maintainer's team. The account has no upstream write/merge access and asked the maintainer to authorize or merge at `2026-12-29T06:44:01Z`. | Wait for the maintainer to authorize Vercel or click merge; do not self-merge or force-push. Add a separate post-build smoke check only if requested. |
+| yap-render security-header tests | Merged externally / evidence recorded | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 64 lines in `test/app-headers.test.cjs`. Covers the five security headers, camera/microphone self-only permissions, one-day caching for both avatar rigs and MediaPipe tasks, and asserts the exact `Cache-Control` source allowlist so broadening to `/models/:path*` or `/mediapipe/:path*` fails. The maintainer's questions about HTTP delivery and cache scope were answered with a production `next start` probe showing all baseline headers and `max-age=0` for WASM, word-model JSON and weights. Four focused tests, Prettier, ESLint and full `npm run check` passed locally; the repository `check` workflow was green at `af1e8f4`. | Approved and merged by `mitarthpathak` as `dd4a5c0` at `2026-12-29T07:13:35Z`; issue #120 closed as completed. No further action requested. |
 | 8f4e viewport fixture tests | PR Submitted / CI green, awaiting review | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review are green. | Await maintainer review; do not self-merge. |
 | Stigmer clipped-line layout audit | PR Updated / CI rerun, re-approval pending | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) head [`21bc8b`](https://github.com/stigmer/stigmer/commit/21bc8b638a407caad0bfea57314fbd74cf66e34b) fixes the assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). The first 68-check run found that the fix also resolved a listed `story-in-product` break, so KIT-15 rejected the stale pending entry. Removed it as requested, merged current `origin/main`, and confirmed `layout-pending.json` parses. On the merged tree, the KIT-15 `story-in-product` test passes 1/1 and the reader audit suite passes 37/37. | Wait for CI on the new head and maintainer re-approval; do not self-merge. |
 | SNAGLINE bounded deduplicator cache (#1320) | PR Updated / review fix pushed, CI awaiting approval | Claimed [issue #1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) after reproducing 1,200 unique payloads leaving all 1,200 hashes in an unbounded `set`. [PR #1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) adds `max_entries=10_000` by default, FIFO oldest-insertion eviction, an explicit `None` opt-out, validation, and `changelog.d/1320.fixed.md`. Original commit `5be54ac`; review fix `9e5d190` serializes duplicate lookup/insertion/eviction/clear with a lock and strengthens the unbounded and concurrency tests. Focused tests, Ruff, format and mypy pass. | Await maintainer approval to run first-time contributor workflows and review; reply to Sourcery threads with review-fix evidence; do not self-merge. |
 | lexcore corpus docstrings (#64) | Merged externally / evidence recorded | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. An independent audit checked all 56 modules and 13,874 docstrings (13,106 visible-text, 768 containers) with zero structural mismatches. All six workflows, including Lean and `doc-gen4`, passed at `e8c57d9`. | Approved by `dipankar` and merged as `4ef1efd` at `2026-12-29T04:30:43Z`; issue #64 closed as completed. No further action requested. |
 | lexcore Lean RC canary (#81) | Merged externally / evidence recorded | [PR #174](https://github.com/esploro-group/lexcore/pull/174) implements assigned [issue #81](https://github.com/esploro-group/lexcore/issues/81). Adds the weekly/manual read-only `Lean RC canary` workflow, numeric `-rcN` selector script and tests, and docs/changelog entries. It selects the newest prerelease newer than the stable pin, skips cleanly when none exists, and overwrites only the runner's `lean-toolchain`. Review follow-up `d95ddd4` scopes the automatic read-only `GH_TOKEN` to the release-lookup step only and adds a regression. Local full pytest: 333 passed, 1 skipped; Ruff and actionlint pass. All five GitHub CI checks passed at `d95ddd4`, including Lean. | Approved by `dipankar` and merged as `2fc6ed0` at `2026-12-29T05:56:46Z`; issue #81 closed as completed. The workflow is on `main`; a contributor token cannot trigger `workflow_dispatch` (admin rights required), so the first run will be the Monday schedule or a maintainer dispatch. |
 | lexcore dependency ADR and guard (#58) | Merged externally / evidence recorded | [PR #176](https://github.com/esploro-group/lexcore/pull/176) implements assigned [issue #58](https://github.com/esploro-group/lexcore/issues/58). Adds ADR 0001 describing the no-runtime-dependency position as current and revisitable, what it protects, and how CI enforces it; adds an ADR index, links the dependency policy, and records the change in the changelog. `tests/test_runtime_dependencies.py` reads only the root `lakefile.toml`, rejects bare/spaced/quoted `[[require]]` tables, ignores comments, and leaves nested tooling such as `docbuild/` exempt. Local full pytest, Ruff, format, verify, gen-lean and import checks pass; a temporary red-path worktree failed on the expected root line 13 after adding a dependency. | Approved by `dipankar` and merged as `96af54b` at `2026-12-29T06:29:25Z` after all five CI checks passed at `e3e86ee`; issue #58 closed as completed. No further action requested. |
+| lexcore independent kernel replay (#61) | Merged externally / evidence recorded | [PR #177](https://github.com/esploro-group/lexcore/pull/177) implements assigned [issue #61](https://github.com/esploro-group/lexcore/issues/61). Adds the `kernel-replay` job using pinned `lean-action@v1` with `--wfail`, axiom audit, `leanchecker`, and `nanoda` without `sorry`; a fail-closed guard requires `nanoda-status == SUCCESS`. It keeps `contents: read`, uses no secrets or AppArmor changes, and retains the existing Lean job. Review removed an unrelated Dependabot config and aligned the allow-list with `scripts/AuditAxioms.lean`. Local full pytest: 352 passed, 1 skipped; Ruff and actionlint pass. All six CI checks passed at `c442adf`, including the replay. | Approved by `dipankar` at `2026-12-29T07:36:19Z` and merged as `f543a3b` at `2026-12-29T07:36:22Z`; issue #61 closed as completed. No further action requested. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
@@ -129,7 +141,6 @@ maps instead of splitting a string into letters.
 
 | Pull request | Issue | Evidence | Status |
 | --- | --- | --- | --- |
-| [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | Adds config-level tests for all five security headers, Permissions-Policy camera/microphone restrictions, one-day caching for `ybot.glb`, `human.glb` and MediaPipe `.task` files, and the exact `Cache-Control` source set so broader rules covering WASM or the word model fail. Merged current main `9057696`; local `node --test`, Prettier, ESLint and `npm run check` passed. A production `next start` probe confirmed HTTP delivery of the headers and that WASM, word-model JSON and weights stay at `Cache-Control: public, max-age=0`. | Open at `af1e8f4`, mergeable; repository `check` workflow green and maintainer said merge-ready at `06:12:53Z`, but Vercel team authorization remains red and the account lacks upstream write access; asked maintainer to merge at `06:44:01Z`. Not counted as merged. |
 | [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | Shares fixed-origin viewport setup across 15 drawing tests, adds the helper and horizontal-pan regression, and updates package dependencies and docs. Local affected typecheck/lint, core/plugin suites and 9 screenshot suites passed; GitHub CI is green. | Open, awaiting review; not counted as merged. |
 | [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | Preserves a clipped line's original height for the layout audit's leading calculation, adds the requested scroll-clipping regression with the 84px font-robust fixture, and removes three now-stale pending entries including the `story-in-product` case found by CI. Red failure reproduced with `top 6px from its border`; the KIT-15 scene test and all 37 reader-audit tests pass locally. | Open, mergeable, updated at `21bc8b`; CI rerunning and maintainer re-approval pending. Not counted as merged. |
 | [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | [#1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) | Bounds `EventDeduplicator` fingerprints to 10,000 by default with deterministic FIFO eviction, an explicit `None` opt-out, validated bounds, and locked `is_duplicate()`/`clear()` operations. Adds bounded-growth, concurrency, normalization-preservation and fragment coverage. Head `9e5d190` addresses all three Sourcery threads. | Open, first-time contributor workflows await maintainer approval; not counted as merged. |
@@ -145,6 +156,8 @@ maps instead of splitting a string into letters.
 | [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172) | [#64](https://github.com/esploro-group/lexcore/issues/64) | `2026-12-29T04:30:43Z` by `@dipankar` | Approved and merged after all six CI checks passed, including Lean and `doc-gen4`. Adds citation, source URL and `sha256` headers to all 13,874 generated provision docstrings while preserving the original body and placeholder rules; 56 Lean modules regenerated separately. Local full pytest, Ruff, verify, gen-lean check and import check pass; maintainer accepted the corrected scope after the first review omitted provision bodies. |
 | [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174) | [#81](https://github.com/esploro-group/lexcore/issues/81) | `2026-12-29T05:56:46Z` by `@dipankar` | Approved and merged after all five CI checks passed. Adds a weekly/manual read-only Lean RC canary with numeric `-rcN` selection newer than the stable pin, clean skip when none exists, checksum-verified elan reuse, and runner-only toolchain override. Maintainer-requested follow-up scopes `GH_TOKEN` to the release-lookup step. Local full pytest 333 passed, 1 skipped; Ruff; selector and shell-path checks pass. |
 | [esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176) | [#58](https://github.com/esploro-group/lexcore/issues/58) | `2026-12-29T06:29:25Z` by `@dipankar` | Approved and merged after all five CI checks passed at `e3e86ee`, including Lean. Adds ADR 0001, the ADR index, policy links and changelog entry, plus a root-lakefile dependency guard and tests that reject runtime `[[require]]` entries while exempting nested tooling packages. |
+| [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | `2026-12-29T07:13:35Z` by `@mitarthpathak` | Adds four config-level tests for security headers, Permissions-Policy, intended one-day caching, and the exact `Cache-Control` allow-list. Maintainer questions were answered with production `next start` evidence showing the five baseline headers on responses and `max-age=0` for WASM and word-model files. Repository `check` workflow green; Vercel team authorization was external. |
+| [esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177) | [#61](https://github.com/esploro-group/lexcore/issues/61) | `2026-12-29T07:36:22Z` by `@dipankar` | Approved and merged after all six CI checks passed at `c442adf`. Adds an independent `kernel-replay` job with `--wfail`, `leanchecker`, `nanoda`, and axiom audit, plus a guard that fails if `nanoda-status` is not `SUCCESS`. Local full pytest 352 passed, 1 skipped; the first CI run exposed the required `Classical.choice` dependency, corrected to match `scripts/AuditAxioms.lean`. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
@@ -161,6 +174,14 @@ searchable provision bodies, corpus verification, and merge evidence.
 The [Lexcore Lean RC canary case study](docs/case-studies/lexcore-81.md)
 records the release-candidate selector, workflow guardrails, review follow-ups,
 verification, and post-merge dispatch permission limit.
+
+The [Yap & Render security-header test case study](docs/case-studies/yap-render-121.md)
+records the config-level test design, HTTP response verification, cache-scope
+proof, and maintainer review.
+
+The [Lexcore kernel-replay case study](docs/case-studies/lexcore-61.md)
+records the independent replay design, the fail-closed nanoda guard, the
+Classical.choice allow-list correction, and merge evidence.
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
