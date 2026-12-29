@@ -5,7 +5,7 @@
 
 ## Current position
 
-- **27 owned repositories**: 23 public, 4 private, 7 forks, 0 archived.
+- **28 owned repositories**: 24 public, 4 private, 8 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
 - **3 verified external repositories with merged contributions**:
@@ -31,7 +31,11 @@
   [#303](https://github.com/humoge7502/q-trust/pull/303),
   [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
   [#367](https://github.com/humoge7502/q-trust/pull/367).
-- **3 external pull requests open for review**:
+- **5 external pull requests open for review**:
+  [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174)
+  adds a weekly Lean release-candidate canary,
+  [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
+  bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
   adds security-header/model-cache tests,
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) shares the
