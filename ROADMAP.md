@@ -53,10 +53,14 @@
 - **2 observed stars** across all public repositories (best repository: 1);
   4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
-- **1 researched discussion reply is pending acceptance**:
-  [CycloneDX/cyclonedx-dotnet#1124](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506).
-  It is not counted toward Galaxy Brain until the maintainer marks it as the
-  answer.
+- **3 researched discussion replies are pending acceptance**:
+  [CycloneDX/cyclonedx-dotnet#1124](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506)
+  (CISA 2026 SBOM minimum elements),
+  [#971](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/971#discussioncomment-20881468)
+  (packages.config dependency graph), and
+  [#947](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/947#discussioncomment-20881545)
+  (license texts). None is counted toward Galaxy Brain until its asker or
+  maintainer marks it as the answer.
 
 ## Priority order
 

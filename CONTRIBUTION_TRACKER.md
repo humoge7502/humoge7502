@@ -142,6 +142,17 @@ maps instead of splitting a string into letters.
 | lexcore lean-us-law cross-reference (#78) | Merged externally / evidence recorded | [PR #180](https://github.com/esploro-group/lexcore/pull/180) adds the identifier, status and subdivision crosswalk, explicit unavailable source-hash markers, reports and tests; [PR #181](https://github.com/esploro-group/lexcore/pull/181) fetches official eCFR versioner XML at lexcore's `as_of` and lean-us-law's 2026-12-03 edition, reuses lexcore's parser/normalisation and reports 938/938 as-of hashes reproduce with one edition difference. The full two-PR sequence is documented in the [Lexcore lean-us-law case study](docs/case-studies/lexcore-78.md). | Approved by `dipankar` and merged as `dd4b9ea` at `2026-12-29T15:04:41Z` and `d9d8c51` at `2026-12-29T17:01:50Z`; issue #78 closed as completed. No further action requested. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
+### Community answers awaiting acceptance
+
+Only an answer marked accepted by the discussion's asker or maintainer counts toward
+Galaxy Brain.
+
+| Discussion | Posted | Answer focus | Status |
+| --- | --- | --- | --- |
+| [CycloneDX/cyclonedx-dotnet#1124](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506) | `2026-12-26T06:30:28Z` | CISA 2026 SBOM minimum-element gap analysis | Pending; not counted. |
+| [CycloneDX/cyclonedx-dotnet#971](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/971#discussioncomment-20881468) | `2026-12-29T18:47:46Z` | `packages.config` has no transitive graph; PackageReference does | Pending; not counted. |
+| [CycloneDX/cyclonedx-dotnet#947](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/947#discussioncomment-20881545) | `2026-12-29T18:50:47Z` | License extraction records identity, not full license text | Pending; not counted. |
+
 ### Screened out without submission
 
 | Issue | Reason no PR was submitted |
