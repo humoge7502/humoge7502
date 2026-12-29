@@ -70,7 +70,9 @@ The maintainer's Ready verdict for head `95f7704` at
 `2026-12-29T08:47:12Z` confirmed that the completion menu, approval choices, and
 batch-job list now keep the highlighted row visible, with absolute indices,
 labels, and Tab acceptance intact. The PR was merged by `@shoaibyazdani` as
-`4e701b4` at `2026-12-29T09:01:48Z`, and issue #495 closed as completed.
+`4e701b4` at `2026-12-29T09:01:48Z`, and issue #495 closed as completed. The
+repository's merge bot also confirmed that the account was added to LEO's
+contributors list.
 
 ## What this demonstrates
 

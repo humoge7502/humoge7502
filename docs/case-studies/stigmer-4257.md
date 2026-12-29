@@ -61,7 +61,10 @@ line clipped to 3px, the audit incorrectly granted extra space above the line.
   resolved. The final check set reported 79 successes, 60 skips, and 2 failures:
   `ts-workspace / Visual Suite (Screenshots + A11y, 1/4)` had three
   screenshot-baseline mismatches in other gallery scenes, and the aggregate
-  `Gate` failed. The maintainer merged the PR at `10:21:29Z`.
+  `Gate` failed. The maintainer explained that an earlier run's failures were
+  from the project's baseline, not this change, and that he closed and reopened
+  the PR to get a run on that day's `main`. He approved and merged the final
+  `21bc8b` head at `10:21:29Z`.
 
 ## Outcome
 
