@@ -46,7 +46,7 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **4 external pull requests open for review**:
+- **5 external pull requests open for review**:
   [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792)
   rejects a touch blocked by a navigation glide instead of recording it as a
   widget claim, with unit and real-browser regressions,
@@ -55,7 +55,10 @@
   [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327)
   retries failed Temporal worker startup, and
   [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237)
-  defers the sessions-budget cooldown until the note lookup/write succeeds.
+  defers the sessions-budget cooldown until the note lookup/write succeeds, and
+  [mitarthpathak/yap-render#128](https://github.com/mitarthpathak/yap-render/pull/128)
+  signs the country abbreviation `US` as U-S while preserving the pronoun in
+  `help us`, `call us`, and all-caps `HELP US`.
   None is counted as merged until its maintainer merges it.
 - **2 observed stars** across all public repositories (best repository: 1);
   4 forks on q-trust.
