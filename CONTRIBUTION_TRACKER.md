@@ -13,10 +13,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 215 | GitHub issue search, all states, 2026-12-29 11:31 UTC |
+| Authored pull requests | 216 | GitHub issue search, all states, 2026-12-29 11:56 UTC |
 | Merged authored pull requests | 152 | 140 in owned repositories; 12 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`) |
-| Open authored pull requests | 45 | GitHub issue search, all states, 2026-12-29 11:31 UTC |
-| Closed without merge | 18 | GitHub issue search, 2026-12-29 11:31 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
+| Open authored pull requests | 46 | GitHub issue search, all states, 2026-12-29 11:56 UTC |
+| Closed without merge | 18 | GitHub issue search, 2026-12-29 11:56 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
