@@ -37,7 +37,9 @@
   [#303](https://github.com/humoge7502/q-trust/pull/303),
   [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
   [#367](https://github.com/humoge7502/q-trust/pull/367).
-- **3 external pull requests open for review**:
+- **4 external pull requests open for review**:
+  [shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503)
+  windows selection menus so the cursor stays visible,
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) shares the
