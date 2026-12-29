@@ -12,8 +12,8 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 197 | GitHub issue search, all states, 2026-12-29 03:05 UTC |
-| Merged authored pull requests | 142 | 139 in owned repositories; 3 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`) |
+| Authored pull requests | 198 | GitHub issue search, all states, 2026-12-29 03:25 UTC |
+| Merged authored pull requests | 143 | 139 in owned repositories; 4 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`) |
 | Open authored pull requests | 39 | GitHub issue search, 2026-12-29 03:05 UTC |
 | Closed without merge | 16 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
@@ -28,13 +28,14 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 142 tracked merged pull requests, 139 are in repositories owned by this
+Of the 143 tracked merged pull requests, 139 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-three tracked external merges are
+four tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
-the two BondFoundry fixes
-[#291](https://github.com/esploro-group/bondfoundry/pull/291) and
-[#293](https://github.com/esploro-group/bondfoundry/pull/293).
+the three BondFoundry fixes
+[#291](https://github.com/esploro-group/bondfoundry/pull/291),
+[#293](https://github.com/esploro-group/bondfoundry/pull/293), and
+[#295](https://github.com/esploro-group/bondfoundry/pull/295).
 
 The latest verified increment is the external
 [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -53,6 +54,12 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
 The most recent verified merge is
+[esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
+approved and merged by maintainer `dipankar` at `2026-12-29T03:17:55Z` after
+all 16 CI checks passed. It normalizes FX currency codes in both providers and
+the USD conversion helpers while preserving missing-currency errors.
+
+The preceding verified merge is
 [esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293),
 approved and merged by maintainer `dipankar` at `2026-12-29T02:29:28Z` after
 all 16 CI checks passed. It validates `allowed_tools` when loading FIX session
@@ -74,8 +81,8 @@ maps instead of splitting a string into letters.
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
 | 8f4e viewport fixture tests | PR Submitted / CI green, awaiting review | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review are green. | Await maintainer review; do not self-merge. |
-| BondFoundry FX currency normalization | PR Submitted / review | Assigned [issue #292](https://github.com/esploro-group/bondfoundry/issues/292); [PR #295](https://github.com/esploro-group/bondfoundry/pull/295) at [`87a2eac`](https://github.com/esploro-group/bondfoundry/commit/87a2eacae4abfaa7484a35144883f1545b2dfa7f) normalizes/strips currency codes for both providers and USD helpers. Four new tests failed before the fix; after it the FX subset is 8/8 and the conventions module is 22/22. Ruff and format pass, mypy passes on 190 source files. Full engine package: 678 passed, 13 skipped, 37 PostgreSQL-only setup errors with no ordinary failures. GitHub CI had 14 successful checks and 2 in progress at the last poll. | Address review/CI feedback; do not self-merge. |
 | Stigmer clipped-line layout audit | PR Updated / CI rerun, re-approval pending | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) head [`21bc8b`](https://github.com/stigmer/stigmer/commit/21bc8b638a407caad0bfea57314fbd74cf66e34b) fixes the assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). The first 68-check run found that the fix also resolved a listed `story-in-product` break, so KIT-15 rejected the stale pending entry. Removed it as requested, merged current `origin/main`, and confirmed `layout-pending.json` parses. On the merged tree, the KIT-15 `story-in-product` test passes 1/1 and the reader audit suite passes 37/37. | Wait for CI on the new head and maintainer re-approval; do not self-merge. |
+| Post-BondFoundry non-good-first work | Evaluated / invited | After the third merged BondFoundry PR, maintainer `dipankar` invited work in `regllm` or `lexcore` that does **not** carry the `good first issue` label, with an offer to suggest a scoped task. The unclaimed `regllm#57` and `#34` were already offered to other contributors, and `#55` depends on unfinished internal-source work; no duplicate claim was made. | Reply to the maintainer for a scoped suggestion or select an available non-good-first issue only after rechecking ownership and dependencies. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
@@ -95,7 +102,6 @@ maps instead of splitting a string into letters.
 | --- | --- | --- | --- |
 | [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | Adds security-header and model-cache regression tests. `npm run check` (209 tests plus production build) passed locally. | Open, awaiting review; not counted as merged. |
 | [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | Shares fixed-origin viewport setup across 15 drawing tests, adds the helper and horizontal-pan regression, and updates package dependencies and docs. Local affected typecheck/lint, core/plugin suites and 9 screenshot suites passed; GitHub CI is green. | Open, awaiting review; not counted as merged. |
-| [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295) | [#292](https://github.com/esploro-group/bondfoundry/issues/292) | Normalizes/strips currency codes at StaticFXProvider, CSVFXProvider, FXConverter and convert_to_usd boundaries and compares static-provider keys case-insensitively. Red baseline was 4 failing/4 passing FX tests; green is 8/8 FX, 22/22 conventions, Ruff/format/mypy clean, with full-engine PostgreSQL-only setup errors disclosed. | Open, mergeable; 14 checks green and 2 in progress at last poll. Not counted as merged. |
 | [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | Preserves a clipped line's original height for the layout audit's leading calculation, adds the requested scroll-clipping regression with the 84px font-robust fixture, and removes three now-stale pending entries including the `story-in-product` case found by CI. Red failure reproduced with `top 6px from its border`; the KIT-15 scene test and all 37 reader-audit tests pass locally. | Open, mergeable, updated at `21bc8b`; CI rerunning and maintainer re-approval pending. Not counted as merged. |
 
 ### Verified external contributions
@@ -105,6 +111,7 @@ maps instead of splitting a string into letters.
 | [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) | [#41](https://github.com/fournarin/claymation/issues/41) | `2026-12-28T18:27:00Z` by `@fournarin` | Both CI checks (`test (22)`, `test (24)`) passed. The maintainer confirmed the one-line missing-path output and the preserved syntax-error diagnostic, then merged. Adds 2 regression tests. |
 | [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291) | [#285](https://github.com/esploro-group/bondfoundry/issues/285) | `2026-12-29T02:06:09Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Preserves a zero mock-curve base rate while `None` keeps the 3% default, rejects NaN/infinite values with 422, and adds 6 regression tests plus the Unreleased changelog entry. |
 | [esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293) | [#289](https://github.com/esploro-group/bondfoundry/issues/289) | `2026-12-29T02:29:28Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Keeps the default when `allowed_tools` is missing, accepts a list of non-empty tool names, and rejects bare strings or invalid entries with a `ValueError` naming the key, session and file path. Adds focused and parameterized rejection tests. |
+| [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295) | [#292](https://github.com/esploro-group/bondfoundry/issues/292) | `2026-12-29T03:17:55Z` by `@dipankar` | Approved and merged after all 16 CI checks passed. Normalizes or strips currency codes in both FX providers, `FXConverter` and `convert_to_usd`; compares static-provider keys case-insensitively; keeps `KeyError` for missing codes. Red baseline 4 failing tests, final focused run 8/8 plus 22/22 conventions; Ruff, format, mypy and CI passed. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
