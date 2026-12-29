@@ -87,6 +87,7 @@ maps instead of splitting a string into letters.
 | [glowfin-dev/Glowfin#220](https://github.com/glowfin-dev/Glowfin/issues/220) | Another contributor assigned the issue to themselves in a comment and a closing pull request was already linked. Skipped before editing to avoid duplicate work. |
 | [open-telemetry/opentelemetry-kotlin#1939](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1939) | Not started: the repository requires every commit author to have signed the OpenTelemetry CLA and requires operator review of generated code before commit. No merged OpenTelemetry PR evidence was found for this account, so CLA status is unconfirmed and no issue claim, edit, or push was made. |
 | [apache/incubator-xtable#1034](https://github.com/apache/incubator-xtable/issues/1034) | Became unavailable: the issue now has five comments and competing pull requests #1035 and #1057 are open (#1056 is closed). Dropped before claiming or editing to avoid duplicate work. |
+| [esploro-group/bondfoundry#290](https://github.com/esploro-group/bondfoundry/issues/290) | Withdrawn without a PR after the maintainer noted this account's existing open claim on #292 and asked that good-first issues be left for newer contributors after three merged pull requests. The local scratch patch was discarded so no duplicate claim remains. |
 
 ### External pull requests in review
 
