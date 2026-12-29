@@ -5,22 +5,25 @@
 
 ## Current position
 
-- **26 owned repositories**: 22 public, 4 private, 6 forks, 0 archived.
+- **27 owned repositories**: 23 public, 4 private, 7 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **2 verified external repositories with merged contributions**:
-  [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
-  and
+- **3 verified external repositories with merged contributions**:
+  [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
   [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
-  and
-  [esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293),
+  plus its follow-up fixes
+  [#293](https://github.com/esploro-group/bondfoundry/pull/293) and
+  [#295](https://github.com/esploro-group/bondfoundry/pull/295), and
+  [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **142 tracked merged authored pull requests**: 139 in owned repositories and
-  3 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
-  `esploro-group/bondfoundry#293`).
+- **145 tracked merged authored pull requests**: 140 in owned repositories and
+  5 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+  `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
+  `esploro-group/lexcore#172`).
   Recent owned merges include
+  [q-trust#396](https://github.com/humoge7502/q-trust/pull/396),
   [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
   [#341](https://github.com/humoge7502/q-trust/pull/341),
   [#339](https://github.com/humoge7502/q-trust/pull/339),
