@@ -12,9 +12,9 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 198 | GitHub issue search, all states, 2026-12-29 03:25 UTC |
-| Merged authored pull requests | 143 | 139 in owned repositories; 4 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`) |
-| Open authored pull requests | 39 | GitHub issue search, 2026-12-29 03:05 UTC |
+| Authored pull requests | 201 | GitHub issue search, all states, 2026-12-29 03:50 UTC |
+| Merged authored pull requests | 144 | 140 in owned repositories; 4 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`) |
+| Open authored pull requests | 41 | GitHub issue search, 2026-12-29 03:50 UTC |
 | Closed without merge | 16 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
@@ -28,7 +28,7 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 143 tracked merged pull requests, 139 are in repositories owned by this
+Of the 144 tracked merged pull requests, 140 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
 four tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
@@ -53,7 +53,11 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#341](https://github.com/humoge7502/q-trust/pull/341), and
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
-The most recent verified merge is
+The most recent merged PR in the counted scope is the owned
+[q-trust#396](https://github.com/humoge7502/q-trust/pull/396), closed at
+`2026-12-29T03:45:33Z`.
+
+The most recent verified external merge is
 [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
 approved and merged by maintainer `dipankar` at `2026-12-29T03:17:55Z` after
 all 16 CI checks passed. It normalizes FX currency codes in both providers and
