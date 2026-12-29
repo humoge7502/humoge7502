@@ -13,10 +13,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 214 | GitHub issue search, all states, 2026-12-29 08:15 UTC |
-| Merged authored pull requests | 149 | 140 in owned repositories; 9 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `mitarthpathak/yap-render#121`) |
-| Open authored pull requests | 47 | GitHub issue search, all states, 2026-12-29 08:15 UTC |
-| Closed without merge | 18 | GitHub issue search, 2026-12-29 07:50 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
+| Authored pull requests | 215 | GitHub issue search, all states, 2026-12-29 11:31 UTC |
+| Merged authored pull requests | 152 | 140 in owned repositories; 12 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`) |
+| Open authored pull requests | 45 | GitHub issue search, all states, 2026-12-29 11:31 UTC |
+| Closed without merge | 18 | GitHub issue search, 2026-12-29 11:31 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
@@ -29,9 +29,9 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 149 tracked merged pull requests, 140 are in repositories owned by this
+Of the 152 tracked merged pull requests, 140 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-nine tracked external merges are
+twelve tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -41,21 +41,27 @@ the three BondFoundry fixes,
 [esploro-group/lexcore#174](https://github.com/esploro-group/lexcore/pull/174),
 [esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176),
 [esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177),
-and
-[mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121).
+[esploro-group/lexcore#178](https://github.com/esploro-group/lexcore/pull/178),
+[mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
+[shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503),
+and [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269).
 
 The latest verified increment is the external
-[esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177),
-approved by maintainer `dipankar` at `2026-12-29T07:36:19Z` and merged at
-`2026-12-29T07:36:22Z` as `f543a3b` after all six CI checks passed;
-[issue #61](https://github.com/esploro-group/lexcore/issues/61) closed as
-completed. It adds an independent kernel-replay CI job using pinned
-`leanprover/lean-action@v1` with `--wfail`, an axiom audit matching
-`scripts/AuditAxioms.lean`, `leanchecker`, and `nanoda` with `sorry` disallowed.
-A guard fails the job unless `nanoda-status` is exactly `SUCCESS`. Review
-removed an unrelated Dependabot configuration and aligned the axiom allow-list
-after CI showed existing proofs depend on `Classical.choice`. Earlier verified
-increments include the external
+[esploro-group/lexcore#178](https://github.com/esploro-group/lexcore/pull/178),
+approved by maintainer `dipankar` at `2026-12-29T11:17:17Z` and merged at
+`2026-12-29T11:17:20Z` as `21c0ef1` after all eight CI checks passed;
+[issue #63](https://github.com/esploro-group/lexcore/issues/63) closed as
+completed. It adds a nested Batteries `lint/` package with a committed manifest
+and bounded 401-entry `docBlame` baseline, enables core `linter.missingDocs`
+globally, and scopes the 429-finding pre-existing documentation backlog to 19
+explicit legacy modules so the `--wfail` kernel replay stays green. Earlier
+verified increments include the external
+[stigmer#4269](https://github.com/stigmer/stigmer/pull/4269)
+(merged at `2026-12-29T10:21:29Z`),
+[leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503)
+(merged at `2026-12-29T09:01:48Z`),
+[esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177)
+(merged at `2026-12-29T07:36:22Z`),
 [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121)
 (merged at `2026-12-29T07:13:35Z`),
 [esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176)
@@ -76,10 +82,16 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352).
 
 The most recent merged PR in the counted scope is the external
+[lexcore#178](https://github.com/esploro-group/lexcore/pull/178), merged at
+`2026-12-29T11:17:20Z`. Before that were the external
+[stigmer#4269](https://github.com/stigmer/stigmer/pull/4269), merged at
+`2026-12-29T10:21:29Z`,
+[leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503), merged at
+`2026-12-29T09:01:48Z`,
 [lexcore#177](https://github.com/esploro-group/lexcore/pull/177), merged at
-`2026-12-29T07:36:22Z`. Before that were the external
+`2026-12-29T07:36:22Z`, and
 [yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121), merged
-at `2026-12-29T07:13:35Z`, and
+at `2026-12-29T07:13:35Z`. Before those were
 [lexcore#176](https://github.com/esploro-group/lexcore/pull/176), merged at
 `2026-12-29T06:29:25Z`; before those were
 [lexcore#174](https://github.com/esploro-group/lexcore/pull/174), merged at
@@ -117,14 +129,14 @@ maps instead of splitting a string into letters.
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | Merged externally / evidence recorded | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 64 lines in `test/app-headers.test.cjs`. Covers the five security headers, camera/microphone self-only permissions, one-day caching for both avatar rigs and MediaPipe tasks, and asserts the exact `Cache-Control` source allowlist so broadening to `/models/:path*` or `/mediapipe/:path*` fails. The maintainer's questions about HTTP delivery and cache scope were answered with a production `next start` probe showing all baseline headers and `max-age=0` for WASM, word-model JSON and weights. Four focused tests, Prettier, ESLint and full `npm run check` passed locally; the repository `check` workflow was green at `af1e8f4`. | Approved and merged by `mitarthpathak` as `dd4a5c0` at `2026-12-29T07:13:35Z`; issue #120 closed as completed. No further action requested. |
 | 8f4e viewport fixture tests | PR Submitted / CI green, awaiting review | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review are green. | Await maintainer review; do not self-merge. |
-| Stigmer clipped-line layout audit | PR Updated / workflows `action_required`, awaiting maintainer approval | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) head [`21bc8b`](https://github.com/stigmer/stigmer/commit/21bc8b638a407caad0bfea57314fbd74cf66e34b) fixes the assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). The first 68-check run found that the fix also resolved a listed `story-in-product` break, so KIT-15 rejected the stale pending entry. Removed it as requested, merged current `origin/main`, and confirmed `layout-pending.json` parses. On the merged tree, the KIT-15 `story-in-product` test passes 1/1 and the reader audit suite passes 37/37. The six workflows on this head are `action_required` and have not started. | Maintainer approval is needed to start the six workflows at `21bc8b`. A follow-up comment was posted; do not send another until there is a response. Once they start, confirm results and re-approval; never self-merge. |
+| Stigmer clipped-line layout audit | Merged externally / evidence recorded | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) fixes assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). Captures a line's client height before ancestor clipping, computes leading spare room from the unclipped height, adds a font-robust scroll-clipping regression, and removes three stale pending exceptions including the `story-in-product` case found by CI. Red reproduced `top 6px from its border`; the KIT-15 scene test passes 1/1 and the reader audit suite 37/37 locally. Final diff: 3 files, 10 insertions, 9 deletions. | Approved by `whysosuresh` after the final `21bc8b` head and merged as `1c7920b` at `2026-12-29T10:21:29Z`; issue #4257 closed as completed. No further action requested. |
 | SNAGLINE bounded deduplicator cache (#1320) | PR Updated / review fix pushed, CI awaiting approval | Claimed [issue #1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) after reproducing 1,200 unique payloads leaving all 1,200 hashes in an unbounded `set`. [PR #1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) adds `max_entries=10_000` by default, FIFO oldest-insertion eviction, an explicit `None` opt-out, validation, and `changelog.d/1320.fixed.md`. Original commit `5be54ac`; review fix `9e5d190` serializes duplicate lookup/insertion/eviction/clear with a lock and strengthens the unbounded and concurrency tests. Focused tests, Ruff, format and mypy pass. | Await maintainer approval to run first-time contributor workflows and review; reply to Sourcery threads with review-fix evidence; do not self-merge. |
 | lexcore corpus docstrings (#64) | Merged externally / evidence recorded | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. An independent audit checked all 56 modules and 13,874 docstrings (13,106 visible-text, 768 containers) with zero structural mismatches. All six workflows, including Lean and `doc-gen4`, passed at `e8c57d9`. | Approved by `dipankar` and merged as `4ef1efd` at `2026-12-29T04:30:43Z`; issue #64 closed as completed. No further action requested. |
 | lexcore Lean RC canary (#81) | Merged externally / evidence recorded | [PR #174](https://github.com/esploro-group/lexcore/pull/174) implements assigned [issue #81](https://github.com/esploro-group/lexcore/issues/81). Adds the weekly/manual read-only `Lean RC canary` workflow, numeric `-rcN` selector script and tests, and docs/changelog entries. It selects the newest prerelease newer than the stable pin, skips cleanly when none exists, and overwrites only the runner's `lean-toolchain`. Review follow-up `d95ddd4` scopes the automatic read-only `GH_TOKEN` to the release-lookup step only and adds a regression. Local full pytest: 333 passed, 1 skipped; Ruff and actionlint pass. All five GitHub CI checks passed at `d95ddd4`, including Lean. | Approved by `dipankar` and merged as `2fc6ed0` at `2026-12-29T05:56:46Z`; issue #81 closed as completed. The workflow is on `main`; a contributor token cannot trigger `workflow_dispatch` (admin rights required), so the first run will be the Monday schedule or a maintainer dispatch. |
 | lexcore dependency ADR and guard (#58) | Merged externally / evidence recorded | [PR #176](https://github.com/esploro-group/lexcore/pull/176) implements assigned [issue #58](https://github.com/esploro-group/lexcore/issues/58). Adds ADR 0001 describing the no-runtime-dependency position as current and revisitable, what it protects, and how CI enforces it; adds an ADR index, links the dependency policy, and records the change in the changelog. `tests/test_runtime_dependencies.py` reads only the root `lakefile.toml`, rejects bare/spaced/quoted `[[require]]` tables, ignores comments, and leaves nested tooling such as `docbuild/` exempt. Local full pytest, Ruff, format, verify, gen-lean and import checks pass; a temporary red-path worktree failed on the expected root line 13 after adding a dependency. | Approved by `dipankar` and merged as `96af54b` at `2026-12-29T06:29:25Z` after all five CI checks passed at `e3e86ee`; issue #58 closed as completed. No further action requested. |
 | lexcore independent kernel replay (#61) | Merged externally / evidence recorded | [PR #177](https://github.com/esploro-group/lexcore/pull/177) implements assigned [issue #61](https://github.com/esploro-group/lexcore/issues/61). Adds the `kernel-replay` job using pinned `lean-action@v1` with `--wfail`, axiom audit, `leanchecker`, and `nanoda` without `sorry`; a fail-closed guard requires `nanoda-status == SUCCESS`. It keeps `contents: read`, uses no secrets or AppArmor changes, and retains the existing Lean job. Review removed an unrelated Dependabot config and aligned the allow-list with `scripts/AuditAxioms.lean`. Local full pytest: 352 passed, 1 skipped; Ruff and actionlint pass. All six CI checks passed at `c442adf` and again on `main` at `f543a3b`, including the replay. | Approved by `dipankar` at `2026-12-29T07:36:19Z` and merged as `f543a3b` at `2026-12-29T07:36:22Z`; issue #61 closed as completed. No further action requested. |
-| lexcore nested lint package (#63) | Assigned / implementation in progress, no PR yet | Maintainer assigned [issue #63](https://github.com/esploro-group/lexcore/issues/63) after accepting the plan: add a nested `lint/` Lake package requiring `../` and Batteries with `lintDriver = "batteries/runLinter"` and a committed `nolints.json`; enable core `linter.missingDocs` for `Lexcore`; add CI that runs `lake lint` from `lint/` with `contents: read`, pinned actions and no secrets. The maintainer warned that `linter.missingDocs` interacts with the `--wfail` build, so flagged declarations must be documented or the option scoped. | Finish and verify the nested package and missing-docs fix, keep the root `lake-manifest.json` unchanged, push the contribution branch, and open a PR only after checks pass. |
-| leo-agent TUI selection windowing (#495) | PR Reviewed clean / CI green, awaiting merge | Claimed unassigned help-wanted [issue #495](https://github.com/shoaibyazdani/leo-agent/issues/495) after the maintainer welcomed the plan. [PR #503](https://github.com/shoaibyazdani/leo-agent/pull/503) replaces the completion menu's first-eight slice with `windowAround`, windows approval choices around `pending.selected` and batch jobs around `pending.jobCursor`, preserves absolute indices/labels for highlighting and Tab acceptance, and accounts for the bounded window in reserved height. Adds regression tests for completion selection past row eight and short-terminal choice/job windows. TUI `npm test` (86) and `npm run typecheck` pass; the full Linux Python matrix and all other CI checks pass at `95f7704`. Maintainer review requested no code changes, and the maintainer's Ready verdict at `2026-12-29T08:47:12Z` says the PR is ready to merge. | Wait for the maintainer merge; do not self-merge. |
+| lexcore nested lint package (#63) | Merged externally / evidence recorded | [PR #178](https://github.com/esploro-group/lexcore/pull/178) implements assigned [issue #63](https://github.com/esploro-group/lexcore/issues/63). Adds a nested Batteries `lint/` package pinned to v4.37.0 with a committed manifest and `lake lint` CI, enables core `linter.missingDocs` globally with explicit legacy-module exemptions after 429 existing findings, and records the 401-finding `docBlame` baseline in `lint/scripts/nolints.json`. Root `lakefile.toml` and root manifest remain dependency-free. Local `lake build --wfail`, cold `lake lint`, full pytest (356 passed, 1 skipped), Ruff, actionlint and axiom audit passed. | Approved by `dipankar` at `2026-12-29T11:17:17Z` and merged as `21c0ef1` at `2026-12-29T11:17:20Z`; issue #63 closed as completed. No further action requested. |
+| leo-agent TUI selection windowing (#495) | Merged externally / evidence recorded | [PR #503](https://github.com/shoaibyazdani/leo-agent/pull/503) fixes [issue #495](https://github.com/shoaibyazdani/leo-agent/issues/495). Replaces the completion menu's first-eight slice with the shared `windowAround` helper, windows approval choices around `pending.selected` and jobs around `pending.jobCursor`, preserves absolute indices/labels for highlighting and Tab acceptance, and bounds reserved panel height. Adds regression coverage for selection past row eight and three-row windows. TUI `npm test` (86) and typecheck passed; all four Linux CI checks were green. | Approved with the maintainer's Ready verdict at `2026-12-29T08:47:12Z` and merged by `shoaibyazdani` as `4e701b4` at `2026-12-29T09:01:48Z`; issue #495 closed as completed. No further action requested. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
 ### Screened out without submission
@@ -144,9 +156,7 @@ maps instead of splitting a string into letters.
 | Pull request | Issue | Evidence | Status |
 | --- | --- | --- | --- |
 | [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | Shares fixed-origin viewport setup across 15 drawing tests, adds the helper and horizontal-pan regression, and updates package dependencies and docs. Local affected typecheck/lint, core/plugin suites and 9 screenshot suites passed; GitHub CI is green. | Open, awaiting review; not counted as merged. |
-| [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | Preserves a clipped line's original height for the layout audit's leading calculation, adds the requested scroll-clipping regression with the 84px font-robust fixture, and removes three now-stale pending entries including the `story-in-product` case found by CI. Red failure reproduced with `top 6px from its border`; the KIT-15 scene test and all 37 reader-audit tests pass locally. | Open at `21bc8b`; all six workflows are `action_required` awaiting maintainer approval, so no new checks have started. A follow-up was posted; not counted as merged. |
 | [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | [#1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) | Bounds `EventDeduplicator` fingerprints to 10,000 by default with deterministic FIFO eviction, an explicit `None` opt-out, validated bounds, and locked `is_duplicate()`/`clear()` operations. Adds bounded-growth, concurrency, normalization-preservation and fragment coverage. Head `9e5d190` addresses all three Sourcery threads. | Open, first-time contributor workflows await maintainer approval; not counted as merged. |
-| [shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503) | [#495](https://github.com/shoaibyazdani/leo-agent/issues/495) | Windows the completion menu, approval choice list and approval batch-job list with the shared terminal-height-aware `windowAround` helper. Absolute indices remain in use for highlighting, labels and Tab acceptance; reserved panel height keeps the previous ten-row minimum. Adds regression tests for selection beyond the first eight rows and short-terminal choice/job windows. TUI `npm test` (86) and `npm run typecheck` pass; Linux CI `test`, `web-glass-chromium`, `windows-import`, and GitGuardian all pass at `95f7704`. | Open at `95f7704`, mergeable/clean; maintainer review and Ready verdict at `2026-12-29T08:47:12Z` say ready to merge with no changes requested; not counted as merged. |
 
 ### Verified external contributions
 
@@ -161,6 +171,9 @@ maps instead of splitting a string into letters.
 | [esploro-group/lexcore#176](https://github.com/esploro-group/lexcore/pull/176) | [#58](https://github.com/esploro-group/lexcore/issues/58) | `2026-12-29T06:29:25Z` by `@dipankar` | Approved and merged after all five CI checks passed at `e3e86ee`, including Lean. Adds ADR 0001, the ADR index, policy links and changelog entry, plus a root-lakefile dependency guard and tests that reject runtime `[[require]]` entries while exempting nested tooling packages. |
 | [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | `2026-12-29T07:13:35Z` by `@mitarthpathak` | Adds four config-level tests for security headers, Permissions-Policy, intended one-day caching, and the exact `Cache-Control` allow-list. Maintainer questions were answered with production `next start` evidence showing the five baseline headers on responses and `max-age=0` for WASM and word-model files. Repository `check` workflow green; Vercel team authorization was external. |
 | [esploro-group/lexcore#177](https://github.com/esploro-group/lexcore/pull/177) | [#61](https://github.com/esploro-group/lexcore/issues/61) | `2026-12-29T07:36:22Z` by `@dipankar` | Approved and merged after all six CI checks passed at `c442adf`. Adds an independent `kernel-replay` job with `--wfail`, `leanchecker`, `nanoda`, and axiom audit, plus a guard that fails if `nanoda-status` is not `SUCCESS`. Local full pytest 352 passed, 1 skipped; the first CI run exposed the required `Classical.choice` dependency, corrected to match `scripts/AuditAxioms.lean`. |
+| [shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503) | [#495](https://github.com/shoaibyazdani/leo-agent/issues/495) | `2026-12-29T09:01:48Z` by `@shoaibyazdani` | Merged at `95f7704` after maintainer review found no changes needed. Windows completion, approval-choice and batch-job selection with absolute indices preserved. TUI `npm test` (86) and typecheck passed; four Linux CI checks green. |
+| [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | `2026-12-29T10:21:29Z` by `@whysosuresh` | Approved and merged at final head `21bc8b`. Preserves each line's pre-clip height for leading calculation in the layout audit, adds the 84px-spacer scroll-clipping regression, and removes three stale `layout-pending.json` exceptions. Red failure and final KIT-15/37-reader runs recorded; the overall check set reported 79 successes, 60 skips, and 2 failures (`Visual Suite 1/4` screenshot comparisons and aggregate `Gate`). |
+| [esploro-group/lexcore#178](https://github.com/esploro-group/lexcore/pull/178) | [#63](https://github.com/esploro-group/lexcore/issues/63) | `2026-12-29T11:17:20Z` by `@dipankar` | Approved and merged after all eight CI checks passed at `575f0d1`. Adds nested Batteries lint package and CI job, global `linter.missingDocs` with 19 labeled legacy exemptions, and 401-entry `docBlame` baseline. Local `lake build --wfail` and cold `lake lint` passed; full pytest 356 passed, 1 skipped. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
@@ -185,6 +198,18 @@ proof, and maintainer review.
 The [Lexcore kernel-replay case study](docs/case-studies/lexcore-61.md)
 records the independent replay design, the fail-closed nanoda guard, the
 Classical.choice allow-list correction, and merge evidence.
+
+The [Lexcore lint-policy case study](docs/case-studies/lexcore-63.md)
+records the nested Batteries package, scoped missingDocs exemptions, bounded
+linter baseline, and CI integration.
+
+The [leo-agent selection-windowing case study](docs/case-studies/leo-agent-495.md)
+records the TUI off-screen selection bug, bounded window helper, regression
+tests, and merged Linux CI evidence.
+
+The [Stigmer clipped-line layout case study](docs/case-studies/stigmer-4257.md)
+records the overflow-clipping measurement error, font-robust regression,
+stale-exception cleanup, and maintainer approvals.
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
