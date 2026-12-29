@@ -34,6 +34,9 @@ evidence and must not receive new contributions. The per-repository GraphQL
 breakdown used to subtract them is discarded before state is written, so only
 adjusted totals are persisted.
 
+The exclusion identifies the GitHub account named in the owner's instruction.
+Do not infer that a similarly spelled login is the same account.
+
 ## Owner README policy
 
 The original animated Vice-City profile README is owner-controlled. Automation

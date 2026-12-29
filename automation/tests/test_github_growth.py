@@ -228,6 +228,7 @@ class ExclusionPolicyTests(unittest.TestCase):
     def test_excluded_owner_is_recognized_case_insensitively(self) -> None:
         self.assertTrue(is_excluded_repository("dev25bansal-ops/OrbitDeck"))
         self.assertTrue(is_excluded_repository("DEV25BANSAL-OPS/another-repo"))
+        self.assertFalse(is_excluded_repository("devbansal25ops/OrbitDeck"))
         self.assertFalse(is_excluded_repository("humoge7502/q-trust"))
         self.assertFalse(is_excluded_repository(""))
 
