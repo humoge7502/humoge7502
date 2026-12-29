@@ -1,7 +1,7 @@
 # Contribution Tracker
 
 > Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
-> **2026-12-28** · Latest PR totals refreshed **2026-12-29** · Scope:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-29 17:13 UTC** · Scope:
 > owner-authenticated GitHub API data with owner-excluded accounts omitted
 > from every count.
 >
@@ -13,23 +13,23 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 219 | GitHub issue search, all states, 2026-12-29 17:06 UTC |
-| Merged authored pull requests | 160 | 145 in owned repositories; 15 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`) |
-| Open authored pull requests | 39 | GitHub issue search, all states, 2026-12-29 17:06 UTC |
-| Closed without merge | 20 | GitHub issue search, 2026-12-29 17:06 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
-| Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
+| Authored pull requests | 220 | GitHub issue search, all states, 2026-12-29 17:13 UTC |
+| Merged authored pull requests | 161 | 146 in owned repositories; 15 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`) |
+| Open authored pull requests | 39 | GitHub issue search, all states, 2026-12-29 17:13 UTC |
+| Closed without merge | 20 | GitHub issue search, 2026-12-29 17:13 UTC; includes 1 closed external PR in `veorq/awesome-post-quantum` |
+| Pull-request reviews contributed | 31 | Automated snapshot, 2026-12-29 17:13 UTC |
 | Issues authored | 3 | All 3 closed |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
-| Assigned open issues | 1 | `humoge7502/q-trust#227` |
-| Contributions in the last year | 570 | GraphQL calendar adjusted to remove 22 excluded-account contributions, 2026-12-28 18:34 UTC |
-| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-28 18:34 UTC |
+| Assigned open issues | 2 | Automated snapshot, 2026-12-29 17:13 UTC |
+| Contributions in the last year | 559 | GraphQL calendar adjusted to remove 25 excluded-account contributions, 2026-12-29 17:13 UTC |
+| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-29 17:13 UTC |
 
 **Exclusion policy:** at the owner's instruction, repositories owned by excluded
 accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 160 tracked merged pull requests, 145 are in repositories owned by this
+Of the 161 tracked merged pull requests, 146 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
 fifteen tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
@@ -49,7 +49,7 @@ the three BondFoundry fixes,
 [esploro-group/lexcore#180](https://github.com/esploro-group/lexcore/pull/180),
 and [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181).
 
-The latest verified increment is the external
+The latest verified external increment is
 [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181),
 approved by maintainer `dipankar` at `2026-12-29T17:01:47Z` and merged at
 `2026-12-29T17:01:50Z` as `d9d8c51` after all seven CI checks passed. It adds
@@ -58,6 +58,15 @@ the authoritative eCFR versioner XML comparison for the 938 provisions in the
 edition difference (`17 CFR 40.11`'s root, 2026-12-03 versus 2026-12-09) is
 reported separately. [Issue #78](https://github.com/esploro-group/lexcore/issues/78)
 closed as completed.
+
+The newest merged PR overall is the owned
+[q-trust#406](https://github.com/humoge7502/q-trust/pull/406), merged at
+`2026-12-29T17:07:50Z`. Other owned merges on the same day were
+[q-trust#394](https://github.com/humoge7502/q-trust/pull/394),
+[#403](https://github.com/humoge7502/q-trust/pull/403),
+[#390](https://github.com/humoge7502/q-trust/pull/390),
+[#345](https://github.com/humoge7502/q-trust/pull/345), and
+[#344](https://github.com/humoge7502/q-trust/pull/344).
 
 Immediately before it, the external
 [esploro-group/lexcore#180](https://github.com/esploro-group/lexcore/pull/180)

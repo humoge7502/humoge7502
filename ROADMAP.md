@@ -28,7 +28,7 @@
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **160 tracked merged authored pull requests**: 145 in owned repositories and
+- **161 tracked merged authored pull requests**: 146 in owned repositories and
   15 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
@@ -38,21 +38,20 @@
   `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`,
   `stigmer/stigmer#4269`).
   Recent owned merges include
-  [q-trust#396](https://github.com/humoge7502/q-trust/pull/396),
-  [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
-  [#341](https://github.com/humoge7502/q-trust/pull/341),
-  [#339](https://github.com/humoge7502/q-trust/pull/339),
-  [#338](https://github.com/humoge7502/q-trust/pull/338),
-  [#303](https://github.com/humoge7502/q-trust/pull/303),
-  [#316](https://github.com/humoge7502/q-trust/pull/316), and the stacked
-  [#367](https://github.com/humoge7502/q-trust/pull/367).
+  [q-trust#406](https://github.com/humoge7502/q-trust/pull/406),
+  [#394](https://github.com/humoge7502/q-trust/pull/394),
+  [#403](https://github.com/humoge7502/q-trust/pull/403),
+  [#390](https://github.com/humoge7502/q-trust/pull/390),
+  [#345](https://github.com/humoge7502/q-trust/pull/345), and
+  [#344](https://github.com/humoge7502/q-trust/pull/344).
 - **2 external pull requests open for review**:
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests.
   [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310)
   adds the account's talent-directory page; its validation check currently reports
   failure. Neither is counted as merged until its maintainer merges it.
-- **1 observed star** across all public repositories; 4 forks on q-trust.
+- **2 observed stars** across all public repositories (best repository: 1);
+  4 forks on q-trust.
 - **0 accepted discussion answers** in the latest automated search.
 - **1 researched discussion reply is pending acceptance**:
   [CycloneDX/cyclonedx-dotnet#1124](https://github.com/CycloneDX/cyclonedx-dotnet/discussions/1124#discussioncomment-20759506).
@@ -117,7 +116,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 135 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 889 away | Sustain real external contribution. Do not manufacture 889 PRs. |
+| Pull Shark | Silver `x3`; 161 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 863 away | Sustain real external contribution. Do not manufacture 863 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |
