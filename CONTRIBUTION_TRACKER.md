@@ -154,6 +154,12 @@ maps instead of splitting a string into letters.
 | [esploro-group/bondfoundry#290](https://github.com/esploro-group/bondfoundry/issues/290) | Withdrawn without a PR after the maintainer noted this account's existing open claim on #292 and asked that good-first issues be left for newer contributors after three merged pull requests. The local scratch patch was discarded so no duplicate claim remains. |
 | [esploro-group/regllm#165](https://github.com/esploro-group/regllm/issues/165) | Not claimed. The law.go.kr Open API registration requires Korean mobile identity verification or i-PIN; the maintainer confirmed there is no project-approved `OC`, that fixtures must be recorded from the real API, and that invented fixtures are not acceptable. The previously interested contributor was unassigned for that reason. No implementation or PR was attempted. |
 
+### Closed external pull requests
+
+| Pull request | Issue | Outcome |
+| --- | --- | --- |
+| [esploro-group/bondfoundry#329](https://github.com/esploro-group/bondfoundry/pull/329) | [#322](https://github.com/esploro-group/bondfoundry/issues/322) | Closed by maintainer `dipankar` without merge. The issue was reserved for contributors with two or fewer merged pull requests and already had open PR #323; the maintainer asked this account to leave it and focus on lexcore #78. Not counted as merged. |
+
 ### External pull requests open
 
 | Pull request | Issue | Evidence | Status |
