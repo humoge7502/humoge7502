@@ -1,6 +1,6 @@
 # Roadmap
 
-> Last reviewed: **2026-12-28** · Next scheduled re-verification: daily and
+> Last reviewed: **2026-12-29** · Next scheduled re-verification: daily and
 > weekly GitHub Actions
 
 ## Current position
@@ -11,12 +11,15 @@
 - **2 verified external repositories with merged contributions**:
   [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69)
   and
-  [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291),
+  [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
+  and
+  [esploro-group/bondfoundry#293](https://github.com/esploro-group/bondfoundry/pull/293),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **141 tracked merged authored pull requests**: 139 in owned repositories and
-  2 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`).
+- **142 tracked merged authored pull requests**: 139 in owned repositories and
+  3 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+  `esploro-group/bondfoundry#293`).
   Recent owned merges include
   [q-trust#352](https://github.com/humoge7502/q-trust/pull/352),
   [#341](https://github.com/humoge7502/q-trust/pull/341),
