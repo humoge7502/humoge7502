@@ -12,9 +12,9 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 190 | GitHub issue search, all states, 2026-12-28 20:50 UTC |
+| Authored pull requests | 192 | GitHub issue search, all states, 2026-12-29 02:00 UTC |
 | Merged authored pull requests | 140 | 139 in owned repositories; 1 external (`fournarin/claymation#69`) |
-| Open authored pull requests | 35 | GitHub issue search, 2026-12-28 21:45 UTC |
+| Open authored pull requests | 37 | GitHub issue search, 2026-12-29 02:00 UTC |
 | Closed without merge | 15 | Includes 1 closed external PR in `veorq/awesome-post-quantum` |
 | Pull-request reviews contributed | 21 | Search API `reviewed-by`; GraphQL reports 19 review contributions |
 | Issues authored | 3 | All 3 closed |
@@ -61,6 +61,7 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | PR Submitted / review | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 51 lines of tests. Three targeted tests and `npm run check` (209 tests plus production build) passed locally. | Awaiting human review; the Vercel deploy check needs team authorization and CodeRabbit skipped automatically. |
 | 8f4e viewport fixture tests | PR Submitted / CI green, awaiting review | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review are green. | Await maintainer review; do not self-merge. |
+| bondfoundry zero-rate regression | PR Submitted / review | [PR #291](https://github.com/esploro-group/bondfoundry/pull/291) fixes [issue #285](https://github.com/esploro-group/bondfoundry/issues/285) so `Decimal(0)` is preserved while `None` still uses the default rate, rejects non-finite values with 422, and adds regression tests. Local unit/API run: 315 passed, 4 skipped; Ruff passed. | Await maintainer review; do not self-merge. |
 | Stigmer clipped-line layout audit | PR Updated / CI rerun, re-approval pending | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) head [`21bc8b`](https://github.com/stigmer/stigmer/commit/21bc8b638a407caad0bfea57314fbd74cf66e34b) fixes the assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). The first 68-check run found that the fix also resolved a listed `story-in-product` break, so KIT-15 rejected the stale pending entry. Removed it as requested, merged current `origin/main`, and confirmed `layout-pending.json` parses. On the merged tree, the KIT-15 `story-in-product` test passes 1/1 and the reader audit suite passes 37/37. | Wait for CI on the new head and maintainer re-approval; do not self-merge. |
 | External contribution discovery | Discovered | Weekly automated screen below | Verify issue status, assignment, linked PRs, and contribution guide before implementation. |
 
@@ -72,6 +73,7 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 | [p2r3/convert#848](https://github.com/p2r3/convert/issues/848) | Stopped before editing. The repository's README AI Usage Policy forbids agents creating PRs without human oversight, forbids LLM-written PR descriptions, and requires the human contributor to understand and manually review the diff. |
 | [glowfin-dev/Glowfin#220](https://github.com/glowfin-dev/Glowfin/issues/220) | Another contributor assigned the issue to themselves in a comment and a closing pull request was already linked. Skipped before editing to avoid duplicate work. |
 | [open-telemetry/opentelemetry-kotlin#1939](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1939) | Not started: the repository requires every commit author to have signed the OpenTelemetry CLA and requires operator review of generated code before commit. No merged OpenTelemetry PR evidence was found for this account, so CLA status is unconfirmed and no issue claim, edit, or push was made. |
+| [apache/incubator-xtable#1034](https://github.com/apache/incubator-xtable/issues/1034) | Became unavailable: the issue now has five comments and competing pull requests #1035 and #1057 are open (#1056 is closed). Dropped before claiming or editing to avoid duplicate work. |
 
 ### External pull requests in review
 
@@ -79,6 +81,7 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 | --- | --- | --- | --- |
 | [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121) | [#120](https://github.com/mitarthpathak/yap-render/issues/120) | Adds security-header and model-cache regression tests. `npm run check` (209 tests plus production build) passed locally. | Open, awaiting review; not counted as merged. |
 | [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790) | [#1786](https://github.com/8f4e/8f4e/issues/1786) | Shares fixed-origin viewport setup across 15 drawing tests, adds the helper and horizontal-pan regression, and updates package dependencies and docs. Local affected typecheck/lint, core/plugin suites and 9 screenshot suites passed; GitHub CI is green. | Open, awaiting review; not counted as merged. |
+| [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291) | [#285](https://github.com/esploro-group/bondfoundry/issues/285) | Preserves a zero mock-curve base rate, keeps the default for unspecified rates, rejects NaN/infinite values with 422, and adds regression coverage plus a changelog entry. Local focused tests 30 passed; broader unit/API run 315 passed, 4 skipped; Ruff passed. | Open, awaiting review; not counted as merged. |
 | [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269) | [#4257](https://github.com/stigmer/stigmer/issues/4257) | Preserves a clipped line's original height for the layout audit's leading calculation, adds the requested scroll-clipping regression with the 84px font-robust fixture, and removes three now-stale pending entries including the `story-in-product` case found by CI. Red failure reproduced with `top 6px from its border`; the KIT-15 scene test and all 37 reader-audit tests pass locally. | Open, mergeable, updated at `21bc8b`; CI rerunning and maintainer re-approval pending. Not counted as merged. |
 
 ### Verified external contributions
