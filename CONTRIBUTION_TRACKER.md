@@ -98,6 +98,10 @@ The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
 confirmation.
 
+The [BondFoundry zero-rate case study](docs/case-studies/bondfoundry-285.md)
+records the API boundary bug, finite-value validation, test matrix, upstream
+integration, and maintainer approval.
+
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
 
