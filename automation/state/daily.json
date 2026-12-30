@@ -1,6 +1,6 @@
 {
   "account": "humoge7502",
-  "checked_at": "2026-12-29T08:28:13Z",
+  "checked_at": "2026-12-30T07:56:21Z",
   "failing_workflows": [
     {
       "branch": "master",
@@ -18,55 +18,14 @@
           "author": "dipankar",
           "labels": [
             "enhancement",
-            "ecosystem",
-            "track: reg-as-code"
-          ],
-          "number": 63,
-          "repository": "esploro-group/lexcore",
-          "title": "Nested lint/ package with Batteries runLinter, and linter.missingDocs",
-          "updated_at": "2026-12-29T08:01:09Z",
-          "url": "https://github.com/esploro-group/lexcore/issues/63"
-        },
-        {
-          "author": "WingedGuardian",
-          "labels": [
             "help wanted",
-            "area:autonomy",
-            "kind:defect",
-            "source:review",
-            "priority:normal"
+            "track: trading-ops"
           ],
-          "number": 6204,
-          "repository": "WingedGuardian/GENesis-AGI",
-          "title": "Sessions-budget warning spends its hour cooldown before the database write, so one failed write hides it for up to an hour",
-          "updated_at": "2026-12-28T21:07:52Z",
-          "url": "https://github.com/WingedGuardian/GENesis-AGI/issues/6204"
-        },
-        {
-          "author": "whysosuresh",
-          "labels": [
-            "bug",
-            "good first issue",
-            "component: tooling"
-          ],
-          "number": 4257,
-          "repository": "stigmer/stigmer",
-          "title": "The layout audit says a line sits too close to its box's top when a scroll area cuts it",
-          "updated_at": "2026-12-28T19:39:16Z",
-          "url": "https://github.com/stigmer/stigmer/issues/4257"
-        },
-        {
-          "author": "petrina53",
-          "labels": [
-            "help wanted",
-            "good first issue",
-            "easy"
-          ],
-          "number": 1786,
-          "repository": "8f4e/8f4e",
-          "title": "Share fixed-origin viewport fixtures and test horizontal panning across font changes",
-          "updated_at": "2026-12-28T19:35:33Z",
-          "url": "https://github.com/8f4e/8f4e/issues/1786"
+          "number": 332,
+          "repository": "esploro-group/bondfoundry",
+          "title": "Web UI: migrate to vite 8, Tailwind 4, pinia 4, vue-router 5 and marked 18 (unblocks six Dependabot PRs)",
+          "updated_at": "2026-12-30T07:25:48Z",
+          "url": "https://github.com/esploro-group/bondfoundry/issues/332"
         },
         {
           "author": "Gracy769",
@@ -74,31 +33,51 @@
           "number": 227,
           "repository": "humoge7502/q-trust",
           "title": "Backend security, correctness and production-readiness audit (v2)",
-          "updated_at": "2026-12-27T13:05:31Z",
+          "updated_at": "2026-12-30T03:56:41Z",
           "url": "https://github.com/humoge7502/q-trust/issues/227"
+        },
+        {
+          "author": "petrina53",
+          "labels": [
+            "editor"
+          ],
+          "number": 1513,
+          "repository": "8f4e/8f4e",
+          "title": "Distinguish blocked touches from widget gestures during navigation glides",
+          "updated_at": "2026-12-29T22:30:31Z",
+          "url": "https://github.com/8f4e/8f4e/issues/1513"
         }
       ],
-      "total_count": 5
+      "total_count": 3
     },
     "authored_open_prs": {
       "items": [
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 405,
-          "repository": "humoge7502/q-trust",
-          "title": "chore(deps): enable Dependabot coverage for first-party manifests",
-          "updated_at": "2026-12-29T08:26:38Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/405"
+          "number": 129,
+          "repository": "mitarthpathak/yap-render",
+          "title": "feat: remember the chosen signing speed",
+          "updated_at": "2026-12-30T07:22:46Z",
+          "url": "https://github.com/mitarthpathak/yap-render/pull/129"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 394,
+          "number": 4341,
+          "repository": "stigmer/stigmer",
+          "title": "fix(visual): read a control's lines once, and note the wrapper limit",
+          "updated_at": "2026-12-30T07:21:38Z",
+          "url": "https://github.com/stigmer/stigmer/pull/4341"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 385,
           "repository": "humoge7502/q-trust",
-          "title": "docs: add PR remediation audit, evidence and quality-gate reports",
-          "updated_at": "2026-12-29T08:22:13Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/394"
+          "title": "fix(backend): add leased indexer failover and cluster readiness (QT-58)",
+          "updated_at": "2026-12-30T07:18:57Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/385"
         },
         {
           "author": "humoge7502",
@@ -106,62 +85,35 @@
           "number": 378,
           "repository": "humoge7502/q-trust",
           "title": "fix(backend): schedule evidence anchoring and verify historical anchors (QT-59)",
-          "updated_at": "2026-12-29T08:22:11Z",
+          "updated_at": "2026-12-30T07:16:27Z",
           "url": "https://github.com/humoge7502/q-trust/pull/378"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 503,
-          "repository": "shoaibyazdani/leo-agent",
-          "title": "fix(tui): keep selected menu rows in view",
-          "updated_at": "2026-12-29T08:21:01Z",
-          "url": "https://github.com/shoaibyazdani/leo-agent/pull/503"
+          "number": 386,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): bound relayer queue and reconcile spend (QT-69)",
+          "updated_at": "2026-12-30T07:16:17Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/386"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 399,
+          "number": 392,
           "repository": "humoge7502/q-trust",
-          "title": "fix(billing): reconcile Stripe lifecycle and secure internal webhooks (QT-65)",
-          "updated_at": "2026-12-29T08:14:15Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/399"
+          "title": "fix(backend): reconstruct canonical read-model rows after reorgs (QT-57)",
+          "updated_at": "2026-12-30T07:16:09Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/392"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 403,
+          "number": 395,
           "repository": "humoge7502/q-trust",
-          "title": "fix(ml-inference): upgrade FastAPI and Starlette security stack",
-          "updated_at": "2026-12-29T08:09:43Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/403"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 388,
-          "repository": "humoge7502/q-trust",
-          "title": "docs: add complete Q-Trust remediation report",
-          "updated_at": "2026-12-29T08:09:40Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/388"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 397,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): complete enterprise invitation and account recovery lifecycle (QT-86)",
-          "updated_at": "2026-12-29T08:09:38Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/397"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 393,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(security): harden webhook secrets, destinations, and per-org storage (QT-83)",
-          "updated_at": "2026-12-29T08:08:02Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/393"
+          "title": "chore(backend): enable type-aware lint and OpenAPI drift validation (QT-93)",
+          "updated_at": "2026-12-30T07:15:59Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/395"
         },
         {
           "author": "humoge7502",
@@ -169,80 +121,62 @@
           "number": 398,
           "repository": "humoge7502/q-trust",
           "title": "fix(indexer): dead-letter poison events and bound confirmations/fan-out (QT-84)",
-          "updated_at": "2026-12-29T07:59:32Z",
+          "updated_at": "2026-12-30T07:15:44Z",
           "url": "https://github.com/humoge7502/q-trust/pull/398"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 387,
+          "number": 379,
           "repository": "humoge7502/q-trust",
-          "title": "fix(backend): move CPU-intensive PQC and auth work off the event loop (QT-61)",
-          "updated_at": "2026-12-29T07:52:21Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/387"
+          "title": "fix(backend): bound RPC read fan-out and expose index freshness (QT-75)",
+          "updated_at": "2026-12-30T07:15:33Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/379"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 343,
+          "number": 369,
           "repository": "humoge7502/q-trust",
-          "title": "fix(backend): persist security events durably for refused credentials (QT-91)",
-          "updated_at": "2026-12-29T07:49:14Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/343"
+          "title": "fix(backend): gate indexer fallback on readiness and surface RPC failures (QT-102)",
+          "updated_at": "2026-12-30T07:13:51Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/369"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 1,
-          "repository": "humoge7502/MediSaathi",
-          "title": "MediSaathi global platform: SEC-001 auth enforcement, clinical governance and company blueprint",
-          "updated_at": "2026-12-29T07:48:14Z",
-          "url": "https://github.com/humoge7502/MediSaathi/pull/1"
+          "number": 413,
+          "repository": "humoge7502/q-trust",
+          "title": "test(backend): isolate evidence ledger files across test runs",
+          "updated_at": "2026-12-30T07:10:41Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/413"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 321,
+          "number": 412,
           "repository": "humoge7502/q-trust",
-          "title": "fix(backend): canonicalize audit metadata so the hash chain survives JSONB (QT-53)",
-          "updated_at": "2026-12-29T07:47:50Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/321"
+          "title": "docs(remediation): add final engineering report and refresh tracker snapshot",
+          "updated_at": "2026-12-30T07:10:28Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/412"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 354,
+          "number": 376,
           "repository": "humoge7502/q-trust",
-          "title": "fix(backend): make webhook outbox leased, fresh and signed (QT-56)",
-          "updated_at": "2026-12-29T07:41:32Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/354"
+          "title": "fix(backend): make checkout idempotent and reconcile provider subscriptions (QT-99)",
+          "updated_at": "2026-12-30T07:06:25Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/376"
         },
         {
           "author": "humoge7502",
           "labels": [],
-          "number": 333,
+          "number": 389,
           "repository": "humoge7502/q-trust",
-          "title": "docs(audit): add master remediation tracker and evidence log",
-          "updated_at": "2026-12-29T07:39:27Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/333"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 371,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): keep webhook subscriptions durable through Redis outages (QT-103)",
-          "updated_at": "2026-12-29T07:39:24Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/371"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 345,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): hash the extracted repo tree for the evidence digest (QT-92)",
-          "updated_at": "2026-12-29T07:38:24Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/345"
+          "title": "fix(backend): bound evidence payloads, quotas and verification (QT-60)",
+          "updated_at": "2026-12-30T07:03:25Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/389"
         },
         {
           "author": "humoge7502",
@@ -250,8 +184,161 @@
           "number": 373,
           "repository": "humoge7502/q-trust",
           "title": "fix(backend): enforce tenant isolation in normalized hydration (QT-98)",
-          "updated_at": "2026-12-29T06:32:44Z",
+          "updated_at": "2026-12-30T07:03:17Z",
           "url": "https://github.com/humoge7502/q-trust/pull/373"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 321,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): canonicalize audit metadata so the hash chain survives JSONB (QT-53)",
+          "updated_at": "2026-12-30T06:56:35Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/321"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 340,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): make scan-history appends idempotent per operation (QT-105)",
+          "updated_at": "2026-12-30T06:56:30Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/340"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 343,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): persist security events durably for refused credentials (QT-91)",
+          "updated_at": "2026-12-30T06:56:26Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/343"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 346,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): separate purpose peppers and stop caching plaintext credentials (QT-90)",
+          "updated_at": "2026-12-30T06:56:23Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/346"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 354,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): make webhook outbox leased, fresh and signed (QT-56)",
+          "updated_at": "2026-12-30T06:56:19Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/354"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 355,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): guard and meter hosted scanner proxy before forwarding (QT-80)",
+          "updated_at": "2026-12-30T06:56:14Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/355"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 358,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): validate contract addresses and RPC chain identity (QT-74)",
+          "updated_at": "2026-12-30T06:56:10Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/358"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 360,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): bind access tokens to refresh families (QT-108)",
+          "updated_at": "2026-12-30T06:56:06Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/360"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 363,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): enforce tenant API-key scopes, expiry and quotas (QT-72)",
+          "updated_at": "2026-12-30T06:56:02Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/363"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 368,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): require explicit local development opt-in (QT-63)",
+          "updated_at": "2026-12-30T06:55:59Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/368"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 370,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): make rate limiting identity-aware and fail closed (QT-73)",
+          "updated_at": "2026-12-30T06:55:51Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/370"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 381,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): isolate tenant KMS keys and persist wrapped rotation state (QT-64)",
+          "updated_at": "2026-12-30T06:55:42Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/381"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 382,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): commit billing webhook inbox atomically (QT-100)",
+          "updated_at": "2026-12-30T06:55:35Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/382"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 387,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): move CPU-intensive PQC and auth work off the event loop (QT-61)",
+          "updated_at": "2026-12-30T06:55:24Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/387"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 393,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(security): harden webhook secrets, destinations, and per-org storage (QT-83)",
+          "updated_at": "2026-12-30T06:55:16Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/393"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 397,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(backend): complete enterprise invitation and account recovery lifecycle (QT-86)",
+          "updated_at": "2026-12-30T06:55:09Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/397"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 399,
+          "repository": "humoge7502/q-trust",
+          "title": "fix(billing): reconcile Stripe lifecycle and secure internal webhooks (QT-65)",
+          "updated_at": "2026-12-30T06:55:01Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/399"
         },
         {
           "author": "humoge7502",
@@ -259,8 +346,65 @@
           "number": 402,
           "repository": "humoge7502/q-trust",
           "title": "fix(backend): bound tenant persistence work (QT-48)",
-          "updated_at": "2026-12-29T06:20:48Z",
+          "updated_at": "2026-12-30T06:54:56Z",
           "url": "https://github.com/humoge7502/q-trust/pull/402"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 6247,
+          "repository": "WingedGuardian/GENesis-AGI",
+          "title": "fix(recon): reap gh subprocess on cancellation",
+          "updated_at": "2026-12-30T06:54:32Z",
+          "url": "https://github.com/WingedGuardian/GENesis-AGI/pull/6247"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 2814,
+          "repository": "open-quantum-safe/liboqs",
+          "title": "BIKE: use vector Karatsuba helpers only with a PCLMUL/VPCLMUL base",
+          "updated_at": "2026-12-30T06:46:08Z",
+          "url": "https://github.com/open-quantum-safe/liboqs/pull/2814"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 26,
+          "repository": "humoge7502/Nexus",
+          "title": "docs: add Sagitta transformation engineering plan",
+          "updated_at": "2026-12-30T06:21:34Z",
+          "url": "https://github.com/humoge7502/Nexus/pull/26"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 25,
+          "repository": "humoge7502/Nexus",
+          "title": "Give the NEXUS home dashboard a branded editorial masthead",
+          "updated_at": "2026-12-30T06:19:44Z",
+          "url": "https://github.com/humoge7502/Nexus/pull/25"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [
+            "editor",
+            "contributor"
+          ],
+          "number": 1792,
+          "repository": "8f4e/8f4e",
+          "title": "fix(editor): reject glide-blocked touches without a claim",
+          "updated_at": "2026-12-30T04:41:55Z",
+          "url": "https://github.com/8f4e/8f4e/pull/1792"
+        },
+        {
+          "author": "humoge7502",
+          "labels": [],
+          "number": 1,
+          "repository": "humoge7502/MediSaathi",
+          "title": "MediSaathi global platform: SEC-001 auth enforcement, clinical governance and company blueprint",
+          "updated_at": "2026-12-30T04:39:31Z",
+          "url": "https://github.com/humoge7502/MediSaathi/pull/1"
         },
         {
           "author": "humoge7502",
@@ -275,249 +419,23 @@
           "title": "fix(dedup): bound fingerprint cache growth",
           "updated_at": "2026-12-29T06:11:00Z",
           "url": "https://github.com/Under-Research-Labs/SNAGLINE/pull/1328"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 395,
-          "repository": "humoge7502/q-trust",
-          "title": "chore(backend): enable type-aware lint and OpenAPI drift validation (QT-93)",
-          "updated_at": "2026-12-29T06:10:09Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/395"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 392,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): reconstruct canonical read-model rows after reorgs (QT-57)",
-          "updated_at": "2026-12-29T06:09:54Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/392"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 390,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(deps): bump node-forge for demo-estate advisories",
-          "updated_at": "2026-12-29T06:09:50Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/390"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 389,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): bound evidence payloads, quotas and verification (QT-60)",
-          "updated_at": "2026-12-29T06:09:45Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/389"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 385,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): add leased indexer failover and cluster readiness (QT-58)",
-          "updated_at": "2026-12-29T06:09:37Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/385"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 355,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): guard and meter hosted scanner proxy before forwarding (QT-80)",
-          "updated_at": "2026-12-29T05:52:03Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/355"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 360,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): bind access tokens to refresh families (QT-108)",
-          "updated_at": "2026-12-29T05:52:01Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/360"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 346,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): separate purpose peppers and stop caching plaintext credentials (QT-90)",
-          "updated_at": "2026-12-29T05:46:22Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/346"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 386,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): bound relayer queue and reconcile spend (QT-69)",
-          "updated_at": "2026-12-29T05:36:50Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/386"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 368,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): require explicit local development opt-in (QT-63)",
-          "updated_at": "2026-12-29T05:33:56Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/368"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 376,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): make checkout idempotent and reconcile provider subscriptions (QT-99)",
-          "updated_at": "2026-12-29T04:52:16Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/376"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 344,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(certification): require trusted issuers and sign evidence coverage (QT-66, QT-107)",
-          "updated_at": "2026-12-29T04:36:59Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/344"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 382,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): commit billing webhook inbox atomically (QT-100)",
-          "updated_at": "2026-12-29T04:27:00Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/382"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 363,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): enforce tenant API-key scopes, expiry and quotas (QT-72)",
-          "updated_at": "2026-12-29T03:34:59Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/363"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 379,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): bound RPC read fan-out and expose index freshness (QT-75)",
-          "updated_at": "2026-12-29T03:30:16Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/379"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [
-            "editor",
-            "contributor"
-          ],
-          "number": 1790,
-          "repository": "8f4e/8f4e",
-          "title": "test(editor): share fixed-origin viewport fixtures",
-          "updated_at": "2026-12-29T03:11:54Z",
-          "url": "https://github.com/8f4e/8f4e/pull/1790"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 369,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): gate indexer fallback on readiness and surface RPC failures (QT-102)",
-          "updated_at": "2026-12-29T02:16:08Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/369"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 340,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): make scan-history appends idempotent per operation (QT-105)",
-          "updated_at": "2026-12-29T02:16:06Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/340"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 4269,
-          "repository": "stigmer/stigmer",
-          "title": "fix(visual): keep line leading when overflow clips text",
-          "updated_at": "2026-12-29T01:53:58Z",
-          "url": "https://github.com/stigmer/stigmer/pull/4269"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 381,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): isolate tenant KMS keys and persist wrapped rotation state (QT-64)",
-          "updated_at": "2026-12-29T01:52:24Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/381"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 349,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(ops): use /health for container liveness and cache readiness probes (QT-77)",
-          "updated_at": "2026-12-28T21:55:04Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/349"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 370,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): make rate limiting identity-aware and fail closed (QT-73)",
-          "updated_at": "2026-12-28T21:45:35Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/370"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 358,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): validate contract addresses and RPC chain identity (QT-74)",
-          "updated_at": "2026-12-28T21:39:55Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/358"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 377,
-          "repository": "humoge7502/q-trust",
-          "title": "fix(backend): add versioned boot-time Postgres migration runner (QT-85)",
-          "updated_at": "2026-12-28T21:39:13Z",
-          "url": "https://github.com/humoge7502/q-trust/pull/377"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 26,
-          "repository": "humoge7502/Nexus",
-          "title": "docs: add Sagitta transformation engineering plan",
-          "updated_at": "2026-11-07T17:25:51Z",
-          "url": "https://github.com/humoge7502/Nexus/pull/26"
-        },
-        {
-          "author": "humoge7502",
-          "labels": [],
-          "number": 25,
-          "repository": "humoge7502/Nexus",
-          "title": "Give the NEXUS home dashboard a branded editorial masthead",
-          "updated_at": "2026-11-03T18:23:30Z",
-          "url": "https://github.com/humoge7502/Nexus/pull/25"
         }
       ],
-      "total_count": 47
+      "total_count": 40
     },
     "review_requested_prs": {
       "items": [
+        {
+          "author": "dependabot[bot]",
+          "labels": [
+            "dependencies"
+          ],
+          "number": 414,
+          "repository": "humoge7502/q-trust",
+          "title": "chore(deps): bump minimatch from 11.0.13 to 11.0.31 in /backend",
+          "updated_at": "2026-12-30T07:15:38Z",
+          "url": "https://github.com/humoge7502/q-trust/pull/414"
+        },
         {
           "author": "dependabot[bot]",
           "labels": [
@@ -627,7 +545,7 @@
           "url": "https://github.com/humoge7502/VoltHub-CSMS/pull/30"
         }
       ],
-      "total_count": 9
+      "total_count": 10
     }
   },
   "schema_version": 1,
