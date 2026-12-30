@@ -17,6 +17,8 @@
   [#345](https://github.com/esploro-group/bondfoundry/pull/345),
   [#346](https://github.com/esploro-group/bondfoundry/pull/346),
   [#347](https://github.com/esploro-group/bondfoundry/pull/347),
+  [#348](https://github.com/esploro-group/bondfoundry/pull/348),
+  [#349](https://github.com/esploro-group/bondfoundry/pull/349),
   [esploro-group/lexcore#172](https://github.com/esploro-group/lexcore/pull/172),
   [#174](https://github.com/esploro-group/lexcore/pull/174), and
   [#176](https://github.com/esploro-group/lexcore/pull/176),
@@ -39,8 +41,8 @@
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **178 tracked merged authored pull requests**: 152 in owned repositories and
-  26 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **180 tracked merged authored pull requests**: 152 in owned repositories and
+  28 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
@@ -52,7 +54,8 @@
   `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`,
   `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`,
   `stigmer/stigmer#4337`, `stigmer/stigmer#4327`,
-  `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`).
+  `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`,
+  `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`).
   Recent owned merges include
   [q-trust#405](https://github.com/humoge7502/q-trust/pull/405),
   [#333](https://github.com/humoge7502/q-trust/pull/333),
@@ -73,8 +76,9 @@
   [mitarthpathak/yap-render#129](https://github.com/mitarthpathak/yap-render/pull/129)
   remembers the chosen signing speed across reloads without an SSR hydration
   mismatch,
-  [open-quantum-safe/liboqs#2814](https://github.com/open-quantum-safe/liboqs/pull/2814)
-  restricts vector Karatsuba helpers to a PCLMUL/VPCLMUL base multiplication,
+  [mitarthpathak/yap-render#132](https://github.com/mitarthpathak/yap-render/pull/132)
+  adds a Hindi README while clearly noting that no Deaf ISL signer has reviewed
+  the signs yet,
   [stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341)
   reads a control's lines once in the touching-layout audit and documents the
   wrapper limit, and
@@ -152,7 +156,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 178 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 846 away | Sustain real external contribution. Do not manufacture 846 PRs. |
+| Pull Shark | Silver `x3`; 180 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 844 away | Sustain real external contribution. Do not manufacture 844 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |

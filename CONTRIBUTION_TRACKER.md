@@ -1,7 +1,7 @@
 # Contribution Tracker
 
 > Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
-> **2026-12-28** · Latest PR totals refreshed **2026-12-30 08:49 UTC** · Scope:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-30 09:10 UTC** · Scope:
 > owner-authenticated GitHub API data with owner-excluded accounts omitted
 > from every count.
 >
@@ -13,10 +13,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 243 | GitHub issue search, all states, 2026-12-30 08:49 UTC |
-| Merged authored pull requests | 178 | 152 in owned repositories; 26 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`, `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`, `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`, `stigmer/stigmer#4337`, `stigmer/stigmer#4327`, `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`) |
-| Open authored pull requests | 41 | GitHub issue search, all states, 2026-12-30 08:49 UTC |
-| Closed without merge | 24 | GitHub issue search, 2026-12-30 08:49 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, and `esploro-group/lexcore#185` |
+| Authored pull requests | 247 | GitHub issue search, all states, 2026-12-30 09:10 UTC |
+| Merged authored pull requests | 180 | 152 in owned repositories; 28 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`, `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`, `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`, `stigmer/stigmer#4337`, `stigmer/stigmer#4327`, `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`, `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`) |
+| Open authored pull requests | 42 | GitHub issue search, all states, 2026-12-30 09:10 UTC |
+| Closed without merge | 25 | GitHub issue search, 2026-12-30 09:10 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, `esploro-group/lexcore#185`, and `open-quantum-safe/liboqs#2814` |
 | Pull-request reviews contributed | 44 | Automated snapshot, 2026-12-30 05:50 UTC |
 | Issues authored | 7 | 4 open; GitHub issue search, 2026-12-30 05:50 UTC |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
@@ -29,9 +29,9 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 178 tracked merged pull requests, 152 are in repositories owned by this
+Of the 180 tracked merged pull requests, 152 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-twenty-six tracked external merges are
+twenty-eight tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -58,9 +58,25 @@ the three BondFoundry fixes,
 [stigmer/stigmer#4337](https://github.com/stigmer/stigmer/pull/4337),
 [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327),
 [mitarthpathak/yap-render#130](https://github.com/mitarthpathak/yap-render/pull/130),
-and [esploro-group/bondfoundry#347](https://github.com/esploro-group/bondfoundry/pull/347).
+[esploro-group/bondfoundry#347](https://github.com/esploro-group/bondfoundry/pull/347),
+[esploro-group/bondfoundry#348](https://github.com/esploro-group/bondfoundry/pull/348),
+and [esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349).
 
 The latest verified external increment is
+[esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349),
+approved and merged by `dipankar` at `2026-12-30T09:08:12Z` as `de7d810` after
+all 16 CI checks passed. It removes the unused `marked` and `dompurify`
+dependencies, dropping three packages from the lockfile; the production bundle
+remains byte-identical and this completes issue #332.
+
+The preceding verified external increment is
+[esploro-group/bondfoundry#348](https://github.com/esploro-group/bondfoundry/pull/348),
+approved and merged by `dipankar` at `2026-12-30T08:54:02Z` as `c206982` after
+all 16 CI checks passed. It moves `marked` to 18.4.5 with no application-code
+changes after showing neither `marked` nor `dompurify` had an import or HTML
+injection path in the web app.
+
+An earlier verified external increment is
 [esploro-group/bondfoundry#347](https://github.com/esploro-group/bondfoundry/pull/347),
 approved and merged by `dipankar` at `2026-12-30T08:34:36Z` as `be3c27a` after
 all 16 CI checks passed. It upgrades Pinia to 4.1 and vue-router to 5.7
@@ -182,8 +198,9 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396).
 
 The latest three external merges in this refresh are esploro-group/bondfoundry
-#347 (`2026-12-30T08:34:36Z`), yap-render #130
-(`2026-12-30T08:19:40Z`), and stigmer #4327 (`2026-12-30T07:30:16Z`).
+#349 (`2026-12-30T09:08:12Z`), esploro-group/bondfoundry #348
+(`2026-12-30T08:54:02Z`), and esploro-group/bondfoundry #347
+(`2026-12-30T08:34:36Z`).
 
 The verified external merge immediately before lexcore #172 is
 [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
@@ -218,6 +235,7 @@ maps instead of splitting a string into letters.
 | BondFoundry Vite toolchain part 1 (#332) | Merged externally / evidence recorded | [PR #345](https://github.com/esploro-group/bondfoundry/pull/345) upgrades Vite to `^8.4.2` and `@vitejs/plugin-vue` to `^6.1.1` together, regenerates the lockfile, and adds the Unreleased changelog entry. No application-code or Node-version changes were required. Clean `npm ci`, `npm run build`, `npm run typecheck`, and the `Dockerfile.web` image build passed; all 16 CI checks passed. The [BondFoundry toolchain case study](docs/case-studies/bondfoundry-332-vite.md) records the migration and review. | Approved by `dipankar` at `2026-12-30T06:10:18Z` and merged as `9da48a4` at `2026-12-30T06:10:22Z`; Dependabot #105/#107 closed as covered. Issue #332 remains open for its other migration parts. |
 | BondFoundry Tailwind 4 migration (#332 part 2) | Merged externally / evidence recorded | [PR #346](https://github.com/esploro-group/bondfoundry/pull/346) moves Tailwind CSS to 4.3.5, uses `@tailwindcss/postcss`, replaces `tailwind.config.js` with CSS-first `@theme`, preserves the v3 `gray-200` border default, and renames 27 `rounded` utilities. Clean `npm ci`, build, typecheck, Docker web image, and 118/118 utility-class parity checks passed; all 16 CI checks passed. The [BondFoundry Tailwind case study](docs/case-studies/bondfoundry-332-tailwind.md) records the migration. | Approved by `dipankar` at `2026-12-30T07:22:35Z` and merged as `1120042` at `2026-12-30T07:22:39Z`; Dependabot #106 closed as covered. Issue #332 remains open for parts 3-4. |
 | BondFoundry Pinia/vue-router upgrade (#332 part 3) | Merged externally / evidence recorded | [PR #347](https://github.com/esploro-group/bondfoundry/pull/347) moves Pinia to 4.1 and vue-router to 5.7 together. No `web/src` changes were needed; stores and routes stayed source-compatible. Clean `npm ci` (136 packages), build (54 modules), typecheck, Docker web image, and Chromium route checks against a stubbed agent API passed; all 16 CI checks passed. The [BondFoundry Pinia/vue-router case study](docs/case-studies/bondfoundry-332-pinia-router.md) records the runtime evidence and limits. | Approved by `dipankar` at `2026-12-30T08:34:33Z` and merged as `be3c27a` at `2026-12-30T08:34:36Z`; Dependabot #103/#104 closed as covered. Issue #332 remains open for part 4 (`marked`). |
+| BondFoundry marked 18 + dependency cleanup (#332 part 4) | Merged externally / evidence recorded | [PR #348](https://github.com/esploro-group/bondfoundry/pull/348) moves `marked` to 18.4.5 with no application changes; [PR #349](https://github.com/esploro-group/bondfoundry/pull/349) removes unused `marked` and `dompurify` after finding no imports and no HTML/v-html sink. The bundle is byte-identical before and after, and a clean install drops from 136 to 133 packages. The [BondFoundry marked/cleanup case study](docs/case-studies/bondfoundry-332-marked.md) records the security-path analysis and maintainer agreement. | Both approved by `dipankar`; #348 merged as `c206982` at `2026-12-30T08:54:02Z`, #349 as `de7d810` at `2026-12-30T09:08:12Z`, each with all 16 CI checks green. Issue #332 is complete; no further action requested. |
 | Stigmer clipped-line layout audit | Merged externally / evidence recorded | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) fixes assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). Captures a line's client height before ancestor clipping, computes leading spare room from the unclipped height, adds a font-robust scroll-clipping regression, and removes three stale pending exceptions including the `story-in-product` case found by CI. Red reproduced `top 6px from its border`; the KIT-15 scene test passes 1/1 and the reader audit suite 37/37 locally. Final diff: 3 files, 10 insertions, 9 deletions. | Approved by `whysosuresh` after the final `21bc8b` head and merged as `1c7920b` at `2026-12-29T10:21:29Z`; issue #4257 closed as completed. No further action requested. |
 | SNAGLINE bounded deduplicator cache (#1320) | PR Updated / review fix pushed, CI awaiting approval | Claimed [issue #1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) after reproducing 1,200 unique payloads leaving all 1,200 hashes in an unbounded `set`. [PR #1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) adds `max_entries=10_000` by default, FIFO oldest-insertion eviction, an explicit `None` opt-out, validation, and `changelog.d/1320.fixed.md`. Original commit `5be54ac`; review fix `9e5d190` serializes duplicate lookup/insertion/eviction/clear with a lock and strengthens the unbounded and concurrency tests. Focused tests, Ruff, format and mypy pass. | Await maintainer approval to run first-time contributor workflows and review; reply to Sourcery threads with review-fix evidence; do not self-merge. |
 | lexcore corpus docstrings (#64) | Merged externally / evidence recorded | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. An independent audit checked all 56 modules and 13,874 docstrings (13,106 visible-text, 768 containers) with zero structural mismatches. All six workflows, including Lean and `doc-gen4`, passed at `e8c57d9`. | Approved by `dipankar` and merged as `4ef1efd` at `2026-12-29T04:30:43Z`; issue #64 closed as completed. No further action requested. |
@@ -256,6 +274,7 @@ Galaxy Brain.
 
 | Pull request | Issue | Outcome |
 | --- | --- | --- |
+| [open-quantum-safe/liboqs#2814](https://github.com/open-quantum-safe/liboqs/pull/2814) | [#2803](https://github.com/open-quantum-safe/liboqs/issues/2803) | Closed without merge on `2026-12-30T09:08:03Z`; not counted. It proposed restricting BIKE's vector Karatsuba helpers to a PCLMUL/VPCLMUL base multiplication. |
 | [esploro-group/lexcore#185](https://github.com/esploro-group/lexcore/pull/185) | [#144](https://github.com/esploro-group/lexcore/issues/144) | Closed without merge while conflicting; not counted. |
 | [esploro-group/bondfoundry#329](https://github.com/esploro-group/bondfoundry/pull/329) | [#322](https://github.com/esploro-group/bondfoundry/issues/322) | Closed by maintainer `dipankar` without merge. The issue was reserved for contributors with two or fewer merged pull requests and already had open PR #323; the maintainer asked this account to leave it and focus on lexcore #78. Not counted as merged. |
 
@@ -265,7 +284,7 @@ Galaxy Brain.
 | --- | --- | --- | --- |
 | [mitarthpathak/yap-render#131](https://github.com/mitarthpathak/yap-render/pull/131) | None linked | Silences three `generation.current` cleanup lint warnings. | Open; awaiting review; not counted as merged. |
 | [mitarthpathak/yap-render#129](https://github.com/mitarthpathak/yap-render/pull/129) | [#113](https://github.com/mitarthpathak/yap-render/issues/113) | Persists the 0.5–3 signing-speed choice through a guarded `localStorage` helper and shared hook so the translator and sign library retain it across reloads without an SSR hydration mismatch; adds focused tests and documentation. | Open; one check passes, one is skipped, one pending; not counted as merged. |
-| [open-quantum-safe/liboqs#2814](https://github.com/open-quantum-safe/liboqs/pull/2814) | [#2803](https://github.com/open-quantum-safe/liboqs/issues/2803) | Selects vector Karatsuba helpers only when the chosen base multiplication is PCLMUL/VPCLMUL; prevents the portable 1-qword base recursing below `REG_QWORDS` on AVX2/AVX-512 targets without PCLMUL, which caused out-of-bounds access and wrong BIKE output. Diff: 1 file, 43 insertions, 22 deletions. | Open; two checks pass, mergeable/blocked awaiting review; not counted as merged. |
+| [mitarthpathak/yap-render#132](https://github.com/mitarthpathak/yap-render/pull/132) | [#119](https://github.com/mitarthpathak/yap-render/issues/119) | Adds `README.hi.md`, a Hindi README covering the app's limits, online use, local setup, tests, Docker and ways to contribute. Commands and sign names stay in English; it states that no Deaf ISL signer has reviewed the signs yet, and both READMEs link to each other. | Open; awaiting review; not counted as merged. |
 | [stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341) | None linked; follow-up to #4335 | Reads a control's lines once when the control is the touching neighbour, so a link wrapping a span reports one break, and documents the wrapper-element limitation. Adds two design-suite regressions; diff 2 files, 30 insertions, 2 deletions. | Open; 39 checks pass, 30 skipped, two currently fail; not counted as merged. |
 | [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792) | [#1513](https://github.com/8f4e/8f4e/issues/1513) | Adds an explicit `blocked` mark set by web-ui's glide guard and rejected by the touch adapter before it can create a claimed pointer. Genuine claims still receive move/release events; a fresh swipe after the glide pans. Touch unit tests 14/14, web-ui initialization/camera test 18/18, new real-Chromium regression, typechecks, Biome and both GitHub checks pass. Reviewer requested one documentation correction; `3d140a5e7` updates the native-default cancellation wording. | Open, addressed review, CI green, awaiting re-review; not counted as merged. |
 | [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | [#1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) | Bounds `EventDeduplicator` fingerprints to 10,000 by default with deterministic FIFO eviction, an explicit `None` opt-out, validated bounds, and locked `is_duplicate()`/`clear()` operations. Adds bounded-growth, concurrency, normalization-preservation and fragment coverage. Head `9e5d190` addresses all three Sourcery threads. | Open, first-time contributor workflows await maintainer approval; not counted as merged. |
@@ -302,6 +321,9 @@ Galaxy Brain.
 
 | [mitarthpathak/yap-render#130](https://github.com/mitarthpathak/yap-render/pull/130) | [#106](https://github.com/mitarthpathak/yap-render/issues/106) | `2026-12-30T08:19:40Z` by `@mitarthpathak` | Merged as `6ae7a48` after the repository `check` passed; Vercel authorization was external. Composes runs of Hindi number words with a scale into numeric tokens (`दो हजार` → `2-0-0-0`) while preserving standalone `दो` as GIVE. Diff: 3 files, 37 insertions, 2 deletions. `npm run check` covered 218 tests plus the production build; the focused translation test had 30 passing cases. Issue #106 closed. |
 | [esploro-group/bondfoundry#347](https://github.com/esploro-group/bondfoundry/pull/347) | [#332](https://github.com/esploro-group/bondfoundry/issues/332) | `2026-12-30T08:34:36Z` by `@dipankar` | Approved and merged as `be3c27a` after all 16 CI checks passed. Upgrades Pinia 2.3→4.1 and vue-router 4.6→5.7 together; the lock resolves Pinia 4.1.1, vue-router 5.7.7 and devtools-api 8.2.1 and drops vue-demi. No `web/src` changes were required. Clean `npm ci` (136 packages), build (54 modules), typecheck, Docker image, and Chromium route checks against a stubbed agent API passed; the PR stated that the real agent stack was not used. Dependabot #103/#104 closed as covered; issue #332 remains open for part 4. |
+
+| [esploro-group/bondfoundry#348](https://github.com/esploro-group/bondfoundry/pull/348) | [#332](https://github.com/esploro-group/bondfoundry/issues/332) | `2026-12-30T08:54:02Z` by `@dipankar` | Approved and merged as `c206982` after all 16 CI checks passed. Moves `marked` from `^14.1.2` to `^18.4.5` (lock resolves 18.4.5) with no `web/src` changes. Diff: 3 files, 7 insertions, 6 deletions. Clean `npm ci` (136 packages), build, typecheck, Docker image and `git diff --check` passed; bundle was byte-identical. Confirmed no imports and no `v-html` path, so no sanitiser runs; covers Dependabot #109. |
+| [esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349) | [#332](https://github.com/esploro-group/bondfoundry/issues/332) | `2026-12-30T09:08:12Z` by `@dipankar` | Approved and merged as `de7d810` after all 16 CI checks passed. Removes unused `marked` and `dompurify` from `web/package.json`; the lock loses marked, dompurify and `@types/trusted-types`. Diff: 3 files, 1 insertion, 32 deletions. Clean `npm ci` falls from 136 to 133 packages; build, typecheck, Docker image and diff check passed, and the bundle is byte-identical. Maintainer confirmed all of #332 is done. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
@@ -357,6 +379,11 @@ the maintainer's acceptance of that evidence.
 The [BondFoundry Pinia/vue-router case study](docs/case-studies/bondfoundry-332-pinia-router.md)
 records the coupled dependency upgrade, its no-source-change analysis, the
 Chromium route checks against a stubbed agent API, and the maintainer's review.
+
+The [BondFoundry marked/cleanup case study](docs/case-studies/bondfoundry-332-marked.md)
+records the security-path investigation, the final `marked` major upgrade, the
+removal of three unused dependency packages, and the maintainer confirmation
+that issue #332 was complete.
 
 The [Regulus mpl-evidence case study](docs/case-studies/regulus-412.md) records
 the verified cross-system evidence link, tampered/ambiguous/chain findings,
