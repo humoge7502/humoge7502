@@ -27,6 +27,7 @@
   [#180](https://github.com/esploro-group/lexcore/pull/180) and
   [#181](https://github.com/esploro-group/lexcore/pull/181),
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790),
+  [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792),
   [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310),
   [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237),
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
@@ -36,13 +37,14 @@
   [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269),
   [#4335](https://github.com/stigmer/stigmer/pull/4335),
   [#4327](https://github.com/stigmer/stigmer/pull/4327),
-  [#4337](https://github.com/stigmer/stigmer/pull/4337), and
+  [#4337](https://github.com/stigmer/stigmer/pull/4337),
+  [#4341](https://github.com/stigmer/stigmer/pull/4341), and
   [esploro-group/regulus#417](https://github.com/esploro-group/regulus/pull/417),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **180 tracked merged authored pull requests**: 152 in owned repositories and
-  28 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **182 tracked merged authored pull requests**: 152 in owned repositories and
+  30 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
@@ -55,7 +57,8 @@
   `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`,
   `stigmer/stigmer#4337`, `stigmer/stigmer#4327`,
   `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`,
-  `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`).
+  `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`,
+  `stigmer/stigmer#4341`, `8f4e/8f4e#1792`).
   Recent owned merges include
   [q-trust#405](https://github.com/humoge7502/q-trust/pull/405),
   [#333](https://github.com/humoge7502/q-trust/pull/333),
@@ -64,20 +67,18 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **10 external pull requests open for review**:
+- **9 external pull requests open for review**:
   [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348)
   applies this home's Temporal ownership check to `stop()` and `isRunning()`
   as well as startup,
+  [mitarthpathak/yap-render#135](https://github.com/mitarthpathak/yap-render/pull/135)
+  uses stable callback identities in the training studio,
   [mitarthpathak/yap-render#134](https://github.com/mitarthpathak/yap-render/pull/134)
   reads Hindi "कितने बजे" as `TIME WHAT`,
   [mitarthpathak/yap-render#133](https://github.com/mitarthpathak/yap-render/pull/133)
   uses a stable camera callback in the validation studio,
   [mitarthpathak/yap-render#131](https://github.com/mitarthpathak/yap-render/pull/131)
   silences three `generation.current` cleanup lint warnings,
-  [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792)
-  rejects a touch blocked by a navigation glide instead of recording it as a
-  widget claim, with unit and real-browser regressions and its documentation
-  review fix pushed,
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
   [mitarthpathak/yap-render#129](https://github.com/mitarthpathak/yap-render/pull/129)
@@ -86,9 +87,6 @@
   [mitarthpathak/yap-render#132](https://github.com/mitarthpathak/yap-render/pull/132)
   adds a Hindi README while clearly noting that no Deaf ISL signer has reviewed
   the signs yet,
-  [stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341)
-  reads a control's lines once in the touching-layout audit and documents the
-  wrapper limit, and
   [WingedGuardian/GENesis-AGI#6247](https://github.com/WingedGuardian/GENesis-AGI/pull/6247)
   kills and reaps the `gh` subprocess when a recon call is cancelled, with a
   regression that verifies cancellation propagates.
@@ -163,7 +161,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 180 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 844 away | Sustain real external contribution. Do not manufacture 844 PRs. |
+| Pull Shark | Silver `x3`; 182 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 842 away | Sustain real external contribution. Do not manufacture 842 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |

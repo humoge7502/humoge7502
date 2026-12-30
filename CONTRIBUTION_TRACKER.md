@@ -1,7 +1,7 @@
 # Contribution Tracker
 
 > Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
-> **2026-12-28** · Latest PR totals refreshed **2026-12-30 09:48 UTC** · Scope:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-30 10:11 UTC** · Scope:
 > owner-authenticated GitHub API data with owner-excluded accounts omitted
 > from every count.
 >
@@ -13,9 +13,9 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 250 | GitHub issue search, all states, 2026-12-30 09:48 UTC |
-| Merged authored pull requests | 180 | 152 in owned repositories; 28 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`, `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`, `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`, `stigmer/stigmer#4337`, `stigmer/stigmer#4327`, `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`, `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`) |
-| Open authored pull requests | 45 | GitHub issue search, all states, 2026-12-30 09:48 UTC |
+| Authored pull requests | 251 | GitHub issue search, all states, 2026-12-30 10:11 UTC |
+| Merged authored pull requests | 182 | 152 in owned repositories; 30 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`, `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`, `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`, `stigmer/stigmer#4337`, `stigmer/stigmer#4327`, `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`, `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`, `stigmer/stigmer#4341`, `8f4e/8f4e#1792`) |
+| Open authored pull requests | 44 | GitHub issue search, all states, 2026-12-30 10:11 UTC |
 | Closed without merge | 25 | GitHub issue search, 2026-12-30 09:10 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, `esploro-group/lexcore#185`, and `open-quantum-safe/liboqs#2814` |
 | Pull-request reviews contributed | 44 | Automated snapshot, 2026-12-30 05:50 UTC |
 | Issues authored | 7 | 4 open; GitHub issue search, 2026-12-30 05:50 UTC |
@@ -29,9 +29,9 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 180 tracked merged pull requests, 152 are in repositories owned by this
+Of the 182 tracked merged pull requests, 152 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-twenty-eight tracked external merges are
+thirty tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -60,9 +60,25 @@ the three BondFoundry fixes,
 [mitarthpathak/yap-render#130](https://github.com/mitarthpathak/yap-render/pull/130),
 [esploro-group/bondfoundry#347](https://github.com/esploro-group/bondfoundry/pull/347),
 [esploro-group/bondfoundry#348](https://github.com/esploro-group/bondfoundry/pull/348),
-and [esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349).
+[esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349),
+[stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341),
+and [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792).
 
 The latest verified external increment is
+[8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792), approved by
+`irimias57` and `andorthehood` and merged by `andorthehood` at
+`2026-12-30T10:07:24Z` as `624a194`. The editor fix distinguishes a rejected
+touch from a widget claim, preserves genuine capture-phase releases, and adds
+unit, camera and real-browser regressions plus documentation. Issue #1513
+closed as completed.
+
+The preceding verified external increment is
+[stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341), merged by
+`whysosuresh` at `2026-12-30T09:49:20Z` as `846e2d9`. It reads a control's
+lines once in the touching-layout audit, documents the wrapper-element limit,
+and adds two design-suite regressions.
+
+An earlier verified external increment is
 [esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349),
 approved and merged by `dipankar` at `2026-12-30T09:08:12Z` as `de7d810` after
 all 16 CI checks passed. It removes the unused `marked` and `dompurify`
@@ -197,10 +213,9 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352), and
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396).
 
-The latest three external merges in this refresh are esploro-group/bondfoundry
-#349 (`2026-12-30T09:08:12Z`), esploro-group/bondfoundry #348
-(`2026-12-30T08:54:02Z`), and esploro-group/bondfoundry #347
-(`2026-12-30T08:34:36Z`).
+The latest three external merges in this refresh are 8f4e #1792
+(`2026-12-30T10:07:24Z`), stigmer #4341 (`2026-12-30T09:49:20Z`), and
+esploro-group/bondfoundry #349 (`2026-12-30T09:08:12Z`).
 
 The verified external merge immediately before lexcore #172 is
 [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
@@ -230,7 +245,7 @@ maps instead of splitting a string into letters.
 | VoltHub Dependabot review requests | Evaluated | 9 open bot PRs requested for review | Read changelogs, run the relevant test/security jobs, and merge only after explicit owner authorization. |
 | yap-render security-header tests | Merged externally / evidence recorded | Requested in [issue #120](https://github.com/mitarthpathak/yap-render/issues/120); [PR #121](https://github.com/mitarthpathak/yap-render/pull/121) adds 64 lines in `test/app-headers.test.cjs`. Covers the five security headers, camera/microphone self-only permissions, one-day caching for both avatar rigs and MediaPipe tasks, and asserts the exact `Cache-Control` source allowlist so broadening to `/models/:path*` or `/mediapipe/:path*` fails. The maintainer's questions about HTTP delivery and cache scope were answered with a production `next start` probe showing all baseline headers and `max-age=0` for WASM, word-model JSON and weights. Four focused tests, Prettier, ESLint and full `npm run check` passed locally; the repository `check` workflow was green at `af1e8f4`. | Approved and merged by `mitarthpathak` as `dd4a5c0` at `2026-12-29T07:13:35Z`; issue #120 closed as completed. No further action requested. |
 | 8f4e viewport fixture tests | Merged externally / evidence recorded | Assigned [issue #1786](https://github.com/8f4e/8f4e/issues/1786); [PR #1790](https://github.com/8f4e/8f4e/pull/1790) adds `setTestViewportSizeAtOrigin`, replaces 15 repeated setups in 14 test files, updates 7 package manifests and documents the helper. Core, plugin and 9 screenshot suites plus affected typecheck/lint passed locally. GitHub `test`, both native tests and Repowise review were green. | Approved by `irimias57` and `andorthehood`, and merged by `andorthehood` as `b0aa360` at `2026-12-29T13:00:03Z`; issue #1786 closed. The maintainer suggested unassigned follow-up #1513. |
-| 8f4e glide-blocked touch rejection (#1513) | PR Updated / CI green, awaiting re-review | The maintainer suggested [issue #1513](https://github.com/8f4e/8f4e/issues/1513) in #1790. [PR #1792](https://github.com/8f4e/8f4e/pull/1792) at `34eba48aa` adds an explicit `blocked` mark to `InternalPointerEvent`; web-ui's glide guard sets it with `stopPropagation`, and the touch adapter rejects that press before recording a claimed pointer. No capture-only move or release is forwarded, genuine claims still release, and a fresh swipe after the glide pans. Touch unit tests 14 passed; web-ui initialization/camera test 18 passed; new real-Chromium regression passed; typechecks and Biome passed. GitHub `test` and Repowise review pass. Reviewer `irimias57` requested one documentation correction; `3d140a5e7` adds explicitly rejected touches to the native-default cancellation list. | Await re-review of `3d140a5e7` and respond to feedback; never self-merge. The existing unrelated horizontal page-scroll browser test fails locally with `window.scrollY === 0`; disclose that if asked. |
+| 8f4e glide-blocked touch rejection (#1513) | Merged externally / evidence recorded | The maintainer suggested [issue #1513](https://github.com/8f4e/8f4e/issues/1513) in #1790. [PR #1792](https://github.com/8f4e/8f4e/pull/1792) at `34eba48aa` adds an explicit `blocked` mark to `InternalPointerEvent`; web-ui's glide guard sets it with `stopPropagation`, and the touch adapter rejects that press before recording a claimed pointer. No capture-only move or release is forwarded, genuine claims still release, and a fresh swipe after the glide pans. Touch unit tests 14 passed; web-ui initialization/camera test 18 passed; new real-Chromium regression passed; typechecks and Biome passed. GitHub `test` and Repowise review pass. Reviewer `irimias57` requested one documentation correction; `3d140a5e7` adds explicitly rejected touches to the native-default cancellation list. | Approved by `irimias57` and `andorthehood`; merged as `624a194` at `2026-12-30T10:07:24Z`; issue #1513 closed as completed. No further action requested. The existing unrelated horizontal page-scroll browser test fails locally with `window.scrollY === 0`; disclosed in the PR. |
 | regulus mpl interaction evidence (#412) | Merged externally / evidence recorded | [PR #417](https://github.com/esploro-group/regulus/pull/417) implements assigned [issue #412](https://github.com/esploro-group/regulus/issues/412). Adds mpl `mpl.interaction` evidence mapping, independent SHA-256 recomputation, sealed audit-chain verification, and findings for missing, ambiguous, tampered or unverified-chain links without dropping records. The [Regulus mpl-evidence case study](docs/case-studies/regulus-412.md) records the design and evidence. | Approved by `dipankar` and merged as `a1497b7` at `2026-12-30T05:01:02Z` after all four CI checks passed; [issue #412](https://github.com/esploro-group/regulus/issues/412) closed. No further action requested. |
 | BondFoundry Vite toolchain part 1 (#332) | Merged externally / evidence recorded | [PR #345](https://github.com/esploro-group/bondfoundry/pull/345) upgrades Vite to `^8.4.2` and `@vitejs/plugin-vue` to `^6.1.1` together, regenerates the lockfile, and adds the Unreleased changelog entry. No application-code or Node-version changes were required. Clean `npm ci`, `npm run build`, `npm run typecheck`, and the `Dockerfile.web` image build passed; all 16 CI checks passed. The [BondFoundry toolchain case study](docs/case-studies/bondfoundry-332-vite.md) records the migration and review. | Approved by `dipankar` at `2026-12-30T06:10:18Z` and merged as `9da48a4` at `2026-12-30T06:10:22Z`; Dependabot #105/#107 closed as covered. Issue #332 remains open for its other migration parts. |
 | BondFoundry Tailwind 4 migration (#332 part 2) | Merged externally / evidence recorded | [PR #346](https://github.com/esploro-group/bondfoundry/pull/346) moves Tailwind CSS to 4.3.5, uses `@tailwindcss/postcss`, replaces `tailwind.config.js` with CSS-first `@theme`, preserves the v3 `gray-200` border default, and renames 27 `rounded` utilities. Clean `npm ci`, build, typecheck, Docker web image, and 118/118 utility-class parity checks passed; all 16 CI checks passed. The [BondFoundry Tailwind case study](docs/case-studies/bondfoundry-332-tailwind.md) records the migration. | Approved by `dipankar` at `2026-12-30T07:22:35Z` and merged as `1120042` at `2026-12-30T07:22:39Z`; Dependabot #106 closed as covered. Issue #332 remains open for parts 3-4. |
@@ -284,13 +299,12 @@ Galaxy Brain.
 | Pull request | Issue | Evidence | Status |
 | --- | --- | --- | --- |
 | [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348) | [#4338](https://github.com/stigmer/stigmer/issues/4338) | Moves the ownership check into `recordedTemporal()` so `stop()`, `isRunning()`, `refuseForeignHolder()` and stale cleanup all require this home's `--db-filename`; prevents stopping or reporting another project's Temporal. Diff: 2 files, 41 insertions, 15 deletions. | Open; changes requested and one `ts-workspace / Libs build + tests` failure because a `down` test fixture omits `--db-filename`; awaiting updated head. |
+| [mitarthpathak/yap-render#135](https://github.com/mitarthpathak/yap-render/pull/135) | [#118](https://github.com/mitarthpathak/yap-render/issues/118) | Uses stable callback identities in the training studio to remove the exhaustive-deps warning without changing sign behavior, following the same narrow approach as #133. | Open; awaiting review; not counted as merged. |
 | [mitarthpathak/yap-render#134](https://github.com/mitarthpathak/yap-render/pull/134) | [#110](https://github.com/mitarthpathak/yap-render/issues/110) | Reads Hindi `कितने बजे` and romanized `kitne baje` as `TIME WHAT`, skips the signless `बजे`, and preserves `कितने बच्चे` as `CHILD HOW_MANY`; adds translation cases. Diff: 2 files, 11 insertions. | Open; `check` passes, Vercel authorization pending; not counted as merged. |
 | [mitarthpathak/yap-render#133](https://github.com/mitarthpathak/yap-render/pull/133) | [#118](https://github.com/mitarthpathak/yap-render/issues/118) | Destructures `attachVideo` from `useSignMode` and uses it directly in `ValidationStudio`'s callback dependencies, removing the exhaustive-deps warning without adding the changing camera object. Diff: 1 file, 3 insertions, 2 deletions. | Open; `check` passes, Vercel authorization pending; not counted as merged. |
 | [mitarthpathak/yap-render#131](https://github.com/mitarthpathak/yap-render/pull/131) | None linked | Silences three `generation.current` cleanup lint warnings. | Open; awaiting review; not counted as merged. |
 | [mitarthpathak/yap-render#129](https://github.com/mitarthpathak/yap-render/pull/129) | [#113](https://github.com/mitarthpathak/yap-render/issues/113) | Persists the 0.5–3 signing-speed choice through a guarded `localStorage` helper and shared hook so the translator and sign library retain it across reloads without an SSR hydration mismatch; adds focused tests and documentation. | Open; one check passes, one is skipped, one pending; not counted as merged. |
 | [mitarthpathak/yap-render#132](https://github.com/mitarthpathak/yap-render/pull/132) | [#119](https://github.com/mitarthpathak/yap-render/issues/119) | Adds `README.hi.md`, a Hindi README covering the app's limits, online use, local setup, tests, Docker and ways to contribute. Commands and sign names stay in English; it states that no Deaf ISL signer has reviewed the signs yet, and both READMEs link to each other. | Open; awaiting review; not counted as merged. |
-| [stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341) | None linked; follow-up to #4335 | Reads a control's lines once when the control is the touching neighbour, so a link wrapping a span reports one break, and documents the wrapper-element limitation. Adds two design-suite regressions; diff 2 files, 30 insertions, 2 deletions. | Open; 39 checks pass, 30 skipped, two currently fail; not counted as merged. |
-| [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792) | [#1513](https://github.com/8f4e/8f4e/issues/1513) | Adds an explicit `blocked` mark set by web-ui's glide guard and rejected by the touch adapter before it can create a claimed pointer. Genuine claims still receive move/release events; a fresh swipe after the glide pans. Touch unit tests 14/14, web-ui initialization/camera test 18/18, new real-Chromium regression, typechecks, Biome and both GitHub checks pass. Reviewer requested one documentation correction; `3d140a5e7` updates the native-default cancellation wording. | Open, addressed review, CI green, awaiting re-review; not counted as merged. |
 | [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | [#1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) | Bounds `EventDeduplicator` fingerprints to 10,000 by default with deterministic FIFO eviction, an explicit `None` opt-out, validated bounds, and locked `is_duplicate()`/`clear()` operations. Adds bounded-growth, concurrency, normalization-preservation and fragment coverage. Head `9e5d190` addresses all three Sourcery threads. | Open, first-time contributor workflows await maintainer approval; not counted as merged. |
 | [WingedGuardian/GENesis-AGI#6247](https://github.com/WingedGuardian/GENesis-AGI/pull/6247) | [#6222](https://github.com/WingedGuardian/GENesis-AGI/issues/6222) | Kills and awaits the `gh` child when a recon call is cancelled, then re-raises `CancelledError`; the existing timeout path is unchanged. Adds a regression that cancels a task awaiting a slow fake process and asserts `kill` once plus `wait` awaited. Focused tests 8/8 and changed-file Ruff pass locally; head `b6b93b7` merges current `main`, and Codex review at that head found no major issues. CodeRabbit left one Minor about the pre-existing `wait()` pipe-drain edge shared with the timeout path. | Open, awaiting CI and maintainer review; not counted as merged. |
 
@@ -328,6 +342,9 @@ Galaxy Brain.
 
 | [esploro-group/bondfoundry#348](https://github.com/esploro-group/bondfoundry/pull/348) | [#332](https://github.com/esploro-group/bondfoundry/issues/332) | `2026-12-30T08:54:02Z` by `@dipankar` | Approved and merged as `c206982` after all 16 CI checks passed. Moves `marked` from `^14.1.2` to `^18.4.5` (lock resolves 18.4.5) with no `web/src` changes. Diff: 3 files, 7 insertions, 6 deletions. Clean `npm ci` (136 packages), build, typecheck, Docker image and `git diff --check` passed; bundle was byte-identical. Confirmed no imports and no `v-html` path, so no sanitiser runs; covers Dependabot #109. |
 | [esploro-group/bondfoundry#349](https://github.com/esploro-group/bondfoundry/pull/349) | [#332](https://github.com/esploro-group/bondfoundry/issues/332) | `2026-12-30T09:08:12Z` by `@dipankar` | Approved and merged as `de7d810` after all 16 CI checks passed. Removes unused `marked` and `dompurify` from `web/package.json`; the lock loses marked, dompurify and `@types/trusted-types`. Diff: 3 files, 1 insertion, 32 deletions. Clean `npm ci` falls from 136 to 133 packages; build, typecheck, Docker image and diff check passed, and the bundle is byte-identical. Maintainer confirmed all of #332 is done. |
+
+| [stigmer/stigmer#4341](https://github.com/stigmer/stigmer/pull/4341) | None linked; follow-up to #4335 | `2026-12-30T09:49:20Z` by `@whysosuresh` | Approved and merged as `846e2d9`. Reads a control's lines once when the control is the touching neighbour, so a link wrapping a span reports one break, documents the wrapper-element limitation, and adds two design-suite regressions. Diff: 2 files, 62 insertions, 6 deletions. |
+| [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792) | [#1513](https://github.com/8f4e/8f4e/issues/1513) | `2026-12-30T10:07:24Z` by `@andorthehood` | Approved by `irimias57` and `andorthehood`; merged as `624a194` after both GitHub checks passed. Adds an explicit `blocked` pointer mark for glide-rejected touches, rejects them before a claimed pointer/gesture exists, preserves genuine claims and post-glide swipes, adds unit/UI/real-browser regressions and docs. Diff: 10 files, 180 insertions, 13 deletions; issue #1513 closed. The review-requested documentation correction is in `3d140a5e7`. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
@@ -392,6 +409,11 @@ that issue #332 was complete.
 The [Regulus mpl-evidence case study](docs/case-studies/regulus-412.md) records
 the verified cross-system evidence link, tampered/ambiguous/chain findings,
 canonical JSON work, real-fixture tests, and maintainer approval.
+
+The [8f4e blocked-touch case study](docs/case-studies/8f4e-1513.md) records the
+conflicting `stopPropagation` semantics, the explicit `blocked` marker, the
+TypeScript/camera/touch changes, red-to-green regressions, review follow-up,
+two maintainer approvals and the merged evidence.
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
