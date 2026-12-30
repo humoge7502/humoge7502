@@ -67,7 +67,13 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **9 external pull requests open for review**:
+- **11 external pull requests open for review**:
+  [mitarthpathak/yap-render#137](https://github.com/mitarthpathak/yap-render/pull/137)
+  removes exhaustive-deps warnings in the word-training studio with memoized
+  callbacks and a boolean recording flag,
+  [mitarthpathak/yap-render#136](https://github.com/mitarthpathak/yap-render/pull/136)
+  reads amounts followed by `rs` or `₹` as MONEY while preserving words such as
+  `rsvp`,
   [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348)
   applies this home's Temporal ownership check to `stop()` and `isRunning()`
   as well as startup,
