@@ -1,7 +1,7 @@
 # Opportunity Tracker
 
 > Owner: [@humoge7502](https://github.com/humoge7502) · Last checked:
-> **2026-12-29 08:35 UTC** (Asia/Kolkata) · Scope: official program pages only.
+> **2026-12-30 13:50 UTC** (Asia/Kolkata) · Scope: official program pages only.
 >
 > This is a separate opportunity-intelligence record from the contribution
 > tracker. A program is only described as open when its official page supports
@@ -14,7 +14,7 @@
 | Field | Verified information |
 | --- | --- |
 | Official URL | [GSoC 2027 program page](https://summerofcode.withgoogle.com/programs/2027) and [official timeline](https://developers.google.com/open-source/gsoc/timeline) |
-| Current status | **Announced; contributor applications are not open yet.** The official 2027 page lists the program announcement date as December 9, 2026. |
+| Current status | **Announced; contributor applications are not open yet.** The official 2027 page lists the program announcement date as December 9, 2026. The official timeline was rechecked on 2026-12-30 and shows the 2027 dates below; its last update is 2026-12-09 UTC. |
 | Org applications | January 18, 2027 to February 2, 2027 |
 | Accepted organizations | Announced February 18, 2027 |
 | Idea discussion | February 18 to March 14, 2027 |
@@ -36,7 +36,7 @@
 | Field | Verified information |
 | --- | --- |
 | Official URL | [Outreachy December 2026 cohort](https://www.outreachy.org/outreachy-dec-2026-internship-cohort) |
-| Current status | **Cohort in progress; applications are closed.** Internships run December 7, 2026 to March 8, 2027. |
+| Current status | **Cohort in progress; applications are closed.** Rechecked on 2026-12-30: internships run December 7, 2026 to March 8, 2027. |
 | Initial application window | August 24, 2026, 16:00 UTC to August 31, 2026, 16:00 UTC — passed |
 | Contribution period | October 12, 2026 to November 9, 2026, 16:00 UTC — passed |
 | Final application deadline | November 9, 2026, 16:00 UTC — passed |
@@ -55,8 +55,8 @@
 
 | Field | Verified information |
 | --- | --- |
-| Official URL | [LFX Mentorship overview](https://lfx.linuxfoundation.org/tools/mentorship) |
-| Current status | **General program information verified; specific 2027 term dates and open project applications were not verified on the official page in this pass.** |
+| Official URL | [LFX Mentorship](https://mentorship.linuxfoundation.org/) |
+| Current status | **General program information rechecked on 2026-12-30; live program availability and specific 2027 term dates were not verified.** The canonical platform's dynamic program counters did not load in this pass, so its displayed zeroes were not treated as evidence that no programs are open. |
 | Eligibility | 18 or older; able to commit consistent hours for the full term. Applicants may have up to three applications at a time and may enter only one Mentorship program in their career. Some programs require enrollment verification; many do not. |
 | Required skills | Defined by each funded project page. |
 | Prior contribution history | No universal required contribution history is listed on the official overview. Mentors assess skills fit and intent. |
@@ -72,10 +72,10 @@
 | Field | Verified information |
 | --- | --- |
 | Official URL | [MLH Fellowship application](https://fellowship.mlh.io/apply), [Open Source track](https://fellowship.mlh.io/programs/open-source), [official FAQ](https://fellowship.mlh.io/faq) |
-| Current status | Spring 2027 dates and the January 4 deadline are published. **However, the official FAQ says the application is not open for India/APAC because current employer demand is not focused there.** Treat it as unavailable to India/APAC residents unless the official page changes. |
+| Current status | Spring 2027 dates and the January 4 deadline were published at the 2026-12-29 check. **At that check, the official FAQ said the application was not open for India/APAC because current employer demand was not focused there.** The old official FAQ URL redirected through `hackp.ac` to a generic short-domain page on 2026-12-30, so neither the dates nor the India/APAC restriction were re-verified on that date. Treat it as unavailable to India/APAC residents unless the official page changes. |
 | Dates | January 25, 2027 to April 16, 2027; Monday, Wednesday and Friday; 20 hours per week. |
 | Application deadline | **January 4, 2027** for applicants from all regions according to the official application page. |
-| Eligibility | The official FAQ requires age 18 or older and residence outside a US-embargoed country, and restricts Production Engineering to residents of the United States, Canada or Mexico. More importantly for this account, its FAQ currently says the application is not open for India/APAC. Verify the FAQ again before treating any track as available. |
+| Eligibility | As last verified on 2026-12-29, the official FAQ required age 18 or older and residence outside a US-embargoed country, and restricted Production Engineering to residents of the United States, Canada or Mexico. More importantly for this account, its FAQ said the application was not open for India/APAC. This eligibility text is not re-verified on 2026-12-30; verify the FAQ again before treating any track as available. |
 | Required skills | At least one programming language, proficiency in written and spoken English, a remote video-capable connection, and availability for 20 hours per week. The Open Source track lists willingness to work during normal business hours in ET, PT, GMT or IST. |
 | Prior contribution history | No mandatory prior open-source contribution history is stated on the verified official pages. The application requires evidence of programming ability and motivation. |
 | Selection criteria | Official pages describe the application, coordinator interview and a code discussion/mentor conversation. Selection is competitive. |
@@ -102,10 +102,12 @@ pages in this pass. They are not reported as open:
 
 1. Recheck GSoC before January 18, 2027 for organization applications and before
    February 18 for the accepted organization list.
-2. Recheck the official MLH FAQ before its January 4, 2027 deadline: it currently
-   says the India/APAC application is not open, so apply only if that status
-   changes.
-3. Recheck LFX Mentorship project/term pages for official dates before
+2. Resolve the current official MLH FAQ/application URL before its January 4,
+   2027 deadline: the old FAQ URL redirected to a generic `hackp.ac` page on
+   2026-12-30. If the last verified India/APAC restriction still stands, apply
+   only if that status changes.
+3. Recheck LFX Mentorship project/term pages at
+   <https://mentorship.linuxfoundation.org/> for official dates before
    committing to an application.
 4. Check Outreachy's official current-round page for the next cohort rather than
    assuming a recurring date.
