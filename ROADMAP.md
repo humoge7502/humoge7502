@@ -64,7 +64,14 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **7 external pull requests open for review**:
+- **10 external pull requests open for review**:
+  [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348)
+  applies this home's Temporal ownership check to `stop()` and `isRunning()`
+  as well as startup,
+  [mitarthpathak/yap-render#134](https://github.com/mitarthpathak/yap-render/pull/134)
+  reads Hindi "कितने बजे" as `TIME WHAT`,
+  [mitarthpathak/yap-render#133](https://github.com/mitarthpathak/yap-render/pull/133)
+  uses a stable camera callback in the validation studio,
   [mitarthpathak/yap-render#131](https://github.com/mitarthpathak/yap-render/pull/131)
   silences three `generation.current` cleanup lint warnings,
   [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792)
