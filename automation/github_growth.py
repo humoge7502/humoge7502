@@ -1343,18 +1343,21 @@ def run_monthly_profile(api: GitHubAPI) -> None:
     login = authenticated_login(api)
     scope = "owner" if login == LOGIN else "public"
     profile = api.request_json("GET", f"/users/{LOGIN}")
-    all_public = [
+    public_repos = [
         repo
         for repo in collect_repositories(api, scope)
-        if not repo["private"] and not repo["fork"]
+        if not repo["private"]
     ]
+    all_public = [repo for repo in public_repos if not repo["fork"]]
     repos = [
         repo
         for repo in all_public
         if repo["full_name"] != f"{LOGIN}/{LOGIN}"
     ]
     pinned_html = fetch_html(PROFILE_URL)
-    known = {repo["name"] for repo in all_public}
+    # Keep fork names so pinned forks are reported, even though recommendations
+    # only rank source repositories.
+    known = {repo["name"] for repo in public_repos}
     pinned = parse_pinned_repos(pinned_html, known)
     readme = api.request_text(
         f"/repos/{LOGIN}/{LOGIN}/readme",

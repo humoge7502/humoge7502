@@ -137,6 +137,16 @@ class ParsingAndRenderingTests(unittest.TestCase):
             ["q-trust", "VoltHub-CSMS", "humoge7502"],
         )
 
+    def test_pinned_repositories_include_known_forks(self) -> None:
+        html = (
+            '<div class="Box pinned-item-list-item d-flex width-full public fork">'
+            '<a href="/humoge7502/stigmer">stigmer</a></div>'
+        )
+        self.assertEqual(parse_pinned_repos(html, {"stigmer", "q-trust"}), ["stigmer"])
+
+    def test_pinned_repositories_drop_unknown_names(self) -> None:
+        self.assertEqual(parse_pinned_repos(PINNED_HTML, {"q-trust"}), ["q-trust"])
+
     def test_markdown_cell_neutralizes_tables_and_links(self) -> None:
         rendered = md_cell("bug | [click](javascript:alert(1))\nsecond line")
         self.assertIn("\\|", rendered)
