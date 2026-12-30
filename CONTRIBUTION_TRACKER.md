@@ -1,7 +1,7 @@
 # Contribution Tracker
 
 > Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
-> **2026-12-28** · Latest PR totals refreshed **2026-12-29 21:36 UTC** · Scope:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-30 05:50 UTC** · Scope:
 > owner-authenticated GitHub API data with owner-excluded accounts omitted
 > from every count.
 >
@@ -13,25 +13,25 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 229 | GitHub issue search, all states, 2026-12-29 21:36 UTC |
-| Merged authored pull requests | 167 | 150 in owned repositories; 17 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`) |
-| Open authored pull requests | 38 | GitHub issue search, all states, 2026-12-29 21:36 UTC |
-| Closed without merge | 24 | GitHub issue search, 2026-12-29 21:36 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, and `esploro-group/lexcore#185` |
-| Pull-request reviews contributed | 42 | Automated snapshot, 2026-12-29 21:36 UTC |
-| Issues authored | 3 | All 3 closed |
+| Authored pull requests | 232 | GitHub issue search, all states, 2026-12-30 05:50 UTC |
+| Merged authored pull requests | 168 | 150 in owned repositories; 18 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`) |
+| Open authored pull requests | 40 | GitHub issue search, all states, 2026-12-30 05:50 UTC |
+| Closed without merge | 24 | GitHub issue search, 2026-12-30 05:50 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, and `esploro-group/lexcore#185` |
+| Pull-request reviews contributed | 44 | Automated snapshot, 2026-12-30 05:50 UTC |
+| Issues authored | 7 | 4 open; GitHub issue search, 2026-12-30 05:50 UTC |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
-| Assigned open issues | 2 | Automated snapshot, 2026-12-29 21:36 UTC |
-| Contributions in the last year | 590 | GraphQL calendar adjusted to remove 25 excluded-account contributions, 2026-12-29 21:36 UTC |
-| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-29 21:36 UTC |
+| Assigned open issues | 3 | Automated snapshot, 2026-12-30 05:50 UTC |
+| Contributions in the last year | 614 | GraphQL calendar adjusted to remove 25 excluded-account contributions, 2026-12-30 05:50 UTC |
+| Restricted contributions | 0 | GraphQL viewer calendar, 2026-12-30 05:50 UTC |
 
 **Exclusion policy:** at the owner's instruction, repositories owned by excluded
 accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 167 tracked merged pull requests, 150 are in repositories owned by this
+Of the 168 tracked merged pull requests, 150 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-seventeen tracked external merges are
+eighteen tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -49,15 +49,26 @@ the three BondFoundry fixes,
 [esploro-group/lexcore#180](https://github.com/esploro-group/lexcore/pull/180),
 [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181),
 [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310),
-and [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237).
+[WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237),
+and [esploro-group/regulus#417](https://github.com/esploro-group/regulus/pull/417).
 
 The latest verified external increment is
+[esploro-group/regulus#417](https://github.com/esploro-group/regulus/pull/417),
+merged by `dipankar` at `2026-12-30T05:01:02Z` with four CI checks green. It
+reads mpl interaction proof records into evidence envelopes, verifies each
+record's SHA-256, and links a verified record to the one sealed audit-chain
+event that carries its hash. A tampered record is reported and never linked;
+unverified-chain, missing, and ambiguous links are findings on the envelope
+rather than errors. It fixes
+[#412](https://github.com/esploro-group/regulus/issues/412).
+
+The preceding verified external increment is
 [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237),
 merged by `WingedGuardian` at `2026-12-29T21:05:08Z`. It advances the
 sessions-budget cooldown only after the note lookup or write succeeds, fixing
 [#6204](https://github.com/WingedGuardian/GENesis-AGI/issues/6204).
 
-The preceding verified external increment is
+Before that,
 [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310),
 approved by `dipankar` at `2026-12-29T19:30:59Z` and merged at
 `2026-12-29T19:31:02Z`. It adds the account's community talent-directory page
@@ -116,9 +127,9 @@ more recent [q-trust#339](https://github.com/humoge7502/q-trust/pull/339),
 [q-trust#352](https://github.com/humoge7502/q-trust/pull/352), and
 [q-trust#396](https://github.com/humoge7502/q-trust/pull/396).
 
-The latest three merged PRs in the counted scope are GENesis-AGI #6237
-(`2026-12-29T21:05:08Z`), q-trust #405 (`2026-12-29T20:01:53Z`), and
-esploro-group/talent #310 (`2026-12-29T19:31:02Z`).
+The latest three merged PRs in the counted scope are esploro-group/regulus #417
+(`2026-12-30T05:01:02Z`), GENesis-AGI #6237 (`2026-12-29T21:05:08Z`), and
+q-trust #405 (`2026-12-29T20:01:53Z`).
 
 The verified external merge immediately before lexcore #172 is
 [esploro-group/bondfoundry#295](https://github.com/esploro-group/bondfoundry/pull/295),
@@ -198,6 +209,8 @@ Galaxy Brain.
 | [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327) | [#4286](https://github.com/stigmer/stigmer/issues/4286) | Retries failed Temporal worker startup. | Open; two `Review verdict` checks currently fail; not counted as merged. |
 | [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | [#1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) | Bounds `EventDeduplicator` fingerprints to 10,000 by default with deterministic FIFO eviction, an explicit `None` opt-out, validated bounds, and locked `is_duplicate()`/`clear()` operations. Adds bounded-growth, concurrency, normalization-preservation and fragment coverage. Head `9e5d190` addresses all three Sourcery threads. | Open, first-time contributor workflows await maintainer approval; not counted as merged. |
 | [mitarthpathak/yap-render#128](https://github.com/mitarthpathak/yap-render/pull/128) | [#107](https://github.com/mitarthpathak/yap-render/issues/107) | Uses the token's preserved raw spelling and a sentence-level all-caps check so `I live in the US` becomes `I U-S LIVE`, while `help us`, `call us`, and `HELP US` keep the pronoun sign. Adds the app-translation regression and changelog entry. `npm run check` passed locally (218 tests plus the production build), and the GitHub `check` workflow passed; only Vercel team authorization is pending. | Open, mergeable clean, awaiting review; not counted as merged. |
+| [stigmer/stigmer#4335](https://github.com/stigmer/stigmer/pull/4335) | [#4259](https://github.com/stigmer/stigmer/issues/4259) | Reads a line of text as one side of the touching-layout pair, adds four self-test cases, and files the gallery sweep's 37 new breaks under four family issues. | Open; 39 checks pass and the required `Review verdict` check awaits a write-access review; not counted as merged. |
+| [WingedGuardian/GENesis-AGI#6247](https://github.com/WingedGuardian/GENesis-AGI/pull/6247) | [#6222](https://github.com/WingedGuardian/GENesis-AGI/issues/6222) | Kills and awaits the `gh` child when a recon call is cancelled, then re-raises `CancelledError`; the existing timeout path is unchanged. Adds a regression that cancels a task awaiting a slow fake process and asserts `kill` once plus `wait` awaited. Focused tests 8/8 and changed-file Ruff pass locally; head `b6b93b7` merges current `main`, and Codex review at that head found no major issues. CodeRabbit left one Minor about the pre-existing `wait()` pipe-drain edge shared with the timeout path. | Open, awaiting CI and maintainer review; not counted as merged. |
 
 ### Verified external contributions
 
@@ -220,6 +233,7 @@ Galaxy Brain.
 | [esploro-group/lexcore#181](https://github.com/esploro-group/lexcore/pull/181) | [#78](https://github.com/esploro-group/lexcore/issues/78) | `2026-12-29T17:01:50Z` by `@dipankar` | Approved and merged as `d9d8c51` after all seven CI checks passed. Fetches official eCFR versioner XML at lexcore `as_of` and lean-us-law's 2026-12-03 edition, parses with lexcore's existing normalisation, and reports 938/938 as-of hashes reproduce with one separately explained edition difference (`17 CFR 40.11` root). |
 | [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310) | None linked | `2026-12-29T19:31:02Z` by `@dipankar` | Approved and merged after the profile eligibility check was rerun. Adds `people/humoge7502.md` to the community talent directory. |
 | [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237) | [#6204](https://github.com/WingedGuardian/GENesis-AGI/issues/6204) | `2026-12-29T21:05:08Z` by `@WingedGuardian` | Merged after the fix moved the sessions-budget cooldown until after the note lookup/write succeeds. Adds retry regressions for failed lookup and failed write. |
+| [esploro-group/regulus#417](https://github.com/esploro-group/regulus/pull/417) | [#412](https://github.com/esploro-group/regulus/issues/412) | `2026-12-30T05:01:02Z` by `@dipankar` | Four CI checks passed. Reads mpl interaction proof records into evidence envelopes, verifies each record's SHA-256, and links a verified record to the one sealed audit-chain `TOOL_EXECUTION` event carrying its hash. A tampered record is reported and never linked; unverified-chain, missing, and ambiguous links are findings rather than errors. Adds tests, fixtures and governance documentation. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer

@@ -1,14 +1,14 @@
 # Roadmap
 
-> Last reviewed: **2026-12-29** · Next scheduled re-verification: daily and
+> Last reviewed: **2026-12-30** · Next scheduled re-verification: daily and
 > weekly GitHub Actions
 
 ## Current position
 
-- **28 owned repositories**: 24 public, 4 private, 8 forks, 0 archived.
+- **32 owned repositories**: 28 public, 4 private, 12 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **9 verified external repositories with merged contributions**:
+- **10 verified external repositories with merged contributions**:
   [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
   [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
   plus its follow-up fixes
@@ -26,12 +26,13 @@
   [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237),
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
   [shoaibyazdani/leo-agent#503](https://github.com/shoaibyazdani/leo-agent/pull/503),
-  and [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269),
+  [stigmer/stigmer#4269](https://github.com/stigmer/stigmer/pull/4269), and
+  [esploro-group/regulus#417](https://github.com/esploro-group/regulus/pull/417),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **167 tracked merged authored pull requests**: 150 in owned repositories and
-  17 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **168 tracked merged authored pull requests**: 150 in owned repositories and
+  18 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
@@ -39,7 +40,7 @@
   `esploro-group/lexcore#180`, `esploro-group/lexcore#181`,
   `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`,
   `stigmer/stigmer#4269`, `esploro-group/talent#310`,
-  `WingedGuardian/GENesis-AGI#6237`).
+  `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`).
   Recent owned merges include
   [q-trust#405](https://github.com/humoge7502/q-trust/pull/405),
   [#333](https://github.com/humoge7502/q-trust/pull/333),
@@ -48,17 +49,23 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **4 external pull requests open for review**:
+- **6 external pull requests open for review**:
   [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792)
   rejects a touch blocked by a navigation glide instead of recording it as a
   widget claim, with unit and real-browser regressions,
   [Under-Research-Labs/SNAGLINE#1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328)
   bounds the deduplicator's fingerprint cache and adds FIFO eviction/concurrency tests,
   [stigmer/stigmer#4327](https://github.com/stigmer/stigmer/pull/4327)
-  retries failed Temporal worker startup, and
+  retries failed Temporal worker startup,
+  [stigmer/stigmer#4335](https://github.com/stigmer/stigmer/pull/4335)
+  reads a line of text as one side of a touching-layout pair and files the
+  gallery sweep's 37 new breaks under four family issues,
   [mitarthpathak/yap-render#128](https://github.com/mitarthpathak/yap-render/pull/128)
   signs the country abbreviation `US` as U-S while preserving the pronoun in
-  `help us`, `call us`, and all-caps `HELP US`.
+  `help us`, `call us`, and all-caps `HELP US`, and
+  [WingedGuardian/GENesis-AGI#6247](https://github.com/WingedGuardian/GENesis-AGI/pull/6247)
+  kills and reaps the `gh` subprocess when a recon call is cancelled, with a
+  regression that verifies cancellation propagates.
   None is counted as merged until its maintainer merges it.
 - **2 observed stars** across all public repositories (best repository: 1);
   4 forks on q-trust.
@@ -130,7 +137,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 167 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 857 away | Sustain real external contribution. Do not manufacture 857 PRs. |
+| Pull Shark | Silver `x3`; 168 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 856 away | Sustain real external contribution. Do not manufacture 856 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |
