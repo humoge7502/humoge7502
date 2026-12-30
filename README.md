@@ -54,6 +54,32 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 
 **`Q-02 · Q-Trust`** — Post-quantum cryptography migration as an actual pipeline, not a slide deck: scan your cryptographic estate (**CBOM**), score it against **NIST & CNSA 2.0**, plan the migration with a **GNN**, then seal tamper-proof attestations onchain — **11 UUPS registries on Base L2**.
 
+### 🤝 ALLIANCE OPS — MERGED UPSTREAM
+
+**32 merged pull requests across 11 projects I don't own** (verified 30 Dec 2026) — reviewed and merged by their maintainers after CI:
+
+| Project | Merged | What landed |
+| --- | ---: | --- |
+| [`esploro-group/bondfoundry`](https://github.com/esploro-group/bondfoundry/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 8 | Zero base-rate & FX fixes, `allowed_tools` validation, and the Vite 8 / Tailwind 4 / pinia 4 / vue-router 5.7 / marked 18 web migrations |
+| [`esploro-group/lexcore`](https://github.com/esploro-group/lexcore/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 7 | Lean 4 docstring generation, Batteries lint package, kernel-replay CI, weekly Lean RC canary, identifier crosswalk, eCFR hash verification |
+| [`stigmer/stigmer`](https://github.com/stigmer/stigmer/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 6 | Visual text-layout rules, Temporal worker startup retry, home-scoped Temporal CLI reuse |
+| [`mitarthpathak/yap-render`](https://github.com/mitarthpathak/yap-render/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 3 | Security-header & model-cache tests, US spelling fix, Hindi number phrases |
+| [`8f4e/8f4e`](https://github.com/8f4e/8f4e/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | Shared viewport test fixtures, glide-blocked touch rejection |
+| [`fournarin/claymation`](https://github.com/fournarin/claymation/pull/69) · [`shoaibyazdani/leo-agent`](https://github.com/shoaibyazdani/leo-agent/pull/503) · [`WingedGuardian/GENesis-AGI`](https://github.com/WingedGuardian/GENesis-AGI/pull/6237) · [`esploro-group/regulus`](https://github.com/esploro-group/regulus/pull/417) · [`esploro-group/talent`](https://github.com/esploro-group/talent/pull/310) · [`esploro-group/shadowdesk`](https://github.com/esploro-group/shadowdesk/pull/64) | 1 each | Missing-scene error, TUI viewport, sessions cooldown ordering, mpl evidence linkage, talent page, voice_ref journal records |
+
+Plus **4 upstream PR reviews** in `esploro-group`: TLS/mTLS listener support, yield-solver nullability, malformed ledger handling, and Lean 4 day-count formalisation.
+
+### 🏆 VERIFIED TROPHIES
+
+<div align="center">
+
+<a href="https://github.com/humoge7502?achievement=pull-shark&tab=achievements"><img src="https://img.shields.io/badge/PULL_SHARK-SILVER_x3-FF2D95?style=for-the-badge&labelColor=0A0118&logo=github&logoColor=FF2D95" alt="Pull Shark Silver x3"/></a>
+<a href="https://github.com/humoge7502?achievement=pair-extraordinaire&tab=achievements"><img src="https://img.shields.io/badge/PAIR_EXTRAORDINAIRE-DEFAULT-00F0FF?style=for-the-badge&labelColor=0A0118&logo=github&logoColor=00F0FF" alt="Pair Extraordinaire"/></a>
+<a href="https://github.com/humoge7502?achievement=quickdraw&tab=achievements"><img src="https://img.shields.io/badge/QUICKDRAW-DEFAULT-9D4EDD?style=for-the-badge&labelColor=0A0118&logo=github&logoColor=9D4EDD" alt="Quickdraw"/></a>
+<a href="https://github.com/humoge7502?achievement=yolo&tab=achievements"><img src="https://img.shields.io/badge/YOLO-DEFAULT-FF8C42?style=for-the-badge&labelColor=0A0118&logo=github&logoColor=FF8C42" alt="YOLO"/></a>
+
+</div>
+
 ---
 
 <div align="center">
