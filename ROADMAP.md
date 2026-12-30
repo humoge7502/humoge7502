@@ -8,7 +8,7 @@
 - **32 owned repositories**: 28 public, 4 private, 12 forks, 0 archived.
 - **4 verified profile achievements**: Pull Shark Silver (`x3`), YOLO,
   Quickdraw, and Pair Extraordinaire Default.
-- **10 verified external repositories with merged contributions**:
+- **11 verified external repositories with merged contributions**:
   [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69),
   [esploro-group/bondfoundry#291](https://github.com/esploro-group/bondfoundry/pull/291)
   plus its follow-up fixes
@@ -28,6 +28,7 @@
   [#181](https://github.com/esploro-group/lexcore/pull/181),
   [8f4e/8f4e#1790](https://github.com/8f4e/8f4e/pull/1790),
   [8f4e/8f4e#1792](https://github.com/8f4e/8f4e/pull/1792),
+  [esploro-group/shadowdesk#64](https://github.com/esploro-group/shadowdesk/pull/64),
   [esploro-group/talent#310](https://github.com/esploro-group/talent/pull/310),
   [WingedGuardian/GENesis-AGI#6237](https://github.com/WingedGuardian/GENesis-AGI/pull/6237),
   [mitarthpathak/yap-render#121](https://github.com/mitarthpathak/yap-render/pull/121),
@@ -38,13 +39,14 @@
   [#4335](https://github.com/stigmer/stigmer/pull/4335),
   [#4327](https://github.com/stigmer/stigmer/pull/4327),
   [#4337](https://github.com/stigmer/stigmer/pull/4337),
-  [#4341](https://github.com/stigmer/stigmer/pull/4341), and
+  [#4341](https://github.com/stigmer/stigmer/pull/4341),
+  [#4348](https://github.com/stigmer/stigmer/pull/4348), and
   [esploro-group/regulus#417](https://github.com/esploro-group/regulus/pull/417),
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **182 tracked merged authored pull requests**: 152 in owned repositories and
-  30 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **184 tracked merged authored pull requests**: 152 in owned repositories and
+  32 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
@@ -58,7 +60,8 @@
   `stigmer/stigmer#4337`, `stigmer/stigmer#4327`,
   `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`,
   `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`,
-  `stigmer/stigmer#4341`, `8f4e/8f4e#1792`).
+  `stigmer/stigmer#4341`, `8f4e/8f4e#1792`, `esploro-group/shadowdesk#64`,
+  `stigmer/stigmer#4348`).
   Recent owned merges include
   [q-trust#405](https://github.com/humoge7502/q-trust/pull/405),
   [#333](https://github.com/humoge7502/q-trust/pull/333),
@@ -67,16 +70,13 @@
   [#406](https://github.com/humoge7502/q-trust/pull/406),
   [#394](https://github.com/humoge7502/q-trust/pull/394), and
   [#403](https://github.com/humoge7502/q-trust/pull/403).
-- **11 external pull requests open for review**:
+- **10 external pull requests open for review**:
   [mitarthpathak/yap-render#137](https://github.com/mitarthpathak/yap-render/pull/137)
   removes exhaustive-deps warnings in the word-training studio with memoized
   callbacks and a boolean recording flag,
   [mitarthpathak/yap-render#136](https://github.com/mitarthpathak/yap-render/pull/136)
   reads amounts followed by `rs` or `₹` as MONEY while preserving words such as
   `rsvp`,
-  [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348)
-  applies this home's Temporal ownership check to `stop()` and `isRunning()`
-  as well as startup,
   [mitarthpathak/yap-render#135](https://github.com/mitarthpathak/yap-render/pull/135)
   uses stable callback identities in the training studio,
   [mitarthpathak/yap-render#134](https://github.com/mitarthpathak/yap-render/pull/134)
@@ -167,7 +167,7 @@
 
 | Achievement | Current position | Honest next step |
 | --- | --- | --- |
-| Pull Shark | Silver `x3`; 182 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 842 away | Sustain real external contribution. Do not manufacture 842 PRs. |
+| Pull Shark | Silver `x3`; 184 merged authored PRs observed (excluded accounts omitted); Gold at 1,024 is 840 away | Sustain real external contribution. Do not manufacture 840 PRs. |
 | Starstruck | 1 star on q-trust; base tier at 16 | Improve q-trust's quickstart, demo, release notes, and discoverability. Invite organic use; never buy or exchange stars. |
 | Galaxy Brain | 0 accepted answers; base tier at 2 | Answer two genuine, unanswered repository Q&A threads with verified solutions. Community Discussions do not award the badge. |
 | Pair Extraordinaire | Default tier verified; next at 10 is not publicly counted | Pair with a real human on a scoped change and use their confirmed GitHub-linked email only when both people contributed. |
