@@ -45,8 +45,8 @@
   merged by their maintainers after all required CI checks passed.
   At the owner's instruction, contributions in excluded-account repositories are
   omitted from every count and those projects are not targeted for new work.
-- **186 tracked merged authored pull requests**: 154 in owned repositories and
-  32 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
+- **187 tracked merged authored pull requests**: 154 in owned repositories and
+  33 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`,
   `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`,
   `esploro-group/lexcore#172`, `esploro-group/lexcore#174`,
   `esploro-group/lexcore#176`, `esploro-group/lexcore#177`,
@@ -61,22 +61,18 @@
   `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`,
   `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`,
   `stigmer/stigmer#4341`, `8f4e/8f4e#1792`, `esploro-group/shadowdesk#64`,
-  `stigmer/stigmer#4348`).
+  `stigmer/stigmer#4348`, `esploro-group/lexcore#190`).
   Recent owned merges include
   [q-trust#405](https://github.com/humoge7502/q-trust/pull/405),
   [#333](https://github.com/humoge7502/q-trust/pull/333),
   [#349](https://github.com/humoge7502/q-trust/pull/349),
   [#371](https://github.com/humoge7502/q-trust/pull/371),
   [#406](https://github.com/humoge7502/q-trust/pull/406),
-  [#394](https://github.com/humoge7502/q-trust/pull/394), and
+  [#394](https://github.com/humoge7502/q-trust/pull/394),
   [#403](https://github.com/humoge7502/q-trust/pull/403),
   [#416](https://github.com/humoge7502/q-trust/pull/416), and
   [#418](https://github.com/humoge7502/q-trust/pull/418).
-- **11 external pull requests open for review**:
-  [esploro-group/lexcore#190](https://github.com/esploro-group/lexcore/pull/190)
-  formalises MiFID II Art 16(7) in Lean with worked examples, an offline
-  JSON facts-file evaluator, registry and documentation updates; it is mergeable
-  and awaiting the contributor's personal attestation before in-depth review,
+- **10 external pull requests open for review**:
   [mitarthpathak/yap-render#137](https://github.com/mitarthpathak/yap-render/pull/137)
   removes exhaustive-deps warnings in the word-training studio with memoized
   callbacks and a boolean recording flag,

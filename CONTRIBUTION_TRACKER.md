@@ -1,7 +1,7 @@
 # Contribution Tracker
 
 > Account: [@humoge7502](https://github.com/humoge7502) · Baseline established:
-> **2026-12-28** · Latest PR totals refreshed **2026-12-30 14:41 UTC** · Scope:
+> **2026-12-28** · Latest PR totals refreshed **2026-12-30 14:48 UTC** · Scope:
 > owner-authenticated GitHub API data with owner-excluded accounts omitted
 > from every count.
 >
@@ -13,10 +13,10 @@
 
 | Measure | Verified value | Evidence |
 | --- | ---: | --- |
-| Authored pull requests | 261 | GitHub issue search, all states, 2026-12-30 14:41 UTC |
-| Merged authored pull requests | 186 | 154 in owned repositories; 32 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`, `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`, `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`, `stigmer/stigmer#4337`, `stigmer/stigmer#4327`, `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`, `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`, `stigmer/stigmer#4341`, `8f4e/8f4e#1792`, `esploro-group/shadowdesk#64`, `stigmer/stigmer#4348`) |
-| Open authored pull requests | 41 | GitHub issue search, all states, 2026-12-30 14:41 UTC |
-| Closed without merge | 34 | GitHub issue search, 2026-12-30 14:41 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, `esploro-group/lexcore#185`, `open-quantum-safe/liboqs#2814`, duplicate `esploro-group/shadowdesk#65` and `esploro-group/lexcore#191`, and closed unmerged owned `humoge7502/q-trust#369`, `#385`, `#392`, `#398`, `#415`, `#417`, and `#419` |
+| Authored pull requests | 261 | GitHub issue search, all states, 2026-12-30 14:48 UTC |
+| Merged authored pull requests | 187 | 154 in owned repositories; 33 external (`fournarin/claymation#69`, `esploro-group/bondfoundry#291`, `esploro-group/bondfoundry#293`, `esploro-group/bondfoundry#295`, `esploro-group/lexcore#172`, `esploro-group/lexcore#174`, `esploro-group/lexcore#176`, `esploro-group/lexcore#177`, `esploro-group/lexcore#178`, `mitarthpathak/yap-render#121`, `shoaibyazdani/leo-agent#503`, `stigmer/stigmer#4269`, `8f4e/8f4e#1790`, `esploro-group/lexcore#180`, `esploro-group/lexcore#181`, `esploro-group/talent#310`, `WingedGuardian/GENesis-AGI#6237`, `esploro-group/regulus#417`, `mitarthpathak/yap-render#128`, `stigmer/stigmer#4335`, `esploro-group/bondfoundry#345`, `esploro-group/bondfoundry#346`, `stigmer/stigmer#4337`, `stigmer/stigmer#4327`, `mitarthpathak/yap-render#130`, `esploro-group/bondfoundry#347`, `esploro-group/bondfoundry#348`, `esploro-group/bondfoundry#349`, `stigmer/stigmer#4341`, `8f4e/8f4e#1792`, `esploro-group/shadowdesk#64`, `stigmer/stigmer#4348`, `esploro-group/lexcore#190`) |
+| Open authored pull requests | 40 | GitHub issue search, all states, 2026-12-30 14:48 UTC |
+| Closed without merge | 34 | GitHub issue search, 2026-12-30 14:48 UTC; includes closed external PRs in `veorq/awesome-post-quantum`, `esploro-group/bondfoundry#329`, `esploro-group/lexcore#185`, `open-quantum-safe/liboqs#2814`, duplicate `esploro-group/shadowdesk#65` and `esploro-group/lexcore#191`, and closed unmerged owned `humoge7502/q-trust#369`, `#385`, `#392`, `#398`, `#415`, `#417`, and `#419` |
 | Pull-request reviews contributed | 44 | Automated snapshot, 2026-12-30 05:50 UTC |
 | Issues authored | 7 | 4 open; GitHub issue search, 2026-12-30 05:50 UTC |
 | Open review requests | 9 | All Dependabot updates in `humoge7502/VoltHub-CSMS` |
@@ -29,9 +29,9 @@ accounts are omitted from every count in this tracker. Prior contributions in
 those repositories are not counted as evidence and no new contributions will be
 opened there.
 
-Of the 184 tracked merged pull requests, 152 are in repositories owned by this
+Of the 187 tracked merged pull requests, 154 are in repositories owned by this
 account and should not be presented as independent open-source adoption. The
-thirty-two tracked external merges are
+thirty-three tracked external merges are
 [fournarin/claymation#69](https://github.com/fournarin/claymation/pull/69) and
 the three BondFoundry fixes,
 [#291](https://github.com/esploro-group/bondfoundry/pull/291),
@@ -67,13 +67,22 @@ the three BondFoundry fixes,
 and [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348).
 
 The latest verified external increment is
+[esploro-group/lexcore#190](https://github.com/esploro-group/lexcore/pull/190),
+approved by `dipankar` at `2026-12-30T14:44:13Z` and merged at
+`2026-12-30T14:44:17Z` as `d9613c4`, closing issue #188. It adds the MiFID II
+Article 16(7) recording and retention model, JSON evaluator, documentation and
+registry export. The final head includes an independent notification-scope fix
+for concluded own-account transactions and resolved an upstream changelog
+conflict without dropping #192's `verify_refs` entry.
+
+The preceding verified external increment is
 [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348),
 approved and merged by `whysosuresh` at `2026-12-30T12:26:03Z` as `8ef88e8`.
 It moves Temporal ownership validation into `recordedTemporal()` so `stop()`
 and `isRunning()` no longer trust a foreign PID-only record, and adds fixture/
 regression coverage.
 
-The preceding verified external increment is
+An earlier verified external increment is
 [esploro-group/shadowdesk#64](https://github.com/esploro-group/shadowdesk/pull/64),
 approved and merged by `dipankar` at `2026-12-30T11:32:56Z` as `ecbc238`. It
 adds `voice_ref` journal records carrying only recording references and
@@ -269,7 +278,7 @@ maps instead of splitting a string into letters.
 | BondFoundry marked 18 + dependency cleanup (#332 part 4) | Merged externally / evidence recorded | [PR #348](https://github.com/esploro-group/bondfoundry/pull/348) moves `marked` to 18.4.5 with no application changes; [PR #349](https://github.com/esploro-group/bondfoundry/pull/349) removes unused `marked` and `dompurify` after finding no imports and no HTML/v-html sink. The bundle is byte-identical before and after, and a clean install drops from 136 to 133 packages. The [BondFoundry marked/cleanup case study](docs/case-studies/bondfoundry-332-marked.md) records the security-path analysis and maintainer agreement. | Both approved by `dipankar`; #348 merged as `c206982` at `2026-12-30T08:54:02Z`, #349 as `de7d810` at `2026-12-30T09:08:12Z`, each with all 16 CI checks green. Issue #332 is complete; no further action requested. |
 | Stigmer clipped-line layout audit | Merged externally / evidence recorded | [PR #4269](https://github.com/stigmer/stigmer/pull/4269) fixes assigned [issue #4257](https://github.com/stigmer/stigmer/issues/4257). Captures a line's client height before ancestor clipping, computes leading spare room from the unclipped height, adds a font-robust scroll-clipping regression, and removes three stale pending exceptions including the `story-in-product` case found by CI. Red reproduced `top 6px from its border`; the KIT-15 scene test passes 1/1 and the reader audit suite 37/37 locally. Final diff: 3 files, 10 insertions, 9 deletions. | Approved by `whysosuresh` after the final `21bc8b` head and merged as `1c7920b` at `2026-12-29T10:21:29Z`; issue #4257 closed as completed. No further action requested. |
 | stigmer recorded Temporal ownership follow-up (#4338) | PR Updated / changes requested | Assigned [issue #4338](https://github.com/stigmer/stigmer/issues/4338); [PR #4348](https://github.com/stigmer/stigmer/pull/4348) at head `693ed2f` moves `isOwnTemporal(recorded, this.dbFile)` into `recordedTemporal()` so `stop()`, `isRunning()`, refusal and stale cleanup share it. Maintainer review found a blocking `down` test fixture still spawning a stand-in Temporal without this home's `--db-filename`, leaving one `Libs build + tests` failure. | Update that launch fixture (create the home before spawning the leftover), run the whole `@stigmer/cli` suite, and await re-review. |
-| lexcore MiFID II Art 16(7) formalisation (#188) | PR open / human attestation pending | [PR #190](https://github.com/esploro-group/lexcore/pull/190) at head `a4cf0bf` formalises the pinned MiFID II Art 16(7) recording and retention duties in `Lexcore/EU/MiFID2/Art16_7.lean`: 20 facts, 7 rules, 21 observations, compliant/violation/escalate worked examples, fail-closed and provenance proofs. Adds the JSON facts-file evaluator `scripts/EvalMiFID2Art16_7.lean`, docs `docs/integrations/mifid2-art16-7.md` with example JSON, registry export, README/changelog, and `Lexcore.lean` import. Independent verification after fixing notification scope to cover concluded own-account transactions: Lean build 163 jobs; axiom audit 816 theorems, standard axioms only; `lexcore verify` 57 documents and 14,507 provisions; generated-Lean, imports and registry freshness checks; pytest 392 passed and 1 skipped; Ruff check and format passed; evaluator exit codes 0/1/2/3 and the own-account-unnotified regression returns `violation`. The branch merged current `main` and kept both changelog entries. Duplicate PR #191 was closed without merge. | `dipankar` requires a personal attestation in the human contributor's own words confirming they have read and understood the whole change, including the Lean proofs and `EvalMiFID2Art16_7.lean`, before in-depth review. No attestation has been posted; the user skipped the requests for attestation text. Do not post generated words on the user's behalf. After attestation, monitor review and CI (`doc-gen4` was still in progress at the last check). |
+| lexcore MiFID II Art 16(7) formalisation (#188) | Merged externally / evidence recorded | [PR #190](https://github.com/esploro-group/lexcore/pull/190) at final head `a4cf0bf` was approved by `dipankar` at `2026-12-30T14:44:13Z`, merged at `2026-12-30T14:44:17Z` as `d9613c4`, and closed issue #188. It formalises the pinned MiFID II Art 16(7) recording and retention duties in `Lexcore/EU/MiFID2/Art16_7.lean`: 20 facts, 7 rules, 21 observations, compliant/violation/escalate worked examples, fail-closed and provenance proofs, plus an offline JSON facts-file evaluator, docs/example, registry export, README/changelog and import. This session independently reproduced and fixed the notification-scope gap for concluded own-account transactions, added a regression theorem, and resolved an upstream changelog conflict while preserving #192. Verified: Lean build 163 jobs; axiom audit 816 standard axioms; lexcore verify 57 documents/14,507 provisions; gen-lean/imports/registry freshness; pytest 392 passed/1 skipped; Ruff; evaluator exit codes 0/1/2/3. The human contributor posted the requested personal attestation at `2026-12-30T14:40:55Z`; all eight GitHub checks passed. Duplicate PR #191 was closed without merge; case study: [lexcore Art 16(7) case study](docs/case-studies/lexcore-188.md). | Merged and issue closed. Maintainer praised the explicit split of the telephone-service ban from notification, recording versus reasonable steps, and the issue-driven hold observation. Optional follow-up suggested: pin Art 4(1)(1), (2) and (62) definitions beside Art 16(7); the separate `lexcore eval` CLI interface was parked for later discussion in #193. |
 | regulog Python 3.9 support policy (#136) | Evaluated / awaiting owner decision | Commented on [issue #136](https://github.com/esploro-group/regulog/issues/136) at `2026-12-30T10:37:12Z` supporting option 1: require Python >=3.10 in every package, drop 3.9 classifiers/CI/docs/tooling targets, and regenerate the lock to unblock #132. `dipankar` agreed with that recommendation but said dropping Python 3.9 is the owner's decision and asked to hold off on a PR. | Wait for the owner's decision; do not open a PR or change dependencies until explicitly approved. |
 | SNAGLINE bounded deduplicator cache (#1320) | PR Updated / review fix pushed, CI awaiting approval | Claimed [issue #1320](https://github.com/Under-Research-Labs/SNAGLINE/issues/1320) after reproducing 1,200 unique payloads leaving all 1,200 hashes in an unbounded `set`. [PR #1328](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) adds `max_entries=10_000` by default, FIFO oldest-insertion eviction, an explicit `None` opt-out, validation, and `changelog.d/1320.fixed.md`. Original commit `5be54ac`; review fix `9e5d190` serializes duplicate lookup/insertion/eviction/clear with a lock and strengthens the unbounded and concurrency tests. Focused tests, Ruff, format and mypy pass. | Await maintainer approval to run first-time contributor workflows and review; reply to Sourcery threads with review-fix evidence; do not self-merge. |
 | lexcore corpus docstrings (#64) | Merged externally / evidence recorded | [PR #172](https://github.com/esploro-group/lexcore/pull/172) implements assigned [issue #64](https://github.com/esploro-group/lexcore/issues/64). Every generated `Provision` docstring leads with the citation, source URL and `sha256`, then keeps the existing verbatim reading body. Generator/tests/changelog are `5b00520` plus review fix `479f223`; the separate Lean regenerations are `34c34ca` and `e8c57d9`. The maintainer confirmed the header format and requested restoring the bodies; that is addressed. Local full pytest, Ruff, `lexcore verify`, `gen-lean --check` and `check-imports` pass. An independent audit checked all 56 modules and 13,874 docstrings (13,106 visible-text, 768 containers) with zero structural mismatches. All six workflows, including Lean and `doc-gen4`, passed at `e8c57d9`. | Approved by `dipankar` and merged as `4ef1efd` at `2026-12-29T04:30:43Z`; issue #64 closed as completed. No further action requested. |
@@ -368,6 +377,7 @@ Galaxy Brain.
 
 | [esploro-group/shadowdesk#64](https://github.com/esploro-group/shadowdesk/pull/64) | [#63](https://github.com/esploro-group/shadowdesk/issues/63) | `2026-12-30T11:32:56Z` by `@dipankar` | Approved and merged as `ecbc238` after local journal/language tests, full Ruff/format, strict mypy, plugin check and shadowdesk try passed. Adds `voice_ref` payload validation (64-hex digests, bounded window, earlier `about_seq`, optional record id), revalidates invariants in `verify_journal`, and tests malformed, future, tampered and removed references. Diff: 4 files, 175 insertions, 4 deletions. |
 | [stigmer/stigmer#4348](https://github.com/stigmer/stigmer/pull/4348) | [#4338](https://github.com/stigmer/stigmer/issues/4338) | `2026-12-30T12:26:03Z` by `@whysosuresh` | Merged as `8ef88e8` after moving `isOwnTemporal(recorded, this.dbFile)` into `recordedTemporal()` so `stop()`, `isRunning()`, refusal and stale cleanup share it; includes the updated `down` fixture and regression coverage. Diff: 3 files, 52 insertions, 19 deletions. |
+| [esploro-group/lexcore#190](https://github.com/esploro-group/lexcore/pull/190) | [#188](https://github.com/esploro-group/lexcore/issues/188) | `2026-12-30T14:44:17Z` by `@dipankar` | Approved and merged as `d9613c4` at head `a4cf0bf` after all eight CI checks passed; issue #188 closed. Adds the MiFID II Art 16(7) Lean model, evaluator, docs, registry export and integration hooks. Independent review fixed notification scope to cover concluded own-account transactions and resolved an upstream changelog conflict. Diff: 8 files, 1,374 insertions, 0 deletions. |
 
 The [Claymation missing-scene case study](docs/case-studies/claymation-41.md)
 records the problem, root cause, scoped change, tests, and maintainer
@@ -442,6 +452,11 @@ The [shadowdesk voice_ref case study](docs/case-studies/shadowdesk-63.md) record
 the privacy-conscious recording reference, write-time and verification-time
 validation, tamper tests, the Windows test caveat, and the duplicate PR #65
 that was closed without merge.
+
+The [lexcore MiFID II Art 16(7) case study](docs/case-studies/lexcore-188.md)
+records the Lean model, observations, facts-file evaluator, independent
+notification-scope fix, upstream conflict resolution, verification evidence,
+human attestation and maintainer review.
 
 The closed `veorq/awesome-post-quantum` PR is intentionally not listed as a
 merge.
