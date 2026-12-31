@@ -56,7 +56,7 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 
 ### 🤝 ALLIANCE OPS — MERGED UPSTREAM
 
-**53 merged pull requests across 17 projects I don't own** (verified 31 Dec 2026) — reviewed and merged by their maintainers after CI:
+**54 merged pull requests across 18 projects I don't own** (verified 31 Dec 2026) — reviewed and merged by their maintainers after CI:
 
 | Project | Merged | What landed |
 | --- | ---: | --- |
@@ -70,6 +70,7 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 | [`esploro-group/regulog`](https://github.com/esploro-group/regulog/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 4 | Claude plugin eval suite for the regulog skills |
 | [`neul-labs/talent`](https://github.com/neul-labs/talent/pull/113) | 1 | `people/humoge7502.md` — talent page after the first merged neul-labs PR (JOINING.md gates) |
 | [`hahwul/dalfox`](https://github.com/hahwul/dalfox/pull/2012) | 1 | Docs: keep the copy button's idle label across quick clicks |
+| [`rbsec/sslscan`](https://github.com/rbsec/sslscan/pull/390) | 1 | TLS probes: propagate key-generation failures instead of reporting a working group |
 | [`fournarin/claymation`](https://github.com/fournarin/claymation/pull/69) · [`shoaibyazdani/leo-agent`](https://github.com/shoaibyazdani/leo-agent/pull/503) · [`WingedGuardian/GENesis-AGI`](https://github.com/WingedGuardian/GENesis-AGI/pull/6237) · [`esploro-group/regulus`](https://github.com/esploro-group/regulus/pull/417) · [`esploro-group/talent`](https://github.com/esploro-group/talent/pull/310) · [`esploro-group/shadowdesk`](https://github.com/esploro-group/shadowdesk/pull/64) · [`Under-Research-Labs/SNAGLINE`](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | 1 each | Missing-scene error, TUI viewport, sessions cooldown ordering, mpl evidence linkage, talent page, voice_ref journal records, bounded fingerprint cache |
 
 Plus **4 upstream PR reviews** in `esploro-group`: TLS/mTLS listener support, yield-solver nullability, malformed ledger handling, and Lean 4 day-count formalisation.
