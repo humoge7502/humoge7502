@@ -56,7 +56,7 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 
 ### 🤝 ALLIANCE OPS — MERGED UPSTREAM
 
-**51 merged pull requests across 17 projects I don't own** (verified 31 Dec 2026) — reviewed and merged by their maintainers after CI:
+**53 merged pull requests across 17 projects I don't own** (verified 31 Dec 2026) — reviewed and merged by their maintainers after CI:
 
 | Project | Merged | What landed |
 | --- | ---: | --- |
@@ -66,8 +66,8 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 | [`mitarthpathak/yap-render`](https://github.com/mitarthpathak/yap-render/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 9 | Security-header & model-cache tests, US spelling fix, Hindi number & time phrases, remembered signing speed, stable studio callbacks, lint cleanup |
 | [`8f4e/8f4e`](https://github.com/8f4e/8f4e/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | Shared viewport test fixtures, glide-blocked touch rejection |
 | [`Django-CRM/Django-CRM`](https://github.com/Django-CRM/Django-CRM/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | User-guide pages for custom fields and leads (`docs/features/…`, mkdocs nav, `--strict` green) |
-| [`neul-labs/stout`](https://github.com/neul-labs/stout/pull/152) | 1 | `mirror create` reads a Brewfile and makes `PACKAGES` optional (formula count deduplicated) |
-| [`esploro-group/regulog`](https://github.com/esploro-group/regulog/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 3 | Claude plugin eval suite for the regulog skills |
+| [`neul-labs/stout`](https://github.com/neul-labs/stout/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | `mirror create` reads a Brewfile (`PACKAGES` optional, count deduplicated); `install` enforces the cache `max_size`/TTLs without touching the cache on `--dry-run` |
+| [`esploro-group/regulog`](https://github.com/esploro-group/regulog/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 4 | Claude plugin eval suite for the regulog skills |
 | [`neul-labs/talent`](https://github.com/neul-labs/talent/pull/113) | 1 | `people/humoge7502.md` — talent page after the first merged neul-labs PR (JOINING.md gates) |
 | [`hahwul/dalfox`](https://github.com/hahwul/dalfox/pull/2012) | 1 | Docs: keep the copy button's idle label across quick clicks |
 | [`fournarin/claymation`](https://github.com/fournarin/claymation/pull/69) · [`shoaibyazdani/leo-agent`](https://github.com/shoaibyazdani/leo-agent/pull/503) · [`WingedGuardian/GENesis-AGI`](https://github.com/WingedGuardian/GENesis-AGI/pull/6237) · [`esploro-group/regulus`](https://github.com/esploro-group/regulus/pull/417) · [`esploro-group/talent`](https://github.com/esploro-group/talent/pull/310) · [`esploro-group/shadowdesk`](https://github.com/esploro-group/shadowdesk/pull/64) · [`Under-Research-Labs/SNAGLINE`](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | 1 each | Missing-scene error, TUI viewport, sessions cooldown ordering, mpl evidence linkage, talent page, voice_ref journal records, bounded fingerprint cache |
