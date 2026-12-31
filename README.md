@@ -69,6 +69,8 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 
 Plus **4 upstream PR reviews** in `esploro-group`: TLS/mTLS listener support, yield-solver nullability, malformed ledger handling, and Lean 4 day-count formalisation.
 
+Plus a **Helped-by credit** in [`cdxgen/cdxgen`](https://github.com/cdxgen/cdxgen) (1,168★): the merged CBOM fix [#5299](https://github.com/cdxgen/cdxgen/pull/5299) credits my follow-up analysis on the `cdx:crypto:sourceLocation` merge bug ([comment](https://github.com/cdxgen/cdxgen/issues/5295#issuecomment-8232585375)).
+
 ### 🏆 VERIFIED TROPHIES
 
 <div align="center">
