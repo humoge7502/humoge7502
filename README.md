@@ -56,7 +56,7 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 
 ### 🤝 ALLIANCE OPS — MERGED UPSTREAM
 
-**43 merged pull requests across 12 projects I don't own** (verified 31 Dec 2026) — reviewed and merged by their maintainers after CI:
+**46 merged pull requests across 14 projects I don't own** (verified 31 Dec 2026) — reviewed and merged by their maintainers after CI:
 
 | Project | Merged | What landed |
 | --- | ---: | --- |
@@ -65,6 +65,8 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 | [`stigmer/stigmer`](https://github.com/stigmer/stigmer/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 6 | Visual text-layout rules, Temporal worker startup retry, home-scoped Temporal CLI reuse |
 | [`mitarthpathak/yap-render`](https://github.com/mitarthpathak/yap-render/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 9 | Security-header & model-cache tests, US spelling fix, Hindi number & time phrases, remembered signing speed, stable studio callbacks, lint cleanup |
 | [`8f4e/8f4e`](https://github.com/8f4e/8f4e/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | Shared viewport test fixtures, glide-blocked touch rejection |
+| [`Django-CRM/Django-CRM`](https://github.com/Django-CRM/Django-CRM/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | User-guide pages for custom fields and leads (`docs/features/…`, mkdocs nav, `--strict` green) |
+| [`neul-labs/stout`](https://github.com/neul-labs/stout/pull/152) | 1 | `mirror create` reads a Brewfile and makes `PACKAGES` optional (formula count deduplicated) |
 | [`fournarin/claymation`](https://github.com/fournarin/claymation/pull/69) · [`shoaibyazdani/leo-agent`](https://github.com/shoaibyazdani/leo-agent/pull/503) · [`WingedGuardian/GENesis-AGI`](https://github.com/WingedGuardian/GENesis-AGI/pull/6237) · [`esploro-group/regulus`](https://github.com/esploro-group/regulus/pull/417) · [`esploro-group/talent`](https://github.com/esploro-group/talent/pull/310) · [`esploro-group/shadowdesk`](https://github.com/esploro-group/shadowdesk/pull/64) · [`Under-Research-Labs/SNAGLINE`](https://github.com/Under-Research-Labs/SNAGLINE/pull/1328) | 1 each | Missing-scene error, TUI viewport, sessions cooldown ordering, mpl evidence linkage, talent page, voice_ref journal records, bounded fingerprint cache |
 
 Plus **4 upstream PR reviews** in `esploro-group`: TLS/mTLS listener support, yield-solver nullability, malformed ledger handling, and Lean 4 day-count formalisation.
