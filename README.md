@@ -56,13 +56,13 @@ I build the parts of a system that **must not fail** — money paths, concurrenc
 
 ### 🤝 ALLIANCE OPS — MERGED UPSTREAM
 
-**58 merged pull requests across 18 projects I don't own** (verified 1 Jan 2027) — reviewed and merged by their maintainers after CI:
+**59 merged pull requests across 18 projects I don't own** (verified 1 Jan 2027) — reviewed and merged by their maintainers after CI:
 
 | Project | Merged | What landed |
 | --- | ---: | --- |
 | [`esploro-group/bondfoundry`](https://github.com/esploro-group/bondfoundry/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 9 | Zero base-rate & FX fixes, `allowed_tools` validation, and the Vite 8 / Tailwind 4 / pinia 4 / vue-router 5.7 / marked 18 web migrations |
 | [`esploro-group/lexcore`](https://github.com/esploro-group/lexcore/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 10 | Lean 4 docstring generation, Batteries lint package, kernel-replay CI, weekly Lean RC canary, identifier crosswalk, eCFR hash verification, MiFID II Art 16(7) formalisation, skill-triggering eval, `lexcore eval` CLI with pipeline exit codes |
-| [`stigmer/stigmer`](https://github.com/stigmer/stigmer/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 8 | Visual text-layout rules, Temporal worker startup retry, home-scoped Temporal CLI reuse |
+| [`stigmer/stigmer`](https://github.com/stigmer/stigmer/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 9 | Visual text-layout rules, Temporal worker startup retry, home-scoped Temporal CLI reuse |
 | [`mitarthpathak/yap-render`](https://github.com/mitarthpathak/yap-render/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 9 | Security-header & model-cache tests, US spelling fix, Hindi number & time phrases, remembered signing speed, stable studio callbacks, lint cleanup |
 | [`8f4e/8f4e`](https://github.com/8f4e/8f4e/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | Shared viewport test fixtures, glide-blocked touch rejection |
 | [`Django-CRM/Django-CRM`](https://github.com/Django-CRM/Django-CRM/pulls?q=is%3Apr+author%3Ahumoge7502+is%3Amerged) | 2 | User-guide pages for custom fields and leads (`docs/features/…`, mkdocs nav, `--strict` green) |
