@@ -1,6 +1,6 @@
 # Profile Audit
 
-> Generated `2026-12-30T13:52:59Z` from public profile data. Pins and metadata
+> Generated `2027-01-01T10:39:05Z` from public profile data. Pins and metadata
 > may require the GitHub web UI; this audit reports evidence, not unverified claims.
 > The owner's original animated README is preserved exactly and is never rewritten by automation.
 
@@ -15,12 +15,12 @@
 | Location | INDIA | Set |
 | Website | https://www.linkedin.com/in/krishna-puri-3a9bba432 | Set |
 | X / Twitter | KrishnaPuri1611 | Set |
-| Followers | 3 | Set |
-| Following | 10 | Set |
-| Public repositories | 30 | Set |
+| Followers | 4 | Set |
+| Following | 14 | Set |
+| Public repositories | 47 | Set |
 | Open to work | True | Set |
 
-- README size: **12,481 characters**.
+- README size: **14,439 characters**.
 - Owner README markers detected: `GTA VICE-CITY PROFILE README`=yes, `PINNED OPERATIONS`=yes, `MISSION BRIEFINGS`=yes, `LIVE TELEMETRY`=yes, `SNAKE CAM`=yes, `PRIMARY LOADOUT`=yes, `JOIN THE CREW`=yes.
 - Social links configured on the GitHub profile: https://www.instagram.com/krishna_stochastic/, https://www.linkedin.com/in/krishna-puri-3a9bba432/, https://x.com/KrishnaPuri1611
 
@@ -33,7 +33,7 @@ Current pinned repositories (read from the public profile):
 Evidence-ranked recommendation (README, tests, CI, license, docs, community files,
 templates, releases, recent activity, and interest; failing latest CI deducts 2):
 
-- `q-trust`, `VoltHub-CSMS`, `MediSaathi`, `Nexus`, `aegistrace`, `agentpassport`
+- `aegistrace`, `VoltHub-CSMS`, `q-trust`, `MediSaathi`, `Nexus`, `sanjeevani`
 
 A profile-README repository is intentionally excluded from the ranking: it does not
 use a showcase slot to demonstrate engineering work.
@@ -42,18 +42,19 @@ use a showcase slot to demonstrate engineering work.
 
 | Repository | Score | Stars | Forks | CI | Tests | Docs | License | Last push |
 | --- | ---: | ---: | ---: | --- | --- | --- | --- | --- |
-| [q-trust](https://github.com/humoge7502/q-trust) | 12/12 | 2 | 4 | 21 workflow(s) | yes | yes | MIT | 2026-12-30 |
+| [aegistrace](https://github.com/humoge7502/aegistrace) | 11/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2027-01-01 |
 | [VoltHub-CSMS](https://github.com/humoge7502/VoltHub-CSMS) | 11/12 | 0 | 0 | 8 workflow(s) | yes | yes | MIT | 2026-12-26 |
-| [MediSaathi](https://github.com/humoge7502/MediSaathi) | 10/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-12-30 |
-| [Nexus](https://github.com/humoge7502/Nexus) | 10/12 | 0 | 0 | 4 workflow(s) | yes | yes | MIT | 2026-12-30 |
-| [aegistrace](https://github.com/humoge7502/aegistrace) | 9/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-12-26 |
+| [q-trust](https://github.com/humoge7502/q-trust) | 10/12 | 2 | 4 | failing: Security Scanning | yes | yes | MIT | 2027-01-01 |
+| [MediSaathi](https://github.com/humoge7502/MediSaathi) | 10/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2027-01-01 |
+| [Nexus](https://github.com/humoge7502/Nexus) | 10/12 | 0 | 0 | 4 workflow(s) | yes | yes | MIT | 2027-01-01 |
+| [sanjeevani](https://github.com/humoge7502/sanjeevani) | 9/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2027-01-01 |
 | [agentpassport](https://github.com/humoge7502/agentpassport) | 9/12 | 0 | 0 | 1 workflow(s) | yes | yes | Apache-2.0 | 2026-12-26 |
-| [sanjeevani](https://github.com/humoge7502/sanjeevani) | 9/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-12-26 |
 | [redactlocal](https://github.com/humoge7502/redactlocal) | 9/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-12-26 |
 | [IntentGuard](https://github.com/humoge7502/IntentGuard) | 8/12 | 0 | 0 | 1 workflow(s) | yes | yes | MIT | 2026-09-12 |
-| [dastakde](https://github.com/humoge7502/dastakde) | 7/12 | 0 | 0 | 1 workflow(s) | no | yes | MIT | 2026-12-30 |
+| [dastakde](https://github.com/humoge7502/dastakde) | 7/12 | 0 | 0 | 1 workflow(s) | no | yes | MIT | 2027-01-01 |
+| [the-living-frontier](https://github.com/humoge7502/the-living-frontier) | 7/12 | 0 | 0 | 1 workflow(s) | yes | no | — | 2026-12-30 |
 | [eeg-crossdomain](https://github.com/humoge7502/eeg-crossdomain) | 5/12 | 0 | 0 | none | yes | no | MIT | 2026-12-26 |
-| [sahimauka](https://github.com/humoge7502/sahimauka) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-26 |
+| [sahimauka](https://github.com/humoge7502/sahimauka) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-30 |
 | [muhurat](https://github.com/humoge7502/muhurat) | 4/12 | 0 | 0 | none | no | yes | MIT | 2026-12-26 |
 | [pqc-readiness-brief](https://github.com/humoge7502/pqc-readiness-brief) | 3/12 | 0 | 0 | none | no | no | MIT | 2026-12-26 |
 | [qtrust-validity-audit](https://github.com/humoge7502/qtrust-validity-audit) | 3/12 | 0 | 0 | none | no | no | MIT | 2026-10-14 |
@@ -70,7 +71,7 @@ use a showcase slot to demonstrate engineering work.
 
 ## Scope and limits
 
-- Audit scope: **owner** GitHub API data.
+- Audit scope: **public** GitHub API data.
 - Pins, profile metadata, and README rendering are not fully exposed by the API;
   this audit re-reads the public profile HTML and repository trees.
 - GitHub achievements are intentionally not fully documented; see
